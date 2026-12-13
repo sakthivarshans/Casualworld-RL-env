@@ -149,3 +149,6 @@ class LinearSCM:
             else:
                 out[:, i] = self.c[i] + out[:, :i] @ self.A[:i, i] + u[:, i]
         return out
+
+# Upper bound on abduction iterations for counterfactual computation
+_MAX_CF_ITERS: int = 1_000
