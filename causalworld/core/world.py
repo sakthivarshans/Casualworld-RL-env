@@ -174,3 +174,11 @@ def generate_world(
         display_order=order,
         names=tuple(names),
     )
+
+def validate_variable_names(names: list[str]) -> None:
+    """Raise ValueError if any name is duplicated or empty."""
+    if len(set(names)) != len(names):
+        raise ValueError(f"Duplicate variable names: {names}")
+    for n in names:
+        if not n:
+            raise ValueError("Variable names must be non-empty strings")
