@@ -13,7 +13,7 @@ from enum import IntEnum
 
 import numpy as np
 
-WORLD_VERSION = "1"
+WORLD_VERSION = "1"  # bump when world-generation algorithm changes (invalidates all worlds)
 """Version of the world generator. Bump it whenever the worlds generated for a key change."""
 
 DEV_SALT = "causalworld-dev-v0"
