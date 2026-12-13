@@ -106,3 +106,26 @@ def pair_states(
             seen.add("forward" if (a, b) in cs else "backward" if (b, a) in cs else "none")
         states[(a, b)] = seen.pop() if len(seen) == 1 else "unoriented"  # type: ignore[assignment]
     return states
+
+def is_dag(edges: list[tuple[int, int]], n: int) -> bool:
+    """Return True if the directed graph with *n* nodes and *edges* is acyclic."""
+    children: dict[int, list[int]] = {i: [] for i in range(n)}
+    for u, v in edges:
+        children[u].append(v)
+    visited: set[int] = set()
+    path: set[int] = set()
+
+    def dfs(node: int) -> bool:
+        if node in path:
+            return False
+        if node in visited:
+            return True
+        path.add(node)
+        for child in children[node]:
+            if not dfs(child):
+                return False
+        path.discard(node)
+        visited.add(node)
+        return True
+
+    return all(dfs(i) for i in range(n))
