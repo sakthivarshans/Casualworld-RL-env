@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+build/
+dist/
+# Secret evaluation salts must never be committed (SPEC.md section 3.2).
+secrets/
+*.salt
