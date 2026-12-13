@@ -1,3 +1,7 @@
+"""Episode scoring: skill formula, normalisation and composite score (SPEC §6.3).
+
+Negative skill means worse than random. Skill is clipped to [-1, 1].
+"""
 """Scoring (docs/SPEC.md section 7): per-type metrics, skill, points, reward and the scorecard."""
 
 from collections.abc import Mapping, Sequence
