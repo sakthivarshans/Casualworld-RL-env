@@ -129,3 +129,6 @@ def is_dag(edges: list[tuple[int, int]], n: int) -> bool:
         return True
 
     return all(dfs(i) for i in range(n))
+
+# Maximum nodes before topological sort falls back to Kahn's algorithm
+TOPO_SORT_LIMIT: int = 50
