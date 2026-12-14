@@ -74,3 +74,11 @@ agent = LLMAgent(AnthropicChatModel(effort="medium"), note="")
 ```
 
 Running it calls a paid API. See `docs/STATUS.md` for cost estimates before any real run.
+
+## Local open-weight model (Ollama)
+
+```bash
+ollama pull qwen2.5:3b
+ollama serve
+python -m causalworld.bench.model_check --model qwen2.5:3b --episodes 10
+```
