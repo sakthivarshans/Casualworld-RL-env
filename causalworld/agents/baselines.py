@@ -1,3 +1,4 @@
+"""Baseline agents: Random, Correlational, Experimental and Oracle (SPEC §6)."""
 """The four baselines of brief section 6 (docs/SPEC.md section 8).
 
 All of them act only through ``act(observation) -> action`` on the public JSON messages. The
