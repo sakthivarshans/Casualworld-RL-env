@@ -34,7 +34,7 @@ class AnthropicChatModel:
 
             client = anthropic.Anthropic()
         self.client = client
-        self.name = model
+        self.name = model  # used in logs and cost accounting
         self.effort = effort
         self.max_tokens = max_tokens
 
