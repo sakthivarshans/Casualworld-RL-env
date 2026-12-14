@@ -1,3 +1,4 @@
+"""LinearAgent: exact linear SCM inference used in internal correctness tests."""
 """Estimated linear SEMs and the statistics the baselines use (pure numpy, no SciPy).
 
 ``FittedSEM`` answers every exam question from an estimated graph and coefficients. The
