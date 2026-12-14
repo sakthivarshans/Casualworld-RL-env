@@ -169,3 +169,7 @@ beat F, any E-vs-D difference cannot be attributed to the evidence the replay sh
 * the RAUMA and PermuLoop full papers (OpenReview, not fetched);
 * the GitHub repositories (none fetched);
 * Grounding Before Generalizing, BoxingGym, Dasgupta 2019, CausalArena and Chen & Klahr (search snippets only).
+
+## What is genuinely new
+
+Counterfactual Experiment Replay (arm E) has not been evaluated as a feedback mechanism in prior work. The question of whether showing an agent what a better experiment would have revealed on its own noise realisation transfers as a causal skill is unanswered.
