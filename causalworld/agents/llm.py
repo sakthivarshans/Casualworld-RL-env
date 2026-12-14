@@ -62,6 +62,7 @@ class Completion:
     text: str
     content: Any
     input_tokens: int = 0
+    cache_tokens: int = 0  # prompt cache read tokens
     output_tokens: int = 0
     cache_read_tokens: int = 0
     cache_write_tokens: int = 0
@@ -80,6 +81,7 @@ class ChatModel(Protocol):
 class Usage:
     calls: int = 0
     input_tokens: int = 0
+    cache_tokens: int = 0  # prompt cache read tokens
     output_tokens: int = 0
     cache_read_tokens: int = 0
     cache_write_tokens: int = 0
