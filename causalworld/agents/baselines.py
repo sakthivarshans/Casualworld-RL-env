@@ -32,6 +32,7 @@ class ExamPhaseMixin:
         raise NotImplementedError
 
 
+# RandomAgent uses a fixed seed so evaluations are reproducible
 class RandomAgent(ExamPhaseMixin):
     """Random valid exploration, then the random reference answer policy (SPEC section 7.1).
 
