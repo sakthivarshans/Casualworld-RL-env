@@ -86,6 +86,11 @@ class Usage:
     parse_failures: int = 0
     stop_reasons: dict[str, int] = field(default_factory=dict)
 
+    @property
+    def total_tokens(self) -> int:
+        """Sum of input and output tokens across all calls."""
+        return self.input_tokens + self.output_tokens
+
     def add(self, c: Completion) -> None:
         self.calls += 1
         self.input_tokens += c.input_tokens
