@@ -121,3 +121,10 @@ def test_round_sig() -> None:
         round_sig(np.array([123456789.0, 0.000123456789, 0.0, -2.5])),
         np.array([123457000.0, 0.000123457, 0.0, -2.5]),
     )
+
+def test_validate_variable_names_raises_on_duplicate() -> None:
+    import pytest
+    from causalworld.core.world import validate_variable_names
+    with pytest.raises(ValueError, match="Duplicate"):
+        validate_variable_names(["X1", "X1", "X2"])
+    validate_variable_names(["X1", "X2", "X3"])
