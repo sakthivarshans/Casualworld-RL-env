@@ -1,0 +1,170 @@
+{
+ "n_worlds": 1000,
+ "means": {
+  "graph": {
+   "oracle": 1.0,
+   "experimental": 0.9307870122742606,
+   "correlational": 0.4860412161270458,
+   "random": -0.01523846976196244
+  },
+  "predict": {
+   "oracle": 1.0,
+   "experimental": 0.861920404946514,
+   "correlational": 0.7506790043227076,
+   "random": 0.007103805925497378
+  },
+  "counterfactual": {
+   "oracle": 1.0,
+   "experimental": 0.9370362925701433,
+   "correlational": 0.800184111117863,
+   "random": 0.022847853177098865
+  },
+  "decide": {
+   "oracle": 1.0,
+   "experimental": 0.9229994884213958,
+   "correlational": 0.6341269422885254,
+   "random": 0.084620069590268
+  },
+  "composite": {
+   "oracle": 1.0,
+   "experimental": 0.9131857995530784,
+   "correlational": 0.6677578184640356,
+   "random": 0.024833314732725452
+  },
+  "reward": {
+   "oracle": 1.0,
+   "experimental": 0.9565928997765392,
+   "correlational": 0.8338789092320178,
+   "random": 0.5124166573663628
+  }
+ },
+ "pairs": {
+  "graph: oracle - experimental": {
+   "mean": 0.06921298772573929,
+   "ci95": [
+    0.06031994680874404,
+    0.07872399425894315
+   ]
+  },
+  "graph: experimental - correlational": {
+   "mean": 0.4447457961472148,
+   "ci95": [
+    0.41622697532709474,
+    0.473059049129603
+   ]
+  },
+  "graph: correlational - random": {
+   "mean": 0.5012796858890083,
+   "ci95": [
+    0.466441768926221,
+    0.5352102883548899
+   ]
+  },
+  "predict: oracle - experimental": {
+   "mean": 0.13807959505348588,
+   "ci95": [
+    0.1278219003062415,
+    0.14914616792854957
+   ]
+  },
+  "predict: experimental - correlational": {
+   "mean": 0.11124140062380646,
+   "ci95": [
+    0.09244256747394132,
+    0.1299870243288314
+   ]
+  },
+  "predict: correlational - random": {
+   "mean": 0.7435751983972103,
+   "ci95": [
+    0.7188318270036057,
+    0.7678769861797278
+   ]
+  },
+  "counterfactual: oracle - experimental": {
+   "mean": 0.06296370742985676,
+   "ci95": [
+    0.053709297052666555,
+    0.07314783191850793
+   ]
+  },
+  "counterfactual: experimental - correlational": {
+   "mean": 0.1368521814522801,
+   "ci95": [
+    0.11843630987968286,
+    0.15503300489913865
+   ]
+  },
+  "counterfactual: correlational - random": {
+   "mean": 0.7773362579407642,
+   "ci95": [
+    0.7513628111342886,
+    0.8043706855869501
+   ]
+  },
+  "decide: oracle - experimental": {
+   "mean": 0.07700051157860419,
+   "ci95": [
+    0.06093398015183885,
+    0.0946380578774074
+   ]
+  },
+  "decide: experimental - correlational": {
+   "mean": 0.2888725461328704,
+   "ci95": [
+    0.25259677157668586,
+    0.3262026497370584
+   ]
+  },
+  "decide: correlational - random": {
+   "mean": 0.5495068726982574,
+   "ci95": [
+    0.4970850534788173,
+    0.6001567306056093
+   ]
+  },
+  "composite: oracle - experimental": {
+   "mean": 0.08681420044692154,
+   "ci95": [
+    0.07783694994506833,
+    0.09639353183402483
+   ]
+  },
+  "composite: experimental - correlational": {
+   "mean": 0.24542798108904298,
+   "ci95": [
+    0.22460114713175533,
+    0.2658585318136349
+   ]
+  },
+  "composite: correlational - random": {
+   "mean": 0.64292450373131,
+   "ci95": [
+    0.618972402729776,
+    0.6663844973019721
+   ]
+  },
+  "reward: oracle - experimental": {
+   "mean": 0.04340710022346077,
+   "ci95": [
+    0.038918474972534166,
+    0.04819676591701241
+   ]
+  },
+  "reward: experimental - correlational": {
+   "mean": 0.12271399054452149,
+   "ci95": [
+    0.11230057356587768,
+    0.13292926590681745
+   ]
+  },
+  "reward: correlational - random": {
+   "mean": 0.321462251865655,
+   "ci95": [
+    0.309486201364888,
+    0.33319224865098607
+   ]
+  }
+ }
+}
+exit 0
