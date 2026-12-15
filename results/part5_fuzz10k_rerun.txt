@@ -1,0 +1,23 @@
+{
+ "episodes": 10000,
+ "steps": 341235,
+ "errors_by_code": {
+  "wrong_phase": 122808,
+  "malformed": 105616,
+  "over_budget": 8167,
+  "wrong_answer_type": 23008,
+  "unknown_question": 6700,
+  "bad_n": 6320,
+  "out_of_range": 1145,
+  "invalid_option": 259,
+  "already_answered": 1558,
+  "unknown_variable": 2016
+ },
+ "end_reasons": {
+  "submitted": 5945,
+  "step_limit": 4055
+ },
+ "short_hidden_skipped": 23
+}
+failures: 0
+exit 0

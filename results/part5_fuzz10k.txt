@@ -1,0 +1,28 @@
+{
+ "episodes": 10000,
+ "steps": 341235,
+ "errors_by_code": {
+  "wrong_phase": 122808,
+  "malformed": 105616,
+  "over_budget": 8167,
+  "wrong_answer_type": 23008,
+  "unknown_question": 6700,
+  "bad_n": 6320,
+  "out_of_range": 1145,
+  "invalid_option": 259,
+  "already_answered": 1558,
+  "unknown_variable": 2016
+ },
+ "end_reasons": {
+  "submitted": 5945,
+  "step_limit": 4055
+ }
+}
+failures: 6
+  seed 1335: reset shows hidden values ['1']
+  seed 1335: error message shows hidden values ['1']: Could not read the action (experiment.do: Dictionary should have at least 1 item after validation, not 0). Expected a JSON object with a valid 'type'.
+  seed 1335: answer_ack shows hidden values ['1']
+  seed 1335: end shows hidden values ['1']
+  seed 7531: reset shows hidden values ['3']
+  seed 7531: end shows hidden values ['3']
+exit 1
