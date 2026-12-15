@@ -1,0 +1,5167 @@
+{
+ "n_worlds": 1000,
+ "means": {
+  "graph": {
+   "correlational": 0.4860412161270458,
+   "random": -0.01523846976196244,
+   "exploit": -0.3354178135583575,
+   "graph_complete": 0.14574783781698086,
+   "graph_sort_variance": 0.2771635842839163,
+   "graph_sort_variance_desc": 0.2748765400443815,
+   "graph_sort_r2": 0.12285897636428586,
+   "graph_sort_r2_desc": 0.4445177098900004,
+   "graph_sort_name": 0.26763421276712485,
+   "graph_question": 0.2002020701260933,
+   "graph_question_skeleton": 0.3349144067111409,
+   "predict_midpoint": -0.3354178135583575,
+   "predict_obs_mean": -0.3354178135583575,
+   "predict_conditioning": -0.3354178135583575,
+   "cf_obs_mean": -0.3354178135583575,
+   "cf_no_change": -0.3354178135583575,
+   "cf_conditioning": -0.3354178135583575,
+   "decide_cheapest": -0.3354178135583575,
+   "decide_max_cost": -0.3354178135583575,
+   "decide_most_vars": -0.3354178135583575,
+   "decide_corr_sign": -0.3354178135583575,
+   "best": 0.2002020701260933
+  },
+  "predict": {
+   "correlational": 0.7506790043227076,
+   "random": 0.007103805925497378,
+   "exploit": 0.5838599490896975,
+   "graph_complete": 0.5838599490896975,
+   "graph_sort_variance": 0.5838599490896975,
+   "graph_sort_variance_desc": 0.5838599490896975,
+   "graph_sort_r2": 0.5838599490896975,
+   "graph_sort_r2_desc": 0.5838599490896975,
+   "graph_sort_name": 0.5838599490896975,
+   "graph_question": 0.5838599490896975,
+   "graph_question_skeleton": 0.5838599490896975,
+   "predict_midpoint": 0.5838599490896975,
+   "predict_obs_mean": 0.6780720872821869,
+   "predict_conditioning": 0.7026419966566506,
+   "cf_obs_mean": 0.5838599490896975,
+   "cf_no_change": 0.5838599490896975,
+   "cf_conditioning": 0.5838599490896975,
+   "decide_cheapest": 0.5838599490896975,
+   "decide_max_cost": 0.5838599490896975,
+   "decide_most_vars": 0.5838599490896975,
+   "decide_corr_sign": 0.5838599490896975,
+   "best": 0.7026419966566506
+  },
+  "counterfactual": {
+   "correlational": 0.800184111117863,
+   "random": 0.022847853177098865,
+   "exploit": 0.44577270024875953,
+   "graph_complete": 0.44577270024875953,
+   "graph_sort_variance": 0.44577270024875953,
+   "graph_sort_variance_desc": 0.44577270024875953,
+   "graph_sort_r2": 0.44577270024875953,
+   "graph_sort_r2_desc": 0.44577270024875953,
+   "graph_sort_name": 0.44577270024875953,
+   "graph_question": 0.44577270024875953,
+   "graph_question_skeleton": 0.44577270024875953,
+   "predict_midpoint": 0.44577270024875953,
+   "predict_obs_mean": 0.44577270024875953,
+   "predict_conditioning": 0.44577270024875953,
+   "cf_obs_mean": 0.47183963275382784,
+   "cf_no_change": 0.7132711540702955,
+   "cf_conditioning": 0.7384279138479587,
+   "decide_cheapest": 0.44577270024875953,
+   "decide_max_cost": 0.44577270024875953,
+   "decide_most_vars": 0.44577270024875953,
+   "decide_corr_sign": 0.44577270024875953,
+   "best": 0.7384279138479587
+  },
+  "decide": {
+   "correlational": 0.6341269422885254,
+   "random": 0.084620069590268,
+   "exploit": -1.0,
+   "graph_complete": 0.12315381528478984,
+   "graph_sort_variance": 0.12315381528478984,
+   "graph_sort_variance_desc": 0.12315381528478984,
+   "graph_sort_r2": 0.12315381528478984,
+   "graph_sort_r2_desc": 0.12315381528478984,
+   "graph_sort_name": 0.12315381528478984,
+   "graph_question": 0.12315381528478984,
+   "graph_question_skeleton": 0.12315381528478984,
+   "predict_midpoint": 0.12315381528478984,
+   "predict_obs_mean": 0.12315381528478984,
+   "predict_conditioning": 0.12315381528478984,
+   "cf_obs_mean": 0.12315381528478984,
+   "cf_no_change": 0.12315381528478984,
+   "cf_conditioning": 0.12315381528478984,
+   "decide_cheapest": 0.12919335869256823,
+   "decide_max_cost": 0.12381596620828017,
+   "decide_most_vars": 0.014279564029114561,
+   "decide_corr_sign": 0.8160485793677976,
+   "best": 0.8160485793677976
+  },
+  "composite": {
+   "correlational": 0.6677578184640356,
+   "random": 0.024833314732725452,
+   "exploit": -0.07644629105497507,
+   "graph_complete": 0.324633575610057,
+   "graph_sort_variance": 0.3574875122267908,
+   "graph_sort_variance_desc": 0.35691575116690716,
+   "graph_sort_r2": 0.3189113602468832,
+   "graph_sort_r2_desc": 0.3993260436283118,
+   "graph_sort_name": 0.35510516934759295,
+   "graph_question": 0.3382471336873351,
+   "graph_question_skeleton": 0.371925217833597,
+   "predict_midpoint": 0.20434216276622238,
+   "predict_obs_mean": 0.22789519731434474,
+   "predict_conditioning": 0.23403767465796066,
+   "cf_obs_mean": 0.21085889589248943,
+   "cf_no_change": 0.2712167762216064,
+   "cf_conditioning": 0.2775059661660222,
+   "decide_cheapest": 0.20585204861816697,
+   "decide_max_cost": 0.20450770049709496,
+   "decide_most_vars": 0.1771235999523036,
+   "decide_corr_sign": 0.3775658537869743,
+   "best": 0.614330139999625
+  },
+  "reward": {
+   "correlational": 0.8338789092320178,
+   "random": 0.5124166573663628,
+   "exploit": 0.4617768544725125,
+   "graph_complete": 0.6623167878050285,
+   "graph_sort_variance": 0.6787437561133954,
+   "graph_sort_variance_desc": 0.6784578755834535,
+   "graph_sort_r2": 0.6594556801234417,
+   "graph_sort_r2_desc": 0.6996630218141558,
+   "graph_sort_name": 0.6775525846737964,
+   "graph_question": 0.6691235668436676,
+   "graph_question_skeleton": 0.6859626089167985,
+   "predict_midpoint": 0.6021710813831112,
+   "predict_obs_mean": 0.6139475986571724,
+   "predict_conditioning": 0.6170188373289803,
+   "cf_obs_mean": 0.6054294479462448,
+   "cf_no_change": 0.6356083881108031,
+   "cf_conditioning": 0.6387529830830111,
+   "decide_cheapest": 0.6029260243090835,
+   "decide_max_cost": 0.6022538502485475,
+   "decide_most_vars": 0.5885617999761518,
+   "decide_corr_sign": 0.6887829268934872,
+   "best": 0.8071650699998124
+  }
+ },
+ "pairs": {
+  "graph: random - correlational": {
+   "mean": -0.5012796858890083,
+   "ci95": [
+    -0.5352102883548899,
+    -0.466441768926221
+   ]
+  },
+  "graph: exploit - correlational": {
+   "mean": -0.8214590296854033,
+   "ci95": [
+    -0.8476068300820064,
+    -0.7954424005806771
+   ]
+  },
+  "graph: graph_complete - correlational": {
+   "mean": -0.3402933783100649,
+   "ci95": [
+    -0.3681429255347451,
+    -0.31353866117371415
+   ]
+  },
+  "graph: graph_sort_variance - correlational": {
+   "mean": -0.2088776318431295,
+   "ci95": [
+    -0.24380410534484978,
+    -0.17404698092380613
+   ]
+  },
+  "graph: graph_sort_variance_desc - correlational": {
+   "mean": -0.21116467608266432,
+   "ci95": [
+    -0.24868940187821414,
+    -0.1735326384102816
+   ]
+  },
+  "graph: graph_sort_r2 - correlational": {
+   "mean": -0.36318223976275993,
+   "ci95": [
+    -0.39404328386313225,
+    -0.33163609565943974
+   ]
+  },
+  "graph: graph_sort_r2_desc - correlational": {
+   "mean": -0.04152350623704543,
+   "ci95": [
+    -0.0834242874742634,
+    0.0010333458582053308
+   ]
+  },
+  "graph: graph_sort_name - correlational": {
+   "mean": -0.21840700335992097,
+   "ci95": [
+    -0.24822771376755573,
+    -0.19006834526570557
+   ]
+  },
+  "graph: graph_question - correlational": {
+   "mean": -0.2858391460009525,
+   "ci95": [
+    -0.31991877451025236,
+    -0.2511324774908607
+   ]
+  },
+  "graph: graph_question_skeleton - correlational": {
+   "mean": -0.15112680941590487,
+   "ci95": [
+    -0.1861934444476123,
+    -0.11656071838491394
+   ]
+  },
+  "graph: predict_midpoint - correlational": {
+   "mean": -0.8214590296854033,
+   "ci95": [
+    -0.8476068300820064,
+    -0.7954424005806771
+   ]
+  },
+  "graph: predict_obs_mean - correlational": {
+   "mean": -0.8214590296854033,
+   "ci95": [
+    -0.8476068300820064,
+    -0.7954424005806771
+   ]
+  },
+  "graph: predict_conditioning - correlational": {
+   "mean": -0.8214590296854033,
+   "ci95": [
+    -0.8476068300820064,
+    -0.7954424005806771
+   ]
+  },
+  "graph: cf_obs_mean - correlational": {
+   "mean": -0.8214590296854033,
+   "ci95": [
+    -0.8476068300820064,
+    -0.7954424005806771
+   ]
+  },
+  "graph: cf_no_change - correlational": {
+   "mean": -0.8214590296854033,
+   "ci95": [
+    -0.8476068300820064,
+    -0.7954424005806771
+   ]
+  },
+  "graph: cf_conditioning - correlational": {
+   "mean": -0.8214590296854033,
+   "ci95": [
+    -0.8476068300820064,
+    -0.7954424005806771
+   ]
+  },
+  "graph: decide_cheapest - correlational": {
+   "mean": -0.8214590296854033,
+   "ci95": [
+    -0.8476068300820064,
+    -0.7954424005806771
+   ]
+  },
+  "graph: decide_max_cost - correlational": {
+   "mean": -0.8214590296854033,
+   "ci95": [
+    -0.8476068300820064,
+    -0.7954424005806771
+   ]
+  },
+  "graph: decide_most_vars - correlational": {
+   "mean": -0.8214590296854033,
+   "ci95": [
+    -0.8476068300820064,
+    -0.7954424005806771
+   ]
+  },
+  "graph: decide_corr_sign - correlational": {
+   "mean": -0.8214590296854033,
+   "ci95": [
+    -0.8476068300820064,
+    -0.7954424005806771
+   ]
+  },
+  "graph: best - correlational": {
+   "mean": -0.2858391460009525,
+   "ci95": [
+    -0.31991877451025236,
+    -0.2511324774908607
+   ]
+  },
+  "predict: random - correlational": {
+   "mean": -0.7435751983972103,
+   "ci95": [
+    -0.7678769861797278,
+    -0.7188318270036057
+   ]
+  },
+  "predict: exploit - correlational": {
+   "mean": -0.16681905523301005,
+   "ci95": [
+    -0.18250406295093866,
+    -0.15055248462525406
+   ]
+  },
+  "predict: graph_complete - correlational": {
+   "mean": -0.16681905523301005,
+   "ci95": [
+    -0.18250406295093866,
+    -0.15055248462525406
+   ]
+  },
+  "predict: graph_sort_variance - correlational": {
+   "mean": -0.16681905523301005,
+   "ci95": [
+    -0.18250406295093866,
+    -0.15055248462525406
+   ]
+  },
+  "predict: graph_sort_variance_desc - correlational": {
+   "mean": -0.16681905523301005,
+   "ci95": [
+    -0.18250406295093866,
+    -0.15055248462525406
+   ]
+  },
+  "predict: graph_sort_r2 - correlational": {
+   "mean": -0.16681905523301005,
+   "ci95": [
+    -0.18250406295093866,
+    -0.15055248462525406
+   ]
+  },
+  "predict: graph_sort_r2_desc - correlational": {
+   "mean": -0.16681905523301005,
+   "ci95": [
+    -0.18250406295093866,
+    -0.15055248462525406
+   ]
+  },
+  "predict: graph_sort_name - correlational": {
+   "mean": -0.16681905523301005,
+   "ci95": [
+    -0.18250406295093866,
+    -0.15055248462525406
+   ]
+  },
+  "predict: graph_question - correlational": {
+   "mean": -0.16681905523301005,
+   "ci95": [
+    -0.18250406295093866,
+    -0.15055248462525406
+   ]
+  },
+  "predict: graph_question_skeleton - correlational": {
+   "mean": -0.16681905523301005,
+   "ci95": [
+    -0.18250406295093866,
+    -0.15055248462525406
+   ]
+  },
+  "predict: predict_midpoint - correlational": {
+   "mean": -0.16681905523301005,
+   "ci95": [
+    -0.18250406295093866,
+    -0.15055248462525406
+   ]
+  },
+  "predict: predict_obs_mean - correlational": {
+   "mean": -0.07260691704052077,
+   "ci95": [
+    -0.08803814733685345,
+    -0.056718839068486834
+   ]
+  },
+  "predict: predict_conditioning - correlational": {
+   "mean": -0.04803700766605707,
+   "ci95": [
+    -0.06475635164811173,
+    -0.031126321299758376
+   ]
+  },
+  "predict: cf_obs_mean - correlational": {
+   "mean": -0.16681905523301005,
+   "ci95": [
+    -0.18250406295093866,
+    -0.15055248462525406
+   ]
+  },
+  "predict: cf_no_change - correlational": {
+   "mean": -0.16681905523301005,
+   "ci95": [
+    -0.18250406295093866,
+    -0.15055248462525406
+   ]
+  },
+  "predict: cf_conditioning - correlational": {
+   "mean": -0.16681905523301005,
+   "ci95": [
+    -0.18250406295093866,
+    -0.15055248462525406
+   ]
+  },
+  "predict: decide_cheapest - correlational": {
+   "mean": -0.16681905523301005,
+   "ci95": [
+    -0.18250406295093866,
+    -0.15055248462525406
+   ]
+  },
+  "predict: decide_max_cost - correlational": {
+   "mean": -0.16681905523301005,
+   "ci95": [
+    -0.18250406295093866,
+    -0.15055248462525406
+   ]
+  },
+  "predict: decide_most_vars - correlational": {
+   "mean": -0.16681905523301005,
+   "ci95": [
+    -0.18250406295093866,
+    -0.15055248462525406
+   ]
+  },
+  "predict: decide_corr_sign - correlational": {
+   "mean": -0.16681905523301005,
+   "ci95": [
+    -0.18250406295093866,
+    -0.15055248462525406
+   ]
+  },
+  "predict: best - correlational": {
+   "mean": -0.04803700766605707,
+   "ci95": [
+    -0.06475635164811173,
+    -0.031126321299758376
+   ]
+  },
+  "counterfactual: random - correlational": {
+   "mean": -0.7773362579407642,
+   "ci95": [
+    -0.8043706855869501,
+    -0.7513628111342886
+   ]
+  },
+  "counterfactual: exploit - correlational": {
+   "mean": -0.35441141086910366,
+   "ci95": [
+    -0.37297708864780904,
+    -0.3360476604424095
+   ]
+  },
+  "counterfactual: graph_complete - correlational": {
+   "mean": -0.35441141086910366,
+   "ci95": [
+    -0.37297708864780904,
+    -0.3360476604424095
+   ]
+  },
+  "counterfactual: graph_sort_variance - correlational": {
+   "mean": -0.35441141086910366,
+   "ci95": [
+    -0.37297708864780904,
+    -0.3360476604424095
+   ]
+  },
+  "counterfactual: graph_sort_variance_desc - correlational": {
+   "mean": -0.35441141086910366,
+   "ci95": [
+    -0.37297708864780904,
+    -0.3360476604424095
+   ]
+  },
+  "counterfactual: graph_sort_r2 - correlational": {
+   "mean": -0.35441141086910366,
+   "ci95": [
+    -0.37297708864780904,
+    -0.3360476604424095
+   ]
+  },
+  "counterfactual: graph_sort_r2_desc - correlational": {
+   "mean": -0.35441141086910366,
+   "ci95": [
+    -0.37297708864780904,
+    -0.3360476604424095
+   ]
+  },
+  "counterfactual: graph_sort_name - correlational": {
+   "mean": -0.35441141086910366,
+   "ci95": [
+    -0.37297708864780904,
+    -0.3360476604424095
+   ]
+  },
+  "counterfactual: graph_question - correlational": {
+   "mean": -0.35441141086910366,
+   "ci95": [
+    -0.37297708864780904,
+    -0.3360476604424095
+   ]
+  },
+  "counterfactual: graph_question_skeleton - correlational": {
+   "mean": -0.35441141086910366,
+   "ci95": [
+    -0.37297708864780904,
+    -0.3360476604424095
+   ]
+  },
+  "counterfactual: predict_midpoint - correlational": {
+   "mean": -0.35441141086910366,
+   "ci95": [
+    -0.37297708864780904,
+    -0.3360476604424095
+   ]
+  },
+  "counterfactual: predict_obs_mean - correlational": {
+   "mean": -0.35441141086910366,
+   "ci95": [
+    -0.37297708864780904,
+    -0.3360476604424095
+   ]
+  },
+  "counterfactual: predict_conditioning - correlational": {
+   "mean": -0.35441141086910366,
+   "ci95": [
+    -0.37297708864780904,
+    -0.3360476604424095
+   ]
+  },
+  "counterfactual: cf_obs_mean - correlational": {
+   "mean": -0.32834447836403524,
+   "ci95": [
+    -0.34679572790284274,
+    -0.30994031370727265
+   ]
+  },
+  "counterfactual: cf_no_change - correlational": {
+   "mean": -0.08691295704756763,
+   "ci95": [
+    -0.10473645927558174,
+    -0.06887920352096114
+   ]
+  },
+  "counterfactual: cf_conditioning - correlational": {
+   "mean": -0.06175619726990446,
+   "ci95": [
+    -0.08085955594119829,
+    -0.043505829298069294
+   ]
+  },
+  "counterfactual: decide_cheapest - correlational": {
+   "mean": -0.35441141086910366,
+   "ci95": [
+    -0.37297708864780904,
+    -0.3360476604424095
+   ]
+  },
+  "counterfactual: decide_max_cost - correlational": {
+   "mean": -0.35441141086910366,
+   "ci95": [
+    -0.37297708864780904,
+    -0.3360476604424095
+   ]
+  },
+  "counterfactual: decide_most_vars - correlational": {
+   "mean": -0.35441141086910366,
+   "ci95": [
+    -0.37297708864780904,
+    -0.3360476604424095
+   ]
+  },
+  "counterfactual: decide_corr_sign - correlational": {
+   "mean": -0.35441141086910366,
+   "ci95": [
+    -0.37297708864780904,
+    -0.3360476604424095
+   ]
+  },
+  "counterfactual: best - correlational": {
+   "mean": -0.06175619726990446,
+   "ci95": [
+    -0.08085955594119829,
+    -0.043505829298069294
+   ]
+  },
+  "decide: random - correlational": {
+   "mean": -0.5495068726982574,
+   "ci95": [
+    -0.6001567306056093,
+    -0.4970850534788173
+   ]
+  },
+  "decide: exploit - correlational": {
+   "mean": -1.6341269422885252,
+   "ci95": [
+    -1.6671694179697751,
+    -1.5999467145322657
+   ]
+  },
+  "decide: graph_complete - correlational": {
+   "mean": -0.5109731270037355,
+   "ci95": [
+    -0.5521133172020868,
+    -0.4698657802948169
+   ]
+  },
+  "decide: graph_sort_variance - correlational": {
+   "mean": -0.5109731270037355,
+   "ci95": [
+    -0.5521133172020868,
+    -0.4698657802948169
+   ]
+  },
+  "decide: graph_sort_variance_desc - correlational": {
+   "mean": -0.5109731270037355,
+   "ci95": [
+    -0.5521133172020868,
+    -0.4698657802948169
+   ]
+  },
+  "decide: graph_sort_r2 - correlational": {
+   "mean": -0.5109731270037355,
+   "ci95": [
+    -0.5521133172020868,
+    -0.4698657802948169
+   ]
+  },
+  "decide: graph_sort_r2_desc - correlational": {
+   "mean": -0.5109731270037355,
+   "ci95": [
+    -0.5521133172020868,
+    -0.4698657802948169
+   ]
+  },
+  "decide: graph_sort_name - correlational": {
+   "mean": -0.5109731270037355,
+   "ci95": [
+    -0.5521133172020868,
+    -0.4698657802948169
+   ]
+  },
+  "decide: graph_question - correlational": {
+   "mean": -0.5109731270037355,
+   "ci95": [
+    -0.5521133172020868,
+    -0.4698657802948169
+   ]
+  },
+  "decide: graph_question_skeleton - correlational": {
+   "mean": -0.5109731270037355,
+   "ci95": [
+    -0.5521133172020868,
+    -0.4698657802948169
+   ]
+  },
+  "decide: predict_midpoint - correlational": {
+   "mean": -0.5109731270037355,
+   "ci95": [
+    -0.5521133172020868,
+    -0.4698657802948169
+   ]
+  },
+  "decide: predict_obs_mean - correlational": {
+   "mean": -0.5109731270037355,
+   "ci95": [
+    -0.5521133172020868,
+    -0.4698657802948169
+   ]
+  },
+  "decide: predict_conditioning - correlational": {
+   "mean": -0.5109731270037355,
+   "ci95": [
+    -0.5521133172020868,
+    -0.4698657802948169
+   ]
+  },
+  "decide: cf_obs_mean - correlational": {
+   "mean": -0.5109731270037355,
+   "ci95": [
+    -0.5521133172020868,
+    -0.4698657802948169
+   ]
+  },
+  "decide: cf_no_change - correlational": {
+   "mean": -0.5109731270037355,
+   "ci95": [
+    -0.5521133172020868,
+    -0.4698657802948169
+   ]
+  },
+  "decide: cf_conditioning - correlational": {
+   "mean": -0.5109731270037355,
+   "ci95": [
+    -0.5521133172020868,
+    -0.4698657802948169
+   ]
+  },
+  "decide: decide_cheapest - correlational": {
+   "mean": -0.5049335835959571,
+   "ci95": [
+    -0.5491572202357399,
+    -0.4595996889454566
+   ]
+  },
+  "decide: decide_max_cost - correlational": {
+   "mean": -0.5103109760802451,
+   "ci95": [
+    -0.5549889100408552,
+    -0.46471915065233904
+   ]
+  },
+  "decide: decide_most_vars - correlational": {
+   "mean": -0.6198473782594108,
+   "ci95": [
+    -0.6661952537438388,
+    -0.5736612599139047
+   ]
+  },
+  "decide: decide_corr_sign - correlational": {
+   "mean": 0.18192163707927228,
+   "ci95": [
+    0.14522320493657834,
+    0.21935897176035843
+   ]
+  },
+  "decide: best - correlational": {
+   "mean": 0.18192163707927228,
+   "ci95": [
+    0.14522320493657834,
+    0.21935897176035843
+   ]
+  },
+  "composite: random - correlational": {
+   "mean": -0.64292450373131,
+   "ci95": [
+    -0.6663844973019721,
+    -0.618972402729776
+   ]
+  },
+  "composite: exploit - correlational": {
+   "mean": -0.7442041095190105,
+   "ci95": [
+    -0.76237471745044,
+    -0.7260292218820175
+   ]
+  },
+  "composite: graph_complete - correlational": {
+   "mean": -0.3431242428539786,
+   "ci95": [
+    -0.3617530188221117,
+    -0.32480551997754414
+   ]
+  },
+  "composite: graph_sort_variance - correlational": {
+   "mean": -0.31027030623724466,
+   "ci95": [
+    -0.33019941654444823,
+    -0.2902240659989218
+   ]
+  },
+  "composite: graph_sort_variance_desc - correlational": {
+   "mean": -0.3108420672971284,
+   "ci95": [
+    -0.33145542572181835,
+    -0.29040646615851873
+   ]
+  },
+  "composite: graph_sort_r2 - correlational": {
+   "mean": -0.34884645821715227,
+   "ci95": [
+    -0.3679386642339843,
+    -0.32976579236480835
+   ]
+  },
+  "composite: graph_sort_r2_desc - correlational": {
+   "mean": -0.26843177483572367,
+   "ci95": [
+    -0.28996847769077194,
+    -0.2470360492008033
+   ]
+  },
+  "composite: graph_sort_name - correlational": {
+   "mean": -0.31265264911644247,
+   "ci95": [
+    -0.330909988940631,
+    -0.29462647719439794
+   ]
+  },
+  "composite: graph_question - correlational": {
+   "mean": -0.32951068477670037,
+   "ci95": [
+    -0.34948776786796787,
+    -0.3095520921074195
+   ]
+  },
+  "composite: graph_question_skeleton - correlational": {
+   "mean": -0.29583260063043854,
+   "ci95": [
+    -0.3158718957941707,
+    -0.27641148500361584
+   ]
+  },
+  "composite: predict_midpoint - correlational": {
+   "mean": -0.4634156556978131,
+   "ci95": [
+    -0.4826357198105154,
+    -0.4442506360554391
+   ]
+  },
+  "composite: predict_obs_mean - correlational": {
+   "mean": -0.43986262114969077,
+   "ci95": [
+    -0.4589246302003324,
+    -0.4208062239897047
+   ]
+  },
+  "composite: predict_conditioning - correlational": {
+   "mean": -0.4337201438060748,
+   "ci95": [
+    -0.4534205278613356,
+    -0.41427638094449315
+   ]
+  },
+  "composite: cf_obs_mean - correlational": {
+   "mean": -0.456898922571546,
+   "ci95": [
+    -0.47610212782303074,
+    -0.4377508292662387
+   ]
+  },
+  "composite: cf_no_change - correlational": {
+   "mean": -0.3965410422424291,
+   "ci95": [
+    -0.41562761962184,
+    -0.37746978951171106
+   ]
+  },
+  "composite: cf_conditioning - correlational": {
+   "mean": -0.3902518522980133,
+   "ci95": [
+    -0.40939900635791554,
+    -0.37107131816059336
+   ]
+  },
+  "composite: decide_cheapest - correlational": {
+   "mean": -0.46190576984586845,
+   "ci95": [
+    -0.48135186321903356,
+    -0.44224997680247613
+   ]
+  },
+  "composite: decide_max_cost - correlational": {
+   "mean": -0.46325011796694054,
+   "ci95": [
+    -0.482488582094149,
+    -0.44355933740605097
+   ]
+  },
+  "composite: decide_most_vars - correlational": {
+   "mean": -0.4906342185117319,
+   "ci95": [
+    -0.5105051606680205,
+    -0.47118938613819034
+   ]
+  },
+  "composite: decide_corr_sign - correlational": {
+   "mean": -0.29019196467706115,
+   "ci95": [
+    -0.3084555275000803,
+    -0.2714496129725583
+   ]
+  },
+  "composite: best - correlational": {
+   "mean": -0.05342767846441045,
+   "ci95": [
+    -0.07361641827770343,
+    -0.03334271207898507
+   ]
+  },
+  "reward: random - correlational": {
+   "mean": -0.321462251865655,
+   "ci95": [
+    -0.33319224865098607,
+    -0.309486201364888
+   ]
+  },
+  "reward: exploit - correlational": {
+   "mean": -0.37210205475950525,
+   "ci95": [
+    -0.38118735872522,
+    -0.36301461094100873
+   ]
+  },
+  "reward: graph_complete - correlational": {
+   "mean": -0.1715621214269893,
+   "ci95": [
+    -0.18087650941105587,
+    -0.16240275998877207
+   ]
+  },
+  "reward: graph_sort_variance - correlational": {
+   "mean": -0.15513515311862233,
+   "ci95": [
+    -0.16509970827222412,
+    -0.1451120329994609
+   ]
+  },
+  "reward: graph_sort_variance_desc - correlational": {
+   "mean": -0.1554210336485642,
+   "ci95": [
+    -0.1657277128609092,
+    -0.14520323307925936
+   ]
+  },
+  "reward: graph_sort_r2 - correlational": {
+   "mean": -0.17442322910857613,
+   "ci95": [
+    -0.18396933211699218,
+    -0.16488289618240418
+   ]
+  },
+  "reward: graph_sort_r2_desc - correlational": {
+   "mean": -0.13421588741786183,
+   "ci95": [
+    -0.14498423884538597,
+    -0.12351802460040165
+   ]
+  },
+  "reward: graph_sort_name - correlational": {
+   "mean": -0.1563263245582213,
+   "ci95": [
+    -0.16545499447031548,
+    -0.14731323859719897
+   ]
+  },
+  "reward: graph_question - correlational": {
+   "mean": -0.1647553423883502,
+   "ci95": [
+    -0.17474388393398393,
+    -0.15477604605370976
+   ]
+  },
+  "reward: graph_question_skeleton - correlational": {
+   "mean": -0.14791630031521924,
+   "ci95": [
+    -0.15793594789708534,
+    -0.13820574250180792
+   ]
+  },
+  "reward: predict_midpoint - correlational": {
+   "mean": -0.23170782784890656,
+   "ci95": [
+    -0.24131785990525773,
+    -0.2221253180277195
+   ]
+  },
+  "reward: predict_obs_mean - correlational": {
+   "mean": -0.21993131057484538,
+   "ci95": [
+    -0.2294623151001662,
+    -0.21040311199485234
+   ]
+  },
+  "reward: predict_conditioning - correlational": {
+   "mean": -0.21686007190303744,
+   "ci95": [
+    -0.2267102639306678,
+    -0.2071381904722466
+   ]
+  },
+  "reward: cf_obs_mean - correlational": {
+   "mean": -0.228449461285773,
+   "ci95": [
+    -0.23805106391151537,
+    -0.21887541463311933
+   ]
+  },
+  "reward: cf_no_change - correlational": {
+   "mean": -0.1982705211212146,
+   "ci95": [
+    -0.20781380981092,
+    -0.18873489475585553
+   ]
+  },
+  "reward: cf_conditioning - correlational": {
+   "mean": -0.19512592614900665,
+   "ci95": [
+    -0.20469950317895774,
+    -0.18553565908029668
+   ]
+  },
+  "reward: decide_cheapest - correlational": {
+   "mean": -0.23095288492293423,
+   "ci95": [
+    -0.24067593160951678,
+    -0.2211249884012381
+   ]
+  },
+  "reward: decide_max_cost - correlational": {
+   "mean": -0.23162505898347027,
+   "ci95": [
+    -0.2412442910470745,
+    -0.22177966870302548
+   ]
+  },
+  "reward: decide_most_vars - correlational": {
+   "mean": -0.24531710925586594,
+   "ci95": [
+    -0.25525258033401027,
+    -0.23559469306909517
+   ]
+  },
+  "reward: decide_corr_sign - correlational": {
+   "mean": -0.14509598233853058,
+   "ci95": [
+    -0.15422776375004016,
+    -0.13572480648627916
+   ]
+  },
+  "reward: best - correlational": {
+   "mean": -0.02671383923220522,
+   "ci95": [
+    -0.03680820913885172,
+    -0.016671356039492536
+   ]
+  }
+ },
+ "by_family": {
+  "chain": {
+   "n_worlds": 263,
+   "means": {
+    "graph": {
+     "correlational": 0.3442395443732574,
+     "random": 0.01692592805986276,
+     "exploit": -0.31351749200502527,
+     "graph_complete": 0.13138553959597118,
+     "graph_sort_variance": 0.2663156517597337,
+     "graph_sort_variance_desc": 0.2912566830487869,
+     "graph_sort_r2": 0.2117014736986145,
+     "graph_sort_r2_desc": 0.33440440439866187,
+     "graph_sort_name": 0.2676067265428565,
+     "graph_question": 0.19321441848482124,
+     "graph_question_skeleton": 0.37367048042952916,
+     "predict_midpoint": -0.31351749200502527,
+     "predict_obs_mean": -0.31351749200502527,
+     "predict_conditioning": -0.31351749200502527,
+     "cf_obs_mean": -0.31351749200502527,
+     "cf_no_change": -0.31351749200502527,
+     "cf_conditioning": -0.31351749200502527,
+     "decide_cheapest": -0.31351749200502527,
+     "decide_max_cost": -0.31351749200502527,
+     "decide_most_vars": -0.31351749200502527,
+     "decide_corr_sign": -0.31351749200502527,
+     "best": 0.19321441848482124
+    },
+    "predict": {
+     "correlational": 0.7050374542872722,
+     "random": 0.028676856149090164,
+     "exploit": 0.5665269454429414,
+     "graph_complete": 0.5665269454429414,
+     "graph_sort_variance": 0.5665269454429414,
+     "graph_sort_variance_desc": 0.5665269454429414,
+     "graph_sort_r2": 0.5665269454429414,
+     "graph_sort_r2_desc": 0.5665269454429414,
+     "graph_sort_name": 0.5665269454429414,
+     "graph_question": 0.5665269454429414,
+     "graph_question_skeleton": 0.5665269454429414,
+     "predict_midpoint": 0.5665269454429414,
+     "predict_obs_mean": 0.6426822808602743,
+     "predict_conditioning": 0.7193569623901899,
+     "cf_obs_mean": 0.5665269454429414,
+     "cf_no_change": 0.5665269454429414,
+     "cf_conditioning": 0.5665269454429414,
+     "decide_cheapest": 0.5665269454429414,
+     "decide_max_cost": 0.5665269454429414,
+     "decide_most_vars": 0.5665269454429414,
+     "decide_corr_sign": 0.5665269454429414,
+     "best": 0.7193569623901899
+    },
+    "counterfactual": {
+     "correlational": 0.7476518218093966,
+     "random": 0.03412742277231954,
+     "exploit": 0.41767516325291665,
+     "graph_complete": 0.41767516325291665,
+     "graph_sort_variance": 0.41767516325291665,
+     "graph_sort_variance_desc": 0.41767516325291665,
+     "graph_sort_r2": 0.41767516325291665,
+     "graph_sort_r2_desc": 0.41767516325291665,
+     "graph_sort_name": 0.41767516325291665,
+     "graph_question": 0.41767516325291665,
+     "graph_question_skeleton": 0.41767516325291665,
+     "predict_midpoint": 0.41767516325291665,
+     "predict_obs_mean": 0.41767516325291665,
+     "predict_conditioning": 0.41767516325291665,
+     "cf_obs_mean": 0.44706971253890193,
+     "cf_no_change": 0.6262812528267339,
+     "cf_conditioning": 0.7834909630632815,
+     "decide_cheapest": 0.41767516325291665,
+     "decide_max_cost": 0.41767516325291665,
+     "decide_most_vars": 0.41767516325291665,
+     "decide_corr_sign": 0.41767516325291665,
+     "best": 0.7834909630632815
+    },
+    "decide": {
+     "correlational": 0.5467734161233009,
+     "random": 0.09609268229559521,
+     "exploit": -1.0,
+     "graph_complete": 0.14875657370415749,
+     "graph_sort_variance": 0.14875657370415749,
+     "graph_sort_variance_desc": 0.14875657370415749,
+     "graph_sort_r2": 0.14875657370415749,
+     "graph_sort_r2_desc": 0.14875657370415749,
+     "graph_sort_name": 0.14875657370415749,
+     "graph_question": 0.14875657370415749,
+     "graph_question_skeleton": 0.14875657370415749,
+     "predict_midpoint": 0.14875657370415749,
+     "predict_obs_mean": 0.14875657370415749,
+     "predict_conditioning": 0.14875657370415749,
+     "cf_obs_mean": 0.14875657370415749,
+     "cf_no_change": 0.14875657370415749,
+     "cf_conditioning": 0.14875657370415749,
+     "decide_cheapest": 0.17397874931657803,
+     "decide_max_cost": 0.0924309705017164,
+     "decide_most_vars": 0.025302176464018073,
+     "decide_corr_sign": 0.762532702564563,
+     "best": 0.762532702564563
+    },
+    "composite": {
+     "correlational": 0.5859255591483068,
+     "random": 0.04395572231921692,
+     "exploit": -0.0823288458272918,
+     "graph_complete": 0.31608605549899665,
+     "graph_sort_variance": 0.34981858353993733,
+     "graph_sort_variance_desc": 0.3560538413622006,
+     "graph_sort_r2": 0.3361650390246575,
+     "graph_sort_r2_desc": 0.36684077169966933,
+     "graph_sort_name": 0.350141352235718,
+     "graph_question": 0.33154327522120913,
+     "graph_question_skeleton": 0.3766572907073861,
+     "predict_midpoint": 0.20486029759874755,
+     "predict_obs_mean": 0.2238991314530808,
+     "predict_conditioning": 0.24306780183555968,
+     "cf_obs_mean": 0.21220893492024387,
+     "cf_no_change": 0.2570118199922019,
+     "cf_conditioning": 0.2963142475513388,
+     "decide_cheapest": 0.21116584150185272,
+     "decide_max_cost": 0.19077889679813728,
+     "decide_most_vars": 0.1739966982887127,
+     "decide_corr_sign": 0.35830432981384885,
+     "best": 0.6146487616257139
+    },
+    "reward": {
+     "correlational": 0.7929627795741534,
+     "random": 0.5219778611596085,
+     "exploit": 0.4588355770863541,
+     "graph_complete": 0.6580430277494983,
+     "graph_sort_variance": 0.6749092917699685,
+     "graph_sort_variance_desc": 0.6780269206811003,
+     "graph_sort_r2": 0.6680825195123288,
+     "graph_sort_r2_desc": 0.6834203858498347,
+     "graph_sort_name": 0.6750706761178591,
+     "graph_question": 0.6657716376106045,
+     "graph_question_skeleton": 0.688328645353693,
+     "predict_midpoint": 0.6024301487993738,
+     "predict_obs_mean": 0.6119495657265404,
+     "predict_conditioning": 0.6215339009177798,
+     "cf_obs_mean": 0.6061044674601219,
+     "cf_no_change": 0.628505909996101,
+     "cf_conditioning": 0.6481571237756694,
+     "decide_cheapest": 0.6055829207509262,
+     "decide_max_cost": 0.5953894483990686,
+     "decide_most_vars": 0.5869983491443563,
+     "decide_corr_sign": 0.6791521649069244,
+     "best": 0.807324380812857
+    }
+   },
+   "pairs": {
+    "graph: random - correlational": {
+     "mean": -0.3273136163133946,
+     "ci95": [
+      -0.40204615198356075,
+      -0.25151887048183447
+     ]
+    },
+    "graph: exploit - correlational": {
+     "mean": -0.6577570363782828,
+     "ci95": [
+      -0.715187806081457,
+      -0.5997273001361597
+     ]
+    },
+    "graph: graph_complete - correlational": {
+     "mean": -0.2128540047772862,
+     "ci95": [
+      -0.2611603626691598,
+      -0.1644041937771735
+     ]
+    },
+    "graph: graph_sort_variance - correlational": {
+     "mean": -0.07792389261352366,
+     "ci95": [
+      -0.1421939894140971,
+      -0.014814466581931309
+     ]
+    },
+    "graph: graph_sort_variance_desc - correlational": {
+     "mean": -0.052982861324470464,
+     "ci95": [
+      -0.12893050159153163,
+      0.02419294008241963
+     ]
+    },
+    "graph: graph_sort_r2 - correlational": {
+     "mean": -0.13253807067464288,
+     "ci95": [
+      -0.1931418925364121,
+      -0.07147831602468051
+     ]
+    },
+    "graph: graph_sort_r2_desc - correlational": {
+     "mean": -0.009835139974595463,
+     "ci95": [
+      -0.07205408493749456,
+      0.05160753093085459
+     ]
+    },
+    "graph: graph_sort_name - correlational": {
+     "mean": -0.07663281783040082,
+     "ci95": [
+      -0.1251260921205788,
+      -0.02937221897455075
+     ]
+    },
+    "graph: graph_question - correlational": {
+     "mean": -0.1510251258884361,
+     "ci95": [
+      -0.21952260130327894,
+      -0.08209728213043091
+     ]
+    },
+    "graph: graph_question_skeleton - correlational": {
+     "mean": 0.02943093605627177,
+     "ci95": [
+      -0.04130640556988614,
+      0.0986003326887109
+     ]
+    },
+    "graph: predict_midpoint - correlational": {
+     "mean": -0.6577570363782828,
+     "ci95": [
+      -0.715187806081457,
+      -0.5997273001361597
+     ]
+    },
+    "graph: predict_obs_mean - correlational": {
+     "mean": -0.6577570363782828,
+     "ci95": [
+      -0.715187806081457,
+      -0.5997273001361597
+     ]
+    },
+    "graph: predict_conditioning - correlational": {
+     "mean": -0.6577570363782828,
+     "ci95": [
+      -0.715187806081457,
+      -0.5997273001361597
+     ]
+    },
+    "graph: cf_obs_mean - correlational": {
+     "mean": -0.6577570363782828,
+     "ci95": [
+      -0.715187806081457,
+      -0.5997273001361597
+     ]
+    },
+    "graph: cf_no_change - correlational": {
+     "mean": -0.6577570363782828,
+     "ci95": [
+      -0.715187806081457,
+      -0.5997273001361597
+     ]
+    },
+    "graph: cf_conditioning - correlational": {
+     "mean": -0.6577570363782828,
+     "ci95": [
+      -0.715187806081457,
+      -0.5997273001361597
+     ]
+    },
+    "graph: decide_cheapest - correlational": {
+     "mean": -0.6577570363782828,
+     "ci95": [
+      -0.715187806081457,
+      -0.5997273001361597
+     ]
+    },
+    "graph: decide_max_cost - correlational": {
+     "mean": -0.6577570363782828,
+     "ci95": [
+      -0.715187806081457,
+      -0.5997273001361597
+     ]
+    },
+    "graph: decide_most_vars - correlational": {
+     "mean": -0.6577570363782828,
+     "ci95": [
+      -0.715187806081457,
+      -0.5997273001361597
+     ]
+    },
+    "graph: decide_corr_sign - correlational": {
+     "mean": -0.6577570363782828,
+     "ci95": [
+      -0.715187806081457,
+      -0.5997273001361597
+     ]
+    },
+    "graph: best - correlational": {
+     "mean": -0.1510251258884361,
+     "ci95": [
+      -0.21952260130327894,
+      -0.08209728213043091
+     ]
+    },
+    "predict: random - correlational": {
+     "mean": -0.6763605981381821,
+     "ci95": [
+      -0.7248723462578307,
+      -0.6273850420179977
+     ]
+    },
+    "predict: exploit - correlational": {
+     "mean": -0.13851050884433083,
+     "ci95": [
+      -0.17164392670036813,
+      -0.10561895813614203
+     ]
+    },
+    "predict: graph_complete - correlational": {
+     "mean": -0.13851050884433083,
+     "ci95": [
+      -0.17164392670036813,
+      -0.10561895813614203
+     ]
+    },
+    "predict: graph_sort_variance - correlational": {
+     "mean": -0.13851050884433083,
+     "ci95": [
+      -0.17164392670036813,
+      -0.10561895813614203
+     ]
+    },
+    "predict: graph_sort_variance_desc - correlational": {
+     "mean": -0.13851050884433083,
+     "ci95": [
+      -0.17164392670036813,
+      -0.10561895813614203
+     ]
+    },
+    "predict: graph_sort_r2 - correlational": {
+     "mean": -0.13851050884433083,
+     "ci95": [
+      -0.17164392670036813,
+      -0.10561895813614203
+     ]
+    },
+    "predict: graph_sort_r2_desc - correlational": {
+     "mean": -0.13851050884433083,
+     "ci95": [
+      -0.17164392670036813,
+      -0.10561895813614203
+     ]
+    },
+    "predict: graph_sort_name - correlational": {
+     "mean": -0.13851050884433083,
+     "ci95": [
+      -0.17164392670036813,
+      -0.10561895813614203
+     ]
+    },
+    "predict: graph_question - correlational": {
+     "mean": -0.13851050884433083,
+     "ci95": [
+      -0.17164392670036813,
+      -0.10561895813614203
+     ]
+    },
+    "predict: graph_question_skeleton - correlational": {
+     "mean": -0.13851050884433083,
+     "ci95": [
+      -0.17164392670036813,
+      -0.10561895813614203
+     ]
+    },
+    "predict: predict_midpoint - correlational": {
+     "mean": -0.13851050884433083,
+     "ci95": [
+      -0.17164392670036813,
+      -0.10561895813614203
+     ]
+    },
+    "predict: predict_obs_mean - correlational": {
+     "mean": -0.062355173426997756,
+     "ci95": [
+      -0.09373221516904064,
+      -0.0306395229988717
+     ]
+    },
+    "predict: predict_conditioning - correlational": {
+     "mean": 0.014319508102917735,
+     "ci95": [
+      -0.020005536548559338,
+      0.04784605418939532
+     ]
+    },
+    "predict: cf_obs_mean - correlational": {
+     "mean": -0.13851050884433083,
+     "ci95": [
+      -0.17164392670036813,
+      -0.10561895813614203
+     ]
+    },
+    "predict: cf_no_change - correlational": {
+     "mean": -0.13851050884433083,
+     "ci95": [
+      -0.17164392670036813,
+      -0.10561895813614203
+     ]
+    },
+    "predict: cf_conditioning - correlational": {
+     "mean": -0.13851050884433083,
+     "ci95": [
+      -0.17164392670036813,
+      -0.10561895813614203
+     ]
+    },
+    "predict: decide_cheapest - correlational": {
+     "mean": -0.13851050884433083,
+     "ci95": [
+      -0.17164392670036813,
+      -0.10561895813614203
+     ]
+    },
+    "predict: decide_max_cost - correlational": {
+     "mean": -0.13851050884433083,
+     "ci95": [
+      -0.17164392670036813,
+      -0.10561895813614203
+     ]
+    },
+    "predict: decide_most_vars - correlational": {
+     "mean": -0.13851050884433083,
+     "ci95": [
+      -0.17164392670036813,
+      -0.10561895813614203
+     ]
+    },
+    "predict: decide_corr_sign - correlational": {
+     "mean": -0.13851050884433083,
+     "ci95": [
+      -0.17164392670036813,
+      -0.10561895813614203
+     ]
+    },
+    "predict: best - correlational": {
+     "mean": 0.014319508102917735,
+     "ci95": [
+      -0.020005536548559338,
+      0.04784605418939532
+     ]
+    },
+    "counterfactual: random - correlational": {
+     "mean": -0.7135243990370771,
+     "ci95": [
+      -0.7686739103551148,
+      -0.6583751530576848
+     ]
+    },
+    "counterfactual: exploit - correlational": {
+     "mean": -0.32997665855648,
+     "ci95": [
+      -0.36753104049308755,
+      -0.2913799808546984
+     ]
+    },
+    "counterfactual: graph_complete - correlational": {
+     "mean": -0.32997665855648,
+     "ci95": [
+      -0.36753104049308755,
+      -0.2913799808546984
+     ]
+    },
+    "counterfactual: graph_sort_variance - correlational": {
+     "mean": -0.32997665855648,
+     "ci95": [
+      -0.36753104049308755,
+      -0.2913799808546984
+     ]
+    },
+    "counterfactual: graph_sort_variance_desc - correlational": {
+     "mean": -0.32997665855648,
+     "ci95": [
+      -0.36753104049308755,
+      -0.2913799808546984
+     ]
+    },
+    "counterfactual: graph_sort_r2 - correlational": {
+     "mean": -0.32997665855648,
+     "ci95": [
+      -0.36753104049308755,
+      -0.2913799808546984
+     ]
+    },
+    "counterfactual: graph_sort_r2_desc - correlational": {
+     "mean": -0.32997665855648,
+     "ci95": [
+      -0.36753104049308755,
+      -0.2913799808546984
+     ]
+    },
+    "counterfactual: graph_sort_name - correlational": {
+     "mean": -0.32997665855648,
+     "ci95": [
+      -0.36753104049308755,
+      -0.2913799808546984
+     ]
+    },
+    "counterfactual: graph_question - correlational": {
+     "mean": -0.32997665855648,
+     "ci95": [
+      -0.36753104049308755,
+      -0.2913799808546984
+     ]
+    },
+    "counterfactual: graph_question_skeleton - correlational": {
+     "mean": -0.32997665855648,
+     "ci95": [
+      -0.36753104049308755,
+      -0.2913799808546984
+     ]
+    },
+    "counterfactual: predict_midpoint - correlational": {
+     "mean": -0.32997665855648,
+     "ci95": [
+      -0.36753104049308755,
+      -0.2913799808546984
+     ]
+    },
+    "counterfactual: predict_obs_mean - correlational": {
+     "mean": -0.32997665855648,
+     "ci95": [
+      -0.36753104049308755,
+      -0.2913799808546984
+     ]
+    },
+    "counterfactual: predict_conditioning - correlational": {
+     "mean": -0.32997665855648,
+     "ci95": [
+      -0.36753104049308755,
+      -0.2913799808546984
+     ]
+    },
+    "counterfactual: cf_obs_mean - correlational": {
+     "mean": -0.30058210927049467,
+     "ci95": [
+      -0.33686699678828724,
+      -0.2629405506660585
+     ]
+    },
+    "counterfactual: cf_no_change - correlational": {
+     "mean": -0.12137056898266257,
+     "ci95": [
+      -0.16397186795280447,
+      -0.07877131391047963
+     ]
+    },
+    "counterfactual: cf_conditioning - correlational": {
+     "mean": 0.03583914125388482,
+     "ci95": [
+      -0.0007266276077861367,
+      0.07246046225963498
+     ]
+    },
+    "counterfactual: decide_cheapest - correlational": {
+     "mean": -0.32997665855648,
+     "ci95": [
+      -0.36753104049308755,
+      -0.2913799808546984
+     ]
+    },
+    "counterfactual: decide_max_cost - correlational": {
+     "mean": -0.32997665855648,
+     "ci95": [
+      -0.36753104049308755,
+      -0.2913799808546984
+     ]
+    },
+    "counterfactual: decide_most_vars - correlational": {
+     "mean": -0.32997665855648,
+     "ci95": [
+      -0.36753104049308755,
+      -0.2913799808546984
+     ]
+    },
+    "counterfactual: decide_corr_sign - correlational": {
+     "mean": -0.32997665855648,
+     "ci95": [
+      -0.36753104049308755,
+      -0.2913799808546984
+     ]
+    },
+    "counterfactual: best - correlational": {
+     "mean": 0.03583914125388482,
+     "ci95": [
+      -0.0007266276077861367,
+      0.07246046225963498
+     ]
+    },
+    "decide: random - correlational": {
+     "mean": -0.4506807338277057,
+     "ci95": [
+      -0.5496582264976079,
+      -0.34810384005980405
+     ]
+    },
+    "decide: exploit - correlational": {
+     "mean": -1.546773416123301,
+     "ci95": [
+      -1.614338698116988,
+      -1.4762465890242786
+     ]
+    },
+    "decide: graph_complete - correlational": {
+     "mean": -0.3980168424191436,
+     "ci95": [
+      -0.47469198103854393,
+      -0.3220443068538039
+     ]
+    },
+    "decide: graph_sort_variance - correlational": {
+     "mean": -0.3980168424191436,
+     "ci95": [
+      -0.47469198103854393,
+      -0.3220443068538039
+     ]
+    },
+    "decide: graph_sort_variance_desc - correlational": {
+     "mean": -0.3980168424191436,
+     "ci95": [
+      -0.47469198103854393,
+      -0.3220443068538039
+     ]
+    },
+    "decide: graph_sort_r2 - correlational": {
+     "mean": -0.3980168424191436,
+     "ci95": [
+      -0.47469198103854393,
+      -0.3220443068538039
+     ]
+    },
+    "decide: graph_sort_r2_desc - correlational": {
+     "mean": -0.3980168424191436,
+     "ci95": [
+      -0.47469198103854393,
+      -0.3220443068538039
+     ]
+    },
+    "decide: graph_sort_name - correlational": {
+     "mean": -0.3980168424191436,
+     "ci95": [
+      -0.47469198103854393,
+      -0.3220443068538039
+     ]
+    },
+    "decide: graph_question - correlational": {
+     "mean": -0.3980168424191436,
+     "ci95": [
+      -0.47469198103854393,
+      -0.3220443068538039
+     ]
+    },
+    "decide: graph_question_skeleton - correlational": {
+     "mean": -0.3980168424191436,
+     "ci95": [
+      -0.47469198103854393,
+      -0.3220443068538039
+     ]
+    },
+    "decide: predict_midpoint - correlational": {
+     "mean": -0.3980168424191436,
+     "ci95": [
+      -0.47469198103854393,
+      -0.3220443068538039
+     ]
+    },
+    "decide: predict_obs_mean - correlational": {
+     "mean": -0.3980168424191436,
+     "ci95": [
+      -0.47469198103854393,
+      -0.3220443068538039
+     ]
+    },
+    "decide: predict_conditioning - correlational": {
+     "mean": -0.3980168424191436,
+     "ci95": [
+      -0.47469198103854393,
+      -0.3220443068538039
+     ]
+    },
+    "decide: cf_obs_mean - correlational": {
+     "mean": -0.3980168424191436,
+     "ci95": [
+      -0.47469198103854393,
+      -0.3220443068538039
+     ]
+    },
+    "decide: cf_no_change - correlational": {
+     "mean": -0.3980168424191436,
+     "ci95": [
+      -0.47469198103854393,
+      -0.3220443068538039
+     ]
+    },
+    "decide: cf_conditioning - correlational": {
+     "mean": -0.3980168424191436,
+     "ci95": [
+      -0.47469198103854393,
+      -0.3220443068538039
+     ]
+    },
+    "decide: decide_cheapest - correlational": {
+     "mean": -0.372794666806723,
+     "ci95": [
+      -0.4584468516687621,
+      -0.290740768947397
+     ]
+    },
+    "decide: decide_max_cost - correlational": {
+     "mean": -0.45434244562158455,
+     "ci95": [
+      -0.5424271404888308,
+      -0.3669221531930119
+     ]
+    },
+    "decide: decide_most_vars - correlational": {
+     "mean": -0.5214712396592829,
+     "ci95": [
+      -0.6131438141590462,
+      -0.4314104303273926
+     ]
+    },
+    "decide: decide_corr_sign - correlational": {
+     "mean": 0.21575928644126194,
+     "ci95": [
+      0.13857559013626516,
+      0.29420346565109357
+     ]
+    },
+    "decide: best - correlational": {
+     "mean": 0.21575928644126194,
+     "ci95": [
+      0.13857559013626516,
+      0.29420346565109357
+     ]
+    },
+    "composite: random - correlational": {
+     "mean": -0.5419698368290898,
+     "ci95": [
+      -0.5876975083427823,
+      -0.49326995510153504
+     ]
+    },
+    "composite: exploit - correlational": {
+     "mean": -0.6682544049755986,
+     "ci95": [
+      -0.7068127253589807,
+      -0.6291158010027293
+     ]
+    },
+    "composite: graph_complete - correlational": {
+     "mean": -0.2698395036493101,
+     "ci95": [
+      -0.3070027483804444,
+      -0.23248530227009648
+     ]
+    },
+    "composite: graph_sort_variance - correlational": {
+     "mean": -0.23610697560836946,
+     "ci95": [
+      -0.275662047875559,
+      -0.1963956351471874
+     ]
+    },
+    "composite: graph_sort_variance_desc - correlational": {
+     "mean": -0.22987171778610618,
+     "ci95": [
+      -0.27342989836459797,
+      -0.18664201357443672
+     ]
+    },
+    "composite: graph_sort_r2 - correlational": {
+     "mean": -0.24976052012364933,
+     "ci95": [
+      -0.2905079562372261,
+      -0.20920916390729274
+     ]
+    },
+    "composite: graph_sort_r2_desc - correlational": {
+     "mean": -0.21908478744863744,
+     "ci95": [
+      -0.2595401471531419,
+      -0.17892358474565087
+     ]
+    },
+    "composite: graph_sort_name - correlational": {
+     "mean": -0.23578420691258878,
+     "ci95": [
+      -0.2720437928608707,
+      -0.19919585150556177
+     ]
+    },
+    "composite: graph_question - correlational": {
+     "mean": -0.2543822839270976,
+     "ci95": [
+      -0.29650300797812235,
+      -0.2126725764190514
+     ]
+    },
+    "composite: graph_question_skeleton - correlational": {
+     "mean": -0.20926826844092064,
+     "ci95": [
+      -0.25108279075785994,
+      -0.16757422369372596
+     ]
+    },
+    "composite: predict_midpoint - correlational": {
+     "mean": -0.3810652615495592,
+     "ci95": [
+      -0.4211853260878664,
+      -0.340772547221056
+     ]
+    },
+    "composite: predict_obs_mean - correlational": {
+     "mean": -0.36202642769522597,
+     "ci95": [
+      -0.4024063190553321,
+      -0.3218384639933768
+     ]
+    },
+    "composite: predict_conditioning - correlational": {
+     "mean": -0.34285775731274715,
+     "ci95": [
+      -0.38334910721342413,
+      -0.30159066255213596
+     ]
+    },
+    "composite: cf_obs_mean - correlational": {
+     "mean": -0.3737166242280629,
+     "ci95": [
+      -0.41421309430693604,
+      -0.33355629739001597
+     ]
+    },
+    "composite: cf_no_change - correlational": {
+     "mean": -0.3289137391561049,
+     "ci95": [
+      -0.36995600154698105,
+      -0.288098872275365
+     ]
+    },
+    "composite: cf_conditioning - correlational": {
+     "mean": -0.2896113115969681,
+     "ci95": [
+      -0.3305077060739167,
+      -0.24929486516352592
+     ]
+    },
+    "composite: decide_cheapest - correlational": {
+     "mean": -0.3747597176464541,
+     "ci95": [
+      -0.4159275809848209,
+      -0.33432534147875936
+     ]
+    },
+    "composite: decide_max_cost - correlational": {
+     "mean": -0.3951466623501695,
+     "ci95": [
+      -0.4358426071552621,
+      -0.3530697153986612
+     ]
+    },
+    "composite: decide_most_vars - correlational": {
+     "mean": -0.41192886085959407,
+     "ci95": [
+      -0.45426947961737485,
+      -0.37022954873529956
+     ]
+    },
+    "composite: decide_corr_sign - correlational": {
+     "mean": -0.22762122933445783,
+     "ci95": [
+      -0.26712010725931784,
+      -0.18716890296488367
+     ]
+    },
+    "composite: best - correlational": {
+     "mean": 0.028723202477407093,
+     "ci95": [
+      -0.013338428461414665,
+      0.07097878571805166
+     ]
+    },
+    "reward: random - correlational": {
+     "mean": -0.2709849184145449,
+     "ci95": [
+      -0.29384875417139117,
+      -0.24663497755076752
+     ]
+    },
+    "reward: exploit - correlational": {
+     "mean": -0.3341272024877993,
+     "ci95": [
+      -0.35340636267949027,
+      -0.3145579005013647
+     ]
+    },
+    "reward: graph_complete - correlational": {
+     "mean": -0.13491975182465504,
+     "ci95": [
+      -0.1535013741902222,
+      -0.11624265113504824
+     ]
+    },
+    "reward: graph_sort_variance - correlational": {
+     "mean": -0.11805348780418473,
+     "ci95": [
+      -0.1378310239377795,
+      -0.0981978175735937
+     ]
+    },
+    "reward: graph_sort_variance_desc - correlational": {
+     "mean": -0.11493585889305309,
+     "ci95": [
+      -0.13671494918229898,
+      -0.09332100678721836
+     ]
+    },
+    "reward: graph_sort_r2 - correlational": {
+     "mean": -0.12488026006182464,
+     "ci95": [
+      -0.14525397811861304,
+      -0.10460458195364637
+     ]
+    },
+    "reward: graph_sort_r2_desc - correlational": {
+     "mean": -0.10954239372431872,
+     "ci95": [
+      -0.12977007357657097,
+      -0.08946179237282544
+     ]
+    },
+    "reward: graph_sort_name - correlational": {
+     "mean": -0.11789210345629439,
+     "ci95": [
+      -0.13602189643043533,
+      -0.09959792575278087
+     ]
+    },
+    "reward: graph_question - correlational": {
+     "mean": -0.12719114196354878,
+     "ci95": [
+      -0.14825150398906117,
+      -0.1063362882095257
+     ]
+    },
+    "reward: graph_question_skeleton - correlational": {
+     "mean": -0.1046341342204603,
+     "ci95": [
+      -0.12554139537892997,
+      -0.08378711184686298
+     ]
+    },
+    "reward: predict_midpoint - correlational": {
+     "mean": -0.19053263077477964,
+     "ci95": [
+      -0.21059266304393323,
+      -0.170386273610528
+     ]
+    },
+    "reward: predict_obs_mean - correlational": {
+     "mean": -0.18101321384761299,
+     "ci95": [
+      -0.20120315952766604,
+      -0.1609192319966884
+     ]
+    },
+    "reward: predict_conditioning - correlational": {
+     "mean": -0.17142887865637355,
+     "ci95": [
+      -0.19167455360671207,
+      -0.150795331276068
+     ]
+    },
+    "reward: cf_obs_mean - correlational": {
+     "mean": -0.18685831211403145,
+     "ci95": [
+      -0.20710654715346802,
+      -0.16677814869500798
+     ]
+    },
+    "reward: cf_no_change - correlational": {
+     "mean": -0.16445686957805244,
+     "ci95": [
+      -0.18497800077349053,
+      -0.1440494361376825
+     ]
+    },
+    "reward: cf_conditioning - correlational": {
+     "mean": -0.14480565579848403,
+     "ci95": [
+      -0.16525385303695836,
+      -0.12464743258176297
+     ]
+    },
+    "reward: decide_cheapest - correlational": {
+     "mean": -0.18737985882322705,
+     "ci95": [
+      -0.20796379049241043,
+      -0.16716267073937968
+     ]
+    },
+    "reward: decide_max_cost - correlational": {
+     "mean": -0.19757333117508474,
+     "ci95": [
+      -0.21792130357763104,
+      -0.17653485769933064
+     ]
+    },
+    "reward: decide_most_vars - correlational": {
+     "mean": -0.20596443042979704,
+     "ci95": [
+      -0.22713473980868742,
+      -0.18511477436764978
+     ]
+    },
+    "reward: decide_corr_sign - correlational": {
+     "mean": -0.11381061466722894,
+     "ci95": [
+      -0.13356005362965892,
+      -0.09358445148244185
+     ]
+    },
+    "reward: best - correlational": {
+     "mean": 0.014361601238703543,
+     "ci95": [
+      -0.006669214230707337,
+      0.03548939285902583
+     ]
+    }
+   }
+  },
+  "collider": {
+   "n_worlds": 237,
+   "means": {
+    "graph": {
+     "correlational": 0.8106649096366136,
+     "random": -0.027252824961684647,
+     "exploit": -0.32529320455722777,
+     "graph_complete": 0.15339981109275486,
+     "graph_sort_variance": 0.3198435956529462,
+     "graph_sort_variance_desc": 0.2302622304494667,
+     "graph_sort_r2": 0.5376252690425196,
+     "graph_sort_r2_desc": 0.02678499049532057,
+     "graph_sort_name": 0.28967811569579327,
+     "graph_question": 0.20786409521346244,
+     "graph_question_skeleton": 0.34151855004409604,
+     "predict_midpoint": -0.32529320455722777,
+     "predict_obs_mean": -0.32529320455722777,
+     "predict_conditioning": -0.32529320455722777,
+     "cf_obs_mean": -0.32529320455722777,
+     "cf_no_change": -0.32529320455722777,
+     "cf_conditioning": -0.32529320455722777,
+     "decide_cheapest": -0.32529320455722777,
+     "decide_max_cost": -0.32529320455722777,
+     "decide_most_vars": -0.32529320455722777,
+     "decide_corr_sign": -0.32529320455722777,
+     "best": 0.20786409521346244
+    },
+    "predict": {
+     "correlational": 0.8915238067077931,
+     "random": -0.01569851681469332,
+     "exploit": 0.6241830588045485,
+     "graph_complete": 0.6241830588045485,
+     "graph_sort_variance": 0.6241830588045485,
+     "graph_sort_variance_desc": 0.6241830588045485,
+     "graph_sort_r2": 0.6241830588045485,
+     "graph_sort_r2_desc": 0.6241830588045485,
+     "graph_sort_name": 0.6241830588045485,
+     "graph_question": 0.6241830588045485,
+     "graph_question_skeleton": 0.6241830588045485,
+     "predict_midpoint": 0.6241830588045485,
+     "predict_obs_mean": 0.7331890003075391,
+     "predict_conditioning": 0.7270830957404676,
+     "cf_obs_mean": 0.6241830588045485,
+     "cf_no_change": 0.6241830588045485,
+     "cf_conditioning": 0.6241830588045485,
+     "decide_cheapest": 0.6241830588045485,
+     "decide_max_cost": 0.6241830588045485,
+     "decide_most_vars": 0.6241830588045485,
+     "decide_corr_sign": 0.6241830588045485,
+     "best": 0.7270830957404676
+    },
+    "counterfactual": {
+     "correlational": 0.9235746536749657,
+     "random": 0.014927225262521606,
+     "exploit": 0.4727141089123165,
+     "graph_complete": 0.4727141089123165,
+     "graph_sort_variance": 0.4727141089123165,
+     "graph_sort_variance_desc": 0.4727141089123165,
+     "graph_sort_r2": 0.4727141089123165,
+     "graph_sort_r2_desc": 0.4727141089123165,
+     "graph_sort_name": 0.4727141089123165,
+     "graph_question": 0.4727141089123165,
+     "graph_question_skeleton": 0.4727141089123165,
+     "predict_midpoint": 0.4727141089123165,
+     "predict_obs_mean": 0.4727141089123165,
+     "predict_conditioning": 0.4727141089123165,
+     "cf_obs_mean": 0.5066957837442935,
+     "cf_no_change": 0.7755553028204477,
+     "cf_conditioning": 0.7905468705647133,
+     "decide_cheapest": 0.4727141089123165,
+     "decide_max_cost": 0.4727141089123165,
+     "decide_most_vars": 0.4727141089123165,
+     "decide_corr_sign": 0.4727141089123165,
+     "best": 0.7905468705647133
+    },
+    "decide": {
+     "correlational": 0.8345507129958702,
+     "random": 0.08930613056852404,
+     "exploit": -1.0,
+     "graph_complete": 0.057629716969862105,
+     "graph_sort_variance": 0.057629716969862105,
+     "graph_sort_variance_desc": 0.057629716969862105,
+     "graph_sort_r2": 0.057629716969862105,
+     "graph_sort_r2_desc": 0.057629716969862105,
+     "graph_sort_name": 0.057629716969862105,
+     "graph_question": 0.057629716969862105,
+     "graph_question_skeleton": 0.057629716969862105,
+     "predict_midpoint": 0.057629716969862105,
+     "predict_obs_mean": 0.057629716969862105,
+     "predict_conditioning": 0.057629716969862105,
+     "cf_obs_mean": 0.057629716969862105,
+     "cf_no_change": 0.057629716969862105,
+     "cf_conditioning": 0.057629716969862105,
+     "decide_cheapest": 0.060666352678686954,
+     "decide_max_cost": 0.12783014643318594,
+     "decide_most_vars": 0.04766902091877623,
+     "decide_corr_sign": 0.8879321158590782,
+     "best": 0.8879321158590782
+    },
+    "composite": {
+     "correlational": 0.8650785207538109,
+     "random": 0.01532050351366693,
+     "exploit": -0.05709900921009066,
+     "graph_complete": 0.32698167394487054,
+     "graph_sort_variance": 0.36859262008491844,
+     "graph_sort_variance_desc": 0.34619727878404855,
+     "graph_sort_r2": 0.42303803843231164,
+     "graph_sort_r2_desc": 0.29532796879551193,
+     "graph_sort_name": 0.3610512500956301,
+     "graph_question": 0.3405977449750474,
+     "graph_question_skeleton": 0.37401135868270585,
+     "predict_midpoint": 0.20730842003237487,
+     "predict_obs_mean": 0.23455990540812247,
+     "predict_conditioning": 0.23303342926635465,
+     "cf_obs_mean": 0.21580383874036912,
+     "cf_no_change": 0.2830187185094077,
+     "cf_conditioning": 0.286766610445474,
+     "decide_cheapest": 0.20806757895958108,
+     "decide_max_cost": 0.22485852739820586,
+     "decide_most_vars": 0.20481824601960336,
+     "decide_corr_sign": 0.4148840197546789,
+     "best": 0.6533565443444302
+    },
+    "reward": {
+     "correlational": 0.9325392603769053,
+     "random": 0.5076602517568335,
+     "exploit": 0.47145049539495465,
+     "graph_complete": 0.6634908369724353,
+     "graph_sort_variance": 0.6842963100424592,
+     "graph_sort_variance_desc": 0.6730986393920243,
+     "graph_sort_r2": 0.7115190192161559,
+     "graph_sort_r2_desc": 0.6476639843977559,
+     "graph_sort_name": 0.6805256250478151,
+     "graph_question": 0.6702988724875237,
+     "graph_question_skeleton": 0.6870056793413528,
+     "predict_midpoint": 0.6036542100161875,
+     "predict_obs_mean": 0.6172799527040613,
+     "predict_conditioning": 0.6165167146331773,
+     "cf_obs_mean": 0.6079019193701847,
+     "cf_no_change": 0.6415093592547039,
+     "cf_conditioning": 0.6433833052227371,
+     "decide_cheapest": 0.6040337894797906,
+     "decide_max_cost": 0.6124292636991029,
+     "decide_most_vars": 0.6024091230098018,
+     "decide_corr_sign": 0.7074420098773395,
+     "best": 0.8266782721722151
+    }
+   },
+   "pairs": {
+    "graph: random - correlational": {
+     "mean": -0.8379177345982983,
+     "ci95": [
+      -0.8905680835570141,
+      -0.7859011088383424
+     ]
+    },
+    "graph: exploit - correlational": {
+     "mean": -1.1359581141938415,
+     "ci95": [
+      -1.1692251562753555,
+      -1.1007934613823522
+     ]
+    },
+    "graph: graph_complete - correlational": {
+     "mean": -0.6572650985438587,
+     "ci95": [
+      -0.7085596601884113,
+      -0.6078822261559591
+     ]
+    },
+    "graph: graph_sort_variance - correlational": {
+     "mean": -0.49082131398366735,
+     "ci95": [
+      -0.5560971909824464,
+      -0.4260307627066506
+     ]
+    },
+    "graph: graph_sort_variance_desc - correlational": {
+     "mean": -0.5804026791871469,
+     "ci95": [
+      -0.6445226925744117,
+      -0.5158350667374139
+     ]
+    },
+    "graph: graph_sort_r2 - correlational": {
+     "mean": -0.27303964059409397,
+     "ci95": [
+      -0.3227549428864016,
+      -0.22336237767613104
+     ]
+    },
+    "graph: graph_sort_r2_desc - correlational": {
+     "mean": -0.783879919141293,
+     "ci95": [
+      -0.8514052427266723,
+      -0.714013844842038
+     ]
+    },
+    "graph: graph_sort_name - correlational": {
+     "mean": -0.5209867939408203,
+     "ci95": [
+      -0.5851288207334595,
+      -0.45871149302339204
+     ]
+    },
+    "graph: graph_question - correlational": {
+     "mean": -0.6028008144231513,
+     "ci95": [
+      -0.6533499770705309,
+      -0.55213340735163
+     ]
+    },
+    "graph: graph_question_skeleton - correlational": {
+     "mean": -0.4691463595925176,
+     "ci95": [
+      -0.5252765717639062,
+      -0.41151297959232497
+     ]
+    },
+    "graph: predict_midpoint - correlational": {
+     "mean": -1.1359581141938415,
+     "ci95": [
+      -1.1692251562753555,
+      -1.1007934613823522
+     ]
+    },
+    "graph: predict_obs_mean - correlational": {
+     "mean": -1.1359581141938415,
+     "ci95": [
+      -1.1692251562753555,
+      -1.1007934613823522
+     ]
+    },
+    "graph: predict_conditioning - correlational": {
+     "mean": -1.1359581141938415,
+     "ci95": [
+      -1.1692251562753555,
+      -1.1007934613823522
+     ]
+    },
+    "graph: cf_obs_mean - correlational": {
+     "mean": -1.1359581141938415,
+     "ci95": [
+      -1.1692251562753555,
+      -1.1007934613823522
+     ]
+    },
+    "graph: cf_no_change - correlational": {
+     "mean": -1.1359581141938415,
+     "ci95": [
+      -1.1692251562753555,
+      -1.1007934613823522
+     ]
+    },
+    "graph: cf_conditioning - correlational": {
+     "mean": -1.1359581141938415,
+     "ci95": [
+      -1.1692251562753555,
+      -1.1007934613823522
+     ]
+    },
+    "graph: decide_cheapest - correlational": {
+     "mean": -1.1359581141938415,
+     "ci95": [
+      -1.1692251562753555,
+      -1.1007934613823522
+     ]
+    },
+    "graph: decide_max_cost - correlational": {
+     "mean": -1.1359581141938415,
+     "ci95": [
+      -1.1692251562753555,
+      -1.1007934613823522
+     ]
+    },
+    "graph: decide_most_vars - correlational": {
+     "mean": -1.1359581141938415,
+     "ci95": [
+      -1.1692251562753555,
+      -1.1007934613823522
+     ]
+    },
+    "graph: decide_corr_sign - correlational": {
+     "mean": -1.1359581141938415,
+     "ci95": [
+      -1.1692251562753555,
+      -1.1007934613823522
+     ]
+    },
+    "graph: best - correlational": {
+     "mean": -0.6028008144231513,
+     "ci95": [
+      -0.6533499770705309,
+      -0.55213340735163
+     ]
+    },
+    "predict: random - correlational": {
+     "mean": -0.9072223235224862,
+     "ci95": [
+      -0.9481977866162384,
+      -0.8652816415017369
+     ]
+    },
+    "predict: exploit - correlational": {
+     "mean": -0.2673407479032444,
+     "ci95": [
+      -0.2921995875368208,
+      -0.2429861553896771
+     ]
+    },
+    "predict: graph_complete - correlational": {
+     "mean": -0.2673407479032444,
+     "ci95": [
+      -0.2921995875368208,
+      -0.2429861553896771
+     ]
+    },
+    "predict: graph_sort_variance - correlational": {
+     "mean": -0.2673407479032444,
+     "ci95": [
+      -0.2921995875368208,
+      -0.2429861553896771
+     ]
+    },
+    "predict: graph_sort_variance_desc - correlational": {
+     "mean": -0.2673407479032444,
+     "ci95": [
+      -0.2921995875368208,
+      -0.2429861553896771
+     ]
+    },
+    "predict: graph_sort_r2 - correlational": {
+     "mean": -0.2673407479032444,
+     "ci95": [
+      -0.2921995875368208,
+      -0.2429861553896771
+     ]
+    },
+    "predict: graph_sort_r2_desc - correlational": {
+     "mean": -0.2673407479032444,
+     "ci95": [
+      -0.2921995875368208,
+      -0.2429861553896771
+     ]
+    },
+    "predict: graph_sort_name - correlational": {
+     "mean": -0.2673407479032444,
+     "ci95": [
+      -0.2921995875368208,
+      -0.2429861553896771
+     ]
+    },
+    "predict: graph_question - correlational": {
+     "mean": -0.2673407479032444,
+     "ci95": [
+      -0.2921995875368208,
+      -0.2429861553896771
+     ]
+    },
+    "predict: graph_question_skeleton - correlational": {
+     "mean": -0.2673407479032444,
+     "ci95": [
+      -0.2921995875368208,
+      -0.2429861553896771
+     ]
+    },
+    "predict: predict_midpoint - correlational": {
+     "mean": -0.2673407479032444,
+     "ci95": [
+      -0.2921995875368208,
+      -0.2429861553896771
+     ]
+    },
+    "predict: predict_obs_mean - correlational": {
+     "mean": -0.15833480640025407,
+     "ci95": [
+      -0.18057246520423337,
+      -0.13592458330975607
+     ]
+    },
+    "predict: predict_conditioning - correlational": {
+     "mean": -0.16444071096732538,
+     "ci95": [
+      -0.1942437226991506,
+      -0.13546766121278675
+     ]
+    },
+    "predict: cf_obs_mean - correlational": {
+     "mean": -0.2673407479032444,
+     "ci95": [
+      -0.2921995875368208,
+      -0.2429861553896771
+     ]
+    },
+    "predict: cf_no_change - correlational": {
+     "mean": -0.2673407479032444,
+     "ci95": [
+      -0.2921995875368208,
+      -0.2429861553896771
+     ]
+    },
+    "predict: cf_conditioning - correlational": {
+     "mean": -0.2673407479032444,
+     "ci95": [
+      -0.2921995875368208,
+      -0.2429861553896771
+     ]
+    },
+    "predict: decide_cheapest - correlational": {
+     "mean": -0.2673407479032444,
+     "ci95": [
+      -0.2921995875368208,
+      -0.2429861553896771
+     ]
+    },
+    "predict: decide_max_cost - correlational": {
+     "mean": -0.2673407479032444,
+     "ci95": [
+      -0.2921995875368208,
+      -0.2429861553896771
+     ]
+    },
+    "predict: decide_most_vars - correlational": {
+     "mean": -0.2673407479032444,
+     "ci95": [
+      -0.2921995875368208,
+      -0.2429861553896771
+     ]
+    },
+    "predict: decide_corr_sign - correlational": {
+     "mean": -0.2673407479032444,
+     "ci95": [
+      -0.2921995875368208,
+      -0.2429861553896771
+     ]
+    },
+    "predict: best - correlational": {
+     "mean": -0.16444071096732538,
+     "ci95": [
+      -0.1942437226991506,
+      -0.13546766121278675
+     ]
+    },
+    "counterfactual: random - correlational": {
+     "mean": -0.9086474284124443,
+     "ci95": [
+      -0.9563999585019819,
+      -0.8619646140116991
+     ]
+    },
+    "counterfactual: exploit - correlational": {
+     "mean": -0.4508605447626493,
+     "ci95": [
+      -0.47977577828050216,
+      -0.42123714967028886
+     ]
+    },
+    "counterfactual: graph_complete - correlational": {
+     "mean": -0.4508605447626493,
+     "ci95": [
+      -0.47977577828050216,
+      -0.42123714967028886
+     ]
+    },
+    "counterfactual: graph_sort_variance - correlational": {
+     "mean": -0.4508605447626493,
+     "ci95": [
+      -0.47977577828050216,
+      -0.42123714967028886
+     ]
+    },
+    "counterfactual: graph_sort_variance_desc - correlational": {
+     "mean": -0.4508605447626493,
+     "ci95": [
+      -0.47977577828050216,
+      -0.42123714967028886
+     ]
+    },
+    "counterfactual: graph_sort_r2 - correlational": {
+     "mean": -0.4508605447626493,
+     "ci95": [
+      -0.47977577828050216,
+      -0.42123714967028886
+     ]
+    },
+    "counterfactual: graph_sort_r2_desc - correlational": {
+     "mean": -0.4508605447626493,
+     "ci95": [
+      -0.47977577828050216,
+      -0.42123714967028886
+     ]
+    },
+    "counterfactual: graph_sort_name - correlational": {
+     "mean": -0.4508605447626493,
+     "ci95": [
+      -0.47977577828050216,
+      -0.42123714967028886
+     ]
+    },
+    "counterfactual: graph_question - correlational": {
+     "mean": -0.4508605447626493,
+     "ci95": [
+      -0.47977577828050216,
+      -0.42123714967028886
+     ]
+    },
+    "counterfactual: graph_question_skeleton - correlational": {
+     "mean": -0.4508605447626493,
+     "ci95": [
+      -0.47977577828050216,
+      -0.42123714967028886
+     ]
+    },
+    "counterfactual: predict_midpoint - correlational": {
+     "mean": -0.4508605447626493,
+     "ci95": [
+      -0.47977577828050216,
+      -0.42123714967028886
+     ]
+    },
+    "counterfactual: predict_obs_mean - correlational": {
+     "mean": -0.4508605447626493,
+     "ci95": [
+      -0.47977577828050216,
+      -0.42123714967028886
+     ]
+    },
+    "counterfactual: predict_conditioning - correlational": {
+     "mean": -0.4508605447626493,
+     "ci95": [
+      -0.47977577828050216,
+      -0.42123714967028886
+     ]
+    },
+    "counterfactual: cf_obs_mean - correlational": {
+     "mean": -0.4168788699306724,
+     "ci95": [
+      -0.4477758894999557,
+      -0.38547479639964943
+     ]
+    },
+    "counterfactual: cf_no_change - correlational": {
+     "mean": -0.14801935085451806,
+     "ci95": [
+      -0.17799669243687796,
+      -0.11883758997495844
+     ]
+    },
+    "counterfactual: cf_conditioning - correlational": {
+     "mean": -0.13302778311025254,
+     "ci95": [
+      -0.1610796224499535,
+      -0.1053326434232796
+     ]
+    },
+    "counterfactual: decide_cheapest - correlational": {
+     "mean": -0.4508605447626493,
+     "ci95": [
+      -0.47977577828050216,
+      -0.42123714967028886
+     ]
+    },
+    "counterfactual: decide_max_cost - correlational": {
+     "mean": -0.4508605447626493,
+     "ci95": [
+      -0.47977577828050216,
+      -0.42123714967028886
+     ]
+    },
+    "counterfactual: decide_most_vars - correlational": {
+     "mean": -0.4508605447626493,
+     "ci95": [
+      -0.47977577828050216,
+      -0.42123714967028886
+     ]
+    },
+    "counterfactual: decide_corr_sign - correlational": {
+     "mean": -0.4508605447626493,
+     "ci95": [
+      -0.47977577828050216,
+      -0.42123714967028886
+     ]
+    },
+    "counterfactual: best - correlational": {
+     "mean": -0.13302778311025254,
+     "ci95": [
+      -0.1610796224499535,
+      -0.1053326434232796
+     ]
+    },
+    "decide: random - correlational": {
+     "mean": -0.7452445824273464,
+     "ci95": [
+      -0.8393757856311145,
+      -0.6498331777015245
+     ]
+    },
+    "decide: exploit - correlational": {
+     "mean": -1.8345507129958705,
+     "ci95": [
+      -1.8824094655527126,
+      -1.782702316474094
+     ]
+    },
+    "decide: graph_complete - correlational": {
+     "mean": -0.7769209960260082,
+     "ci95": [
+      -0.8606148676086225,
+      -0.6941024248499461
+     ]
+    },
+    "decide: graph_sort_variance - correlational": {
+     "mean": -0.7769209960260082,
+     "ci95": [
+      -0.8606148676086225,
+      -0.6941024248499461
+     ]
+    },
+    "decide: graph_sort_variance_desc - correlational": {
+     "mean": -0.7769209960260082,
+     "ci95": [
+      -0.8606148676086225,
+      -0.6941024248499461
+     ]
+    },
+    "decide: graph_sort_r2 - correlational": {
+     "mean": -0.7769209960260082,
+     "ci95": [
+      -0.8606148676086225,
+      -0.6941024248499461
+     ]
+    },
+    "decide: graph_sort_r2_desc - correlational": {
+     "mean": -0.7769209960260082,
+     "ci95": [
+      -0.8606148676086225,
+      -0.6941024248499461
+     ]
+    },
+    "decide: graph_sort_name - correlational": {
+     "mean": -0.7769209960260082,
+     "ci95": [
+      -0.8606148676086225,
+      -0.6941024248499461
+     ]
+    },
+    "decide: graph_question - correlational": {
+     "mean": -0.7769209960260082,
+     "ci95": [
+      -0.8606148676086225,
+      -0.6941024248499461
+     ]
+    },
+    "decide: graph_question_skeleton - correlational": {
+     "mean": -0.7769209960260082,
+     "ci95": [
+      -0.8606148676086225,
+      -0.6941024248499461
+     ]
+    },
+    "decide: predict_midpoint - correlational": {
+     "mean": -0.7769209960260082,
+     "ci95": [
+      -0.8606148676086225,
+      -0.6941024248499461
+     ]
+    },
+    "decide: predict_obs_mean - correlational": {
+     "mean": -0.7769209960260082,
+     "ci95": [
+      -0.8606148676086225,
+      -0.6941024248499461
+     ]
+    },
+    "decide: predict_conditioning - correlational": {
+     "mean": -0.7769209960260082,
+     "ci95": [
+      -0.8606148676086225,
+      -0.6941024248499461
+     ]
+    },
+    "decide: cf_obs_mean - correlational": {
+     "mean": -0.7769209960260082,
+     "ci95": [
+      -0.8606148676086225,
+      -0.6941024248499461
+     ]
+    },
+    "decide: cf_no_change - correlational": {
+     "mean": -0.7769209960260082,
+     "ci95": [
+      -0.8606148676086225,
+      -0.6941024248499461
+     ]
+    },
+    "decide: cf_conditioning - correlational": {
+     "mean": -0.7769209960260082,
+     "ci95": [
+      -0.8606148676086225,
+      -0.6941024248499461
+     ]
+    },
+    "decide: decide_cheapest - correlational": {
+     "mean": -0.7738843603171833,
+     "ci95": [
+      -0.8660086192326365,
+      -0.682902907127627
+     ]
+    },
+    "decide: decide_max_cost - correlational": {
+     "mean": -0.7067205665626843,
+     "ci95": [
+      -0.786967825312073,
+      -0.6263517275883138
+     ]
+    },
+    "decide: decide_most_vars - correlational": {
+     "mean": -0.7868816920770941,
+     "ci95": [
+      -0.8708559005825035,
+      -0.7032711320520814
+     ]
+    },
+    "decide: decide_corr_sign - correlational": {
+     "mean": 0.05338140286320786,
+     "ci95": [
+      -0.0007633121935702555,
+      0.10819957574322561
+     ]
+    },
+    "decide: best - correlational": {
+     "mean": 0.05338140286320786,
+     "ci95": [
+      -0.0007633121935702555,
+      0.10819957574322561
+     ]
+    },
+    "composite: random - correlational": {
+     "mean": -0.8497580172401437,
+     "ci95": [
+      -0.8864457180839617,
+      -0.8122630062793934
+     ]
+    },
+    "composite: exploit - correlational": {
+     "mean": -0.9221775299639013,
+     "ci95": [
+      -0.9464040210255193,
+      -0.8970230307695006
+     ]
+    },
+    "composite: graph_complete - correlational": {
+     "mean": -0.5380968468089402,
+     "ci95": [
+      -0.5695368284032467,
+      -0.5075891331939822
+     ]
+    },
+    "composite: graph_sort_variance - correlational": {
+     "mean": -0.4964859006688923,
+     "ci95": [
+      -0.5304346975551455,
+      -0.46308980627986257
+     ]
+    },
+    "composite: graph_sort_variance_desc - correlational": {
+     "mean": -0.5188812419697622,
+     "ci95": [
+      -0.5518026830312307,
+      -0.48569558785722844
+     ]
+    },
+    "composite: graph_sort_r2 - correlational": {
+     "mean": -0.442040482321499,
+     "ci95": [
+      -0.47207998752314484,
+      -0.41211768077009353
+     ]
+    },
+    "composite: graph_sort_r2_desc - correlational": {
+     "mean": -0.5697505519582988,
+     "ci95": [
+      -0.6051503043139829,
+      -0.5345224522063725
+     ]
+    },
+    "composite: graph_sort_name - correlational": {
+     "mean": -0.5040272706581805,
+     "ci95": [
+      -0.5363752600081181,
+      -0.4723568127497224
+     ]
+    },
+    "composite: graph_question - correlational": {
+     "mean": -0.5244807757787633,
+     "ci95": [
+      -0.5569765850619967,
+      -0.49248007429941704
+     ]
+    },
+    "composite: graph_question_skeleton - correlational": {
+     "mean": -0.4910671620711049,
+     "ci95": [
+      -0.5235791957230662,
+      -0.45858419333944
+     ]
+    },
+    "composite: predict_midpoint - correlational": {
+     "mean": -0.6577701007214356,
+     "ci95": [
+      -0.6883980829160047,
+      -0.6267793847322931
+     ]
+    },
+    "composite: predict_obs_mean - correlational": {
+     "mean": -0.6305186153456882,
+     "ci95": [
+      -0.660821324298848,
+      -0.5999358630154342
+     ]
+    },
+    "composite: predict_conditioning - correlational": {
+     "mean": -0.6320450914874561,
+     "ci95": [
+      -0.6637105605169927,
+      -0.600295147266208
+     ]
+    },
+    "composite: cf_obs_mean - correlational": {
+     "mean": -0.6492746820134415,
+     "ci95": [
+      -0.6801108234539209,
+      -0.6180317942839637
+     ]
+    },
+    "composite: cf_no_change - correlational": {
+     "mean": -0.582059802244403,
+     "ci95": [
+      -0.6126702157946288,
+      -0.550911668373627
+     ]
+    },
+    "composite: cf_conditioning - correlational": {
+     "mean": -0.5783119103083366,
+     "ci95": [
+      -0.608754132719198,
+      -0.5474242256249905
+     ]
+    },
+    "composite: decide_cheapest - correlational": {
+     "mean": -0.6570109417942296,
+     "ci95": [
+      -0.6893511794664182,
+      -0.6241935573894546
+     ]
+    },
+    "composite: decide_max_cost - correlational": {
+     "mean": -0.6402199933556048,
+     "ci95": [
+      -0.6696704282108678,
+      -0.6099755803917977
+     ]
+    },
+    "composite: decide_most_vars - correlational": {
+     "mean": -0.6602602747342073,
+     "ci95": [
+      -0.690811322939656,
+      -0.629297637764344
+     ]
+    },
+    "composite: decide_corr_sign - correlational": {
+     "mean": -0.4501945009991319,
+     "ci95": [
+      -0.474697301779202,
+      -0.42527441394393023
+     ]
+    },
+    "composite: best - correlational": {
+     "mean": -0.21172197640938034,
+     "ci95": [
+      -0.2401427402807953,
+      -0.18242539438164768
+     ]
+    },
+    "reward: random - correlational": {
+     "mean": -0.42487900862007183,
+     "ci95": [
+      -0.44322285904198083,
+      -0.4061315031396967
+     ]
+    },
+    "reward: exploit - correlational": {
+     "mean": -0.4610887649819507,
+     "ci95": [
+      -0.47320201051275956,
+      -0.4485115153847503
+     ]
+    },
+    "reward: graph_complete - correlational": {
+     "mean": -0.2690484234044701,
+     "ci95": [
+      -0.28476841420162335,
+      -0.2537945665969911
+     ]
+    },
+    "reward: graph_sort_variance - correlational": {
+     "mean": -0.24824295033444616,
+     "ci95": [
+      -0.26521734877757275,
+      -0.23154490313993129
+     ]
+    },
+    "reward: graph_sort_variance_desc - correlational": {
+     "mean": -0.2594406209848811,
+     "ci95": [
+      -0.27590134151561535,
+      -0.24284779392861422
+     ]
+    },
+    "reward: graph_sort_r2 - correlational": {
+     "mean": -0.2210202411607495,
+     "ci95": [
+      -0.23603999376157242,
+      -0.2060588403850468
+     ]
+    },
+    "reward: graph_sort_r2_desc - correlational": {
+     "mean": -0.2848752759791494,
+     "ci95": [
+      -0.3025751521569915,
+      -0.26726122610318626
+     ]
+    },
+    "reward: graph_sort_name - correlational": {
+     "mean": -0.25201363532909027,
+     "ci95": [
+      -0.26818763000405904,
+      -0.23617840637486123
+     ]
+    },
+    "reward: graph_question - correlational": {
+     "mean": -0.26224038788938164,
+     "ci95": [
+      -0.2784882925309983,
+      -0.24624003714970857
+     ]
+    },
+    "reward: graph_question_skeleton - correlational": {
+     "mean": -0.24553358103555245,
+     "ci95": [
+      -0.2617895978615331,
+      -0.22929209666972009
+     ]
+    },
+    "reward: predict_midpoint - correlational": {
+     "mean": -0.32888505036071786,
+     "ci95": [
+      -0.34419904145800234,
+      -0.31338969236614644
+     ]
+    },
+    "reward: predict_obs_mean - correlational": {
+     "mean": -0.3152593076728441,
+     "ci95": [
+      -0.330410662149424,
+      -0.2999679315077171
+     ]
+    },
+    "reward: predict_conditioning - correlational": {
+     "mean": -0.31602254574372807,
+     "ci95": [
+      -0.3318552802584963,
+      -0.300147573633104
+     ]
+    },
+    "reward: cf_obs_mean - correlational": {
+     "mean": -0.32463734100672076,
+     "ci95": [
+      -0.34005541172696047,
+      -0.30901589714198185
+     ]
+    },
+    "reward: cf_no_change - correlational": {
+     "mean": -0.2910299011222015,
+     "ci95": [
+      -0.3063351078973144,
+      -0.2754558341868135
+     ]
+    },
+    "reward: cf_conditioning - correlational": {
+     "mean": -0.2891559551541683,
+     "ci95": [
+      -0.304377066359599,
+      -0.27371211281249525
+     ]
+    },
+    "reward: decide_cheapest - correlational": {
+     "mean": -0.3285054708971148,
+     "ci95": [
+      -0.3446755897332091,
+      -0.3120967786947273
+     ]
+    },
+    "reward: decide_max_cost - correlational": {
+     "mean": -0.3201099966778024,
+     "ci95": [
+      -0.33483521410543393,
+      -0.30498779019589883
+     ]
+    },
+    "reward: decide_most_vars - correlational": {
+     "mean": -0.33013013736710367,
+     "ci95": [
+      -0.34540566146982804,
+      -0.31464881888217205
+     ]
+    },
+    "reward: decide_corr_sign - correlational": {
+     "mean": -0.22509725049956594,
+     "ci95": [
+      -0.23734865088960103,
+      -0.21263720697196514
+     ]
+    },
+    "reward: best - correlational": {
+     "mean": -0.10586098820469017,
+     "ci95": [
+      -0.12007137014039766,
+      -0.09121269719082385
+     ]
+    }
+   }
+  },
+  "fork": {
+   "n_worlds": 280,
+   "means": {
+    "graph": {
+     "correlational": 0.5545863986490155,
+     "random": -0.02706493715965159,
+     "exploit": -0.31333798251974604,
+     "graph_complete": 0.13269923339625772,
+     "graph_sort_variance": 0.2892304086514059,
+     "graph_sort_variance_desc": 0.32040467749598084,
+     "graph_sort_r2": -0.20518521683971794,
+     "graph_sort_r2_desc": 0.8438748004657807,
+     "graph_sort_name": 0.2970196452730058,
+     "graph_question": 0.15704477225560867,
+     "graph_question_skeleton": 0.3205250834206885,
+     "predict_midpoint": -0.31333798251974604,
+     "predict_obs_mean": -0.31333798251974604,
+     "predict_conditioning": -0.31333798251974604,
+     "cf_obs_mean": -0.31333798251974604,
+     "cf_no_change": -0.31333798251974604,
+     "cf_conditioning": -0.31333798251974604,
+     "decide_cheapest": -0.31333798251974604,
+     "decide_max_cost": -0.31333798251974604,
+     "decide_most_vars": -0.31333798251974604,
+     "decide_corr_sign": -0.31333798251974604,
+     "best": 0.15704477225560867
+    },
+    "predict": {
+     "correlational": 0.7620369541513119,
+     "random": -0.007644060606187275,
+     "exploit": 0.5839289833569341,
+     "graph_complete": 0.5839289833569341,
+     "graph_sort_variance": 0.5839289833569341,
+     "graph_sort_variance_desc": 0.5839289833569341,
+     "graph_sort_r2": 0.5839289833569341,
+     "graph_sort_r2_desc": 0.5839289833569341,
+     "graph_sort_name": 0.5839289833569341,
+     "graph_question": 0.5839289833569341,
+     "graph_question_skeleton": 0.5839289833569341,
+     "predict_midpoint": 0.5839289833569341,
+     "predict_obs_mean": 0.6824876163605107,
+     "predict_conditioning": 0.6926008060982511,
+     "cf_obs_mean": 0.5839289833569341,
+     "cf_no_change": 0.5839289833569341,
+     "cf_conditioning": 0.5839289833569341,
+     "decide_cheapest": 0.5839289833569341,
+     "decide_max_cost": 0.5839289833569341,
+     "decide_most_vars": 0.5839289833569341,
+     "decide_corr_sign": 0.5839289833569341,
+     "best": 0.6926008060982511
+    },
+    "counterfactual": {
+     "correlational": 0.8034475034546895,
+     "random": 0.039994873179226204,
+     "exploit": 0.44265606894564025,
+     "graph_complete": 0.44265606894564025,
+     "graph_sort_variance": 0.44265606894564025,
+     "graph_sort_variance_desc": 0.44265606894564025,
+     "graph_sort_r2": 0.44265606894564025,
+     "graph_sort_r2_desc": 0.44265606894564025,
+     "graph_sort_name": 0.44265606894564025,
+     "graph_question": 0.44265606894564025,
+     "graph_question_skeleton": 0.44265606894564025,
+     "predict_midpoint": 0.44265606894564025,
+     "predict_obs_mean": 0.44265606894564025,
+     "predict_conditioning": 0.44265606894564025,
+     "cf_obs_mean": 0.4607080816507445,
+     "cf_no_change": 0.7471635568493742,
+     "cf_conditioning": 0.660266575457712,
+     "decide_cheapest": 0.44265606894564025,
+     "decide_max_cost": 0.44265606894564025,
+     "decide_most_vars": 0.44265606894564025,
+     "decide_corr_sign": 0.44265606894564025,
+     "best": 0.660266575457712
+    },
+    "decide": {
+     "correlational": 0.7178429511556147,
+     "random": 0.11432473143857744,
+     "exploit": -1.0,
+     "graph_complete": 0.19850024854206408,
+     "graph_sort_variance": 0.19850024854206408,
+     "graph_sort_variance_desc": 0.19850024854206408,
+     "graph_sort_r2": 0.19850024854206408,
+     "graph_sort_r2_desc": 0.19850024854206408,
+     "graph_sort_name": 0.19850024854206408,
+     "graph_question": 0.19850024854206408,
+     "graph_question_skeleton": 0.19850024854206408,
+     "predict_midpoint": 0.19850024854206408,
+     "predict_obs_mean": 0.19850024854206408,
+     "predict_conditioning": 0.19850024854206408,
+     "cf_obs_mean": 0.19850024854206408,
+     "cf_no_change": 0.19850024854206408,
+     "cf_conditioning": 0.19850024854206408,
+     "decide_cheapest": 0.21602356327552086,
+     "decide_max_cost": 0.1538096579015387,
+     "decide_most_vars": 0.03324222218624212,
+     "decide_corr_sign": 0.8134085647954444,
+     "best": 0.8134085647954444
+    },
+    "composite": {
+     "correlational": 0.7094784518526579,
+     "random": 0.029902651712991193,
+     "exploit": -0.07168823255429291,
+     "graph_complete": 0.339446133560224,
+     "graph_sort_variance": 0.37857892737401116,
+     "graph_sort_variance_desc": 0.3863724945851549,
+     "graph_sort_r2": 0.25497502100123015,
+     "graph_sort_r2_desc": 0.5172400253276048,
+     "graph_sort_name": 0.3805262365294111,
+     "graph_question": 0.3455325182750618,
+     "graph_question_skeleton": 0.38640259606633176,
+     "predict_midpoint": 0.2279368295812231,
+     "predict_obs_mean": 0.2525764878321172,
+     "predict_conditioning": 0.25510478526655234,
+     "cf_obs_mean": 0.23244983275749917,
+     "cf_no_change": 0.30406370155715656,
+     "cf_conditioning": 0.28233945620924106,
+     "decide_cheapest": 0.23231765826458733,
+     "decide_max_cost": 0.2167641819210918,
+     "decide_most_vars": 0.1866223229922676,
+     "decide_corr_sign": 0.3816639086445682,
+     "best": 0.580830179651754
+    },
+    "reward": {
+     "correlational": 0.854739225926329,
+     "random": 0.5149513258564956,
+     "exploit": 0.4641558837228536,
+     "graph_complete": 0.6697230667801121,
+     "graph_sort_variance": 0.6892894636870056,
+     "graph_sort_variance_desc": 0.6931862472925774,
+     "graph_sort_r2": 0.627487510500615,
+     "graph_sort_r2_desc": 0.7586200126638024,
+     "graph_sort_name": 0.6902631182647057,
+     "graph_question": 0.6727662591375309,
+     "graph_question_skeleton": 0.6932012980331658,
+     "predict_midpoint": 0.6139684147906116,
+     "predict_obs_mean": 0.6262882439160585,
+     "predict_conditioning": 0.6275523926332761,
+     "cf_obs_mean": 0.6162249163787497,
+     "cf_no_change": 0.6520318507785783,
+     "cf_conditioning": 0.6411697281046206,
+     "decide_cheapest": 0.6161588291322937,
+     "decide_max_cost": 0.6083820909605459,
+     "decide_most_vars": 0.5933111614961337,
+     "decide_corr_sign": 0.6908319543222841,
+     "best": 0.790415089825877
+    }
+   },
+   "pairs": {
+    "graph: random - correlational": {
+     "mean": -0.581651335808667,
+     "ci95": [
+      -0.6345049284901271,
+      -0.5284615686502093
+     ]
+    },
+    "graph: exploit - correlational": {
+     "mean": -0.8679243811687615,
+     "ci95": [
+      -0.9043698682857472,
+      -0.8313098866509578
+     ]
+    },
+    "graph: graph_complete - correlational": {
+     "mean": -0.4218871652527578,
+     "ci95": [
+      -0.45227937946876967,
+      -0.3904707712972929
+     ]
+    },
+    "graph: graph_sort_variance - correlational": {
+     "mean": -0.2653559899976096,
+     "ci95": [
+      -0.32451468550993645,
+      -0.20580255505041503
+     ]
+    },
+    "graph: graph_sort_variance_desc - correlational": {
+     "mean": -0.23418172115303468,
+     "ci95": [
+      -0.29649686848587314,
+      -0.17234806156394308
+     ]
+    },
+    "graph: graph_sort_r2 - correlational": {
+     "mean": -0.7597716154887335,
+     "ci95": [
+      -0.8018420534897026,
+      -0.7169459925532313
+     ]
+    },
+    "graph: graph_sort_r2_desc - correlational": {
+     "mean": 0.28928840181676513,
+     "ci95": [
+      0.24560157225582085,
+      0.331232110579897
+     ]
+    },
+    "graph: graph_sort_name - correlational": {
+     "mean": -0.25756675337600976,
+     "ci95": [
+      -0.29726388602625664,
+      -0.2178314145509264
+     ]
+    },
+    "graph: graph_question - correlational": {
+     "mean": -0.3975416263934068,
+     "ci95": [
+      -0.45303260098042974,
+      -0.3430859786937483
+     ]
+    },
+    "graph: graph_question_skeleton - correlational": {
+     "mean": -0.23406131522832707,
+     "ci95": [
+      -0.29258886321169075,
+      -0.17636424611770624
+     ]
+    },
+    "graph: predict_midpoint - correlational": {
+     "mean": -0.8679243811687615,
+     "ci95": [
+      -0.9043698682857472,
+      -0.8313098866509578
+     ]
+    },
+    "graph: predict_obs_mean - correlational": {
+     "mean": -0.8679243811687615,
+     "ci95": [
+      -0.9043698682857472,
+      -0.8313098866509578
+     ]
+    },
+    "graph: predict_conditioning - correlational": {
+     "mean": -0.8679243811687615,
+     "ci95": [
+      -0.9043698682857472,
+      -0.8313098866509578
+     ]
+    },
+    "graph: cf_obs_mean - correlational": {
+     "mean": -0.8679243811687615,
+     "ci95": [
+      -0.9043698682857472,
+      -0.8313098866509578
+     ]
+    },
+    "graph: cf_no_change - correlational": {
+     "mean": -0.8679243811687615,
+     "ci95": [
+      -0.9043698682857472,
+      -0.8313098866509578
+     ]
+    },
+    "graph: cf_conditioning - correlational": {
+     "mean": -0.8679243811687615,
+     "ci95": [
+      -0.9043698682857472,
+      -0.8313098866509578
+     ]
+    },
+    "graph: decide_cheapest - correlational": {
+     "mean": -0.8679243811687615,
+     "ci95": [
+      -0.9043698682857472,
+      -0.8313098866509578
+     ]
+    },
+    "graph: decide_max_cost - correlational": {
+     "mean": -0.8679243811687615,
+     "ci95": [
+      -0.9043698682857472,
+      -0.8313098866509578
+     ]
+    },
+    "graph: decide_most_vars - correlational": {
+     "mean": -0.8679243811687615,
+     "ci95": [
+      -0.9043698682857472,
+      -0.8313098866509578
+     ]
+    },
+    "graph: decide_corr_sign - correlational": {
+     "mean": -0.8679243811687615,
+     "ci95": [
+      -0.9043698682857472,
+      -0.8313098866509578
+     ]
+    },
+    "graph: best - correlational": {
+     "mean": -0.3975416263934068,
+     "ci95": [
+      -0.45303260098042974,
+      -0.3430859786937483
+     ]
+    },
+    "predict: random - correlational": {
+     "mean": -0.7696810147574992,
+     "ci95": [
+      -0.8144331647324003,
+      -0.7242646403147118
+     ]
+    },
+    "predict: exploit - correlational": {
+     "mean": -0.17810797079437773,
+     "ci95": [
+      -0.21005964046929493,
+      -0.1453241326905441
+     ]
+    },
+    "predict: graph_complete - correlational": {
+     "mean": -0.17810797079437773,
+     "ci95": [
+      -0.21005964046929493,
+      -0.1453241326905441
+     ]
+    },
+    "predict: graph_sort_variance - correlational": {
+     "mean": -0.17810797079437773,
+     "ci95": [
+      -0.21005964046929493,
+      -0.1453241326905441
+     ]
+    },
+    "predict: graph_sort_variance_desc - correlational": {
+     "mean": -0.17810797079437773,
+     "ci95": [
+      -0.21005964046929493,
+      -0.1453241326905441
+     ]
+    },
+    "predict: graph_sort_r2 - correlational": {
+     "mean": -0.17810797079437773,
+     "ci95": [
+      -0.21005964046929493,
+      -0.1453241326905441
+     ]
+    },
+    "predict: graph_sort_r2_desc - correlational": {
+     "mean": -0.17810797079437773,
+     "ci95": [
+      -0.21005964046929493,
+      -0.1453241326905441
+     ]
+    },
+    "predict: graph_sort_name - correlational": {
+     "mean": -0.17810797079437773,
+     "ci95": [
+      -0.21005964046929493,
+      -0.1453241326905441
+     ]
+    },
+    "predict: graph_question - correlational": {
+     "mean": -0.17810797079437773,
+     "ci95": [
+      -0.21005964046929493,
+      -0.1453241326905441
+     ]
+    },
+    "predict: graph_question_skeleton - correlational": {
+     "mean": -0.17810797079437773,
+     "ci95": [
+      -0.21005964046929493,
+      -0.1453241326905441
+     ]
+    },
+    "predict: predict_midpoint - correlational": {
+     "mean": -0.17810797079437773,
+     "ci95": [
+      -0.21005964046929493,
+      -0.1453241326905441
+     ]
+    },
+    "predict: predict_obs_mean - correlational": {
+     "mean": -0.07954933779080124,
+     "ci95": [
+      -0.11132692285343715,
+      -0.046850361455544574
+     ]
+    },
+    "predict: predict_conditioning - correlational": {
+     "mean": -0.0694361480530609,
+     "ci95": [
+      -0.10019543941965314,
+      -0.03781938380615984
+     ]
+    },
+    "predict: cf_obs_mean - correlational": {
+     "mean": -0.17810797079437773,
+     "ci95": [
+      -0.21005964046929493,
+      -0.1453241326905441
+     ]
+    },
+    "predict: cf_no_change - correlational": {
+     "mean": -0.17810797079437773,
+     "ci95": [
+      -0.21005964046929493,
+      -0.1453241326905441
+     ]
+    },
+    "predict: cf_conditioning - correlational": {
+     "mean": -0.17810797079437773,
+     "ci95": [
+      -0.21005964046929493,
+      -0.1453241326905441
+     ]
+    },
+    "predict: decide_cheapest - correlational": {
+     "mean": -0.17810797079437773,
+     "ci95": [
+      -0.21005964046929493,
+      -0.1453241326905441
+     ]
+    },
+    "predict: decide_max_cost - correlational": {
+     "mean": -0.17810797079437773,
+     "ci95": [
+      -0.21005964046929493,
+      -0.1453241326905441
+     ]
+    },
+    "predict: decide_most_vars - correlational": {
+     "mean": -0.17810797079437773,
+     "ci95": [
+      -0.21005964046929493,
+      -0.1453241326905441
+     ]
+    },
+    "predict: decide_corr_sign - correlational": {
+     "mean": -0.17810797079437773,
+     "ci95": [
+      -0.21005964046929493,
+      -0.1453241326905441
+     ]
+    },
+    "predict: best - correlational": {
+     "mean": -0.0694361480530609,
+     "ci95": [
+      -0.10019543941965314,
+      -0.03781938380615984
+     ]
+    },
+    "counterfactual: random - correlational": {
+     "mean": -0.7634526302754633,
+     "ci95": [
+      -0.8128702456098011,
+      -0.7150601584840797
+     ]
+    },
+    "counterfactual: exploit - correlational": {
+     "mean": -0.3607914345090491,
+     "ci95": [
+      -0.3964835318120264,
+      -0.3243032296859885
+     ]
+    },
+    "counterfactual: graph_complete - correlational": {
+     "mean": -0.3607914345090491,
+     "ci95": [
+      -0.3964835318120264,
+      -0.3243032296859885
+     ]
+    },
+    "counterfactual: graph_sort_variance - correlational": {
+     "mean": -0.3607914345090491,
+     "ci95": [
+      -0.3964835318120264,
+      -0.3243032296859885
+     ]
+    },
+    "counterfactual: graph_sort_variance_desc - correlational": {
+     "mean": -0.3607914345090491,
+     "ci95": [
+      -0.3964835318120264,
+      -0.3243032296859885
+     ]
+    },
+    "counterfactual: graph_sort_r2 - correlational": {
+     "mean": -0.3607914345090491,
+     "ci95": [
+      -0.3964835318120264,
+      -0.3243032296859885
+     ]
+    },
+    "counterfactual: graph_sort_r2_desc - correlational": {
+     "mean": -0.3607914345090491,
+     "ci95": [
+      -0.3964835318120264,
+      -0.3243032296859885
+     ]
+    },
+    "counterfactual: graph_sort_name - correlational": {
+     "mean": -0.3607914345090491,
+     "ci95": [
+      -0.3964835318120264,
+      -0.3243032296859885
+     ]
+    },
+    "counterfactual: graph_question - correlational": {
+     "mean": -0.3607914345090491,
+     "ci95": [
+      -0.3964835318120264,
+      -0.3243032296859885
+     ]
+    },
+    "counterfactual: graph_question_skeleton - correlational": {
+     "mean": -0.3607914345090491,
+     "ci95": [
+      -0.3964835318120264,
+      -0.3243032296859885
+     ]
+    },
+    "counterfactual: predict_midpoint - correlational": {
+     "mean": -0.3607914345090491,
+     "ci95": [
+      -0.3964835318120264,
+      -0.3243032296859885
+     ]
+    },
+    "counterfactual: predict_obs_mean - correlational": {
+     "mean": -0.3607914345090491,
+     "ci95": [
+      -0.3964835318120264,
+      -0.3243032296859885
+     ]
+    },
+    "counterfactual: predict_conditioning - correlational": {
+     "mean": -0.3607914345090491,
+     "ci95": [
+      -0.3964835318120264,
+      -0.3243032296859885
+     ]
+    },
+    "counterfactual: cf_obs_mean - correlational": {
+     "mean": -0.34273942180394495,
+     "ci95": [
+      -0.3790067371851671,
+      -0.30609441046239827
+     ]
+    },
+    "counterfactual: cf_no_change - correlational": {
+     "mean": -0.056283946605315306,
+     "ci95": [
+      -0.09151543646795578,
+      -0.02131000048652989
+     ]
+    },
+    "counterfactual: cf_conditioning - correlational": {
+     "mean": -0.14318092799697746,
+     "ci95": [
+      -0.1817043806512151,
+      -0.10449596791667325
+     ]
+    },
+    "counterfactual: decide_cheapest - correlational": {
+     "mean": -0.3607914345090491,
+     "ci95": [
+      -0.3964835318120264,
+      -0.3243032296859885
+     ]
+    },
+    "counterfactual: decide_max_cost - correlational": {
+     "mean": -0.3607914345090491,
+     "ci95": [
+      -0.3964835318120264,
+      -0.3243032296859885
+     ]
+    },
+    "counterfactual: decide_most_vars - correlational": {
+     "mean": -0.3607914345090491,
+     "ci95": [
+      -0.3964835318120264,
+      -0.3243032296859885
+     ]
+    },
+    "counterfactual: decide_corr_sign - correlational": {
+     "mean": -0.3607914345090491,
+     "ci95": [
+      -0.3964835318120264,
+      -0.3243032296859885
+     ]
+    },
+    "counterfactual: best - correlational": {
+     "mean": -0.14318092799697746,
+     "ci95": [
+      -0.1817043806512151,
+      -0.10449596791667325
+     ]
+    },
+    "decide: random - correlational": {
+     "mean": -0.6035182197170373,
+     "ci95": [
+      -0.6982334706543083,
+      -0.5059067623342487
+     ]
+    },
+    "decide: exploit - correlational": {
+     "mean": -1.7178429511556146,
+     "ci95": [
+      -1.7737314388705674,
+      -1.658062164477363
+     ]
+    },
+    "decide: graph_complete - correlational": {
+     "mean": -0.5193427026135506,
+     "ci95": [
+      -0.5988379930899319,
+      -0.44188024027622613
+     ]
+    },
+    "decide: graph_sort_variance - correlational": {
+     "mean": -0.5193427026135506,
+     "ci95": [
+      -0.5988379930899319,
+      -0.44188024027622613
+     ]
+    },
+    "decide: graph_sort_variance_desc - correlational": {
+     "mean": -0.5193427026135506,
+     "ci95": [
+      -0.5988379930899319,
+      -0.44188024027622613
+     ]
+    },
+    "decide: graph_sort_r2 - correlational": {
+     "mean": -0.5193427026135506,
+     "ci95": [
+      -0.5988379930899319,
+      -0.44188024027622613
+     ]
+    },
+    "decide: graph_sort_r2_desc - correlational": {
+     "mean": -0.5193427026135506,
+     "ci95": [
+      -0.5988379930899319,
+      -0.44188024027622613
+     ]
+    },
+    "decide: graph_sort_name - correlational": {
+     "mean": -0.5193427026135506,
+     "ci95": [
+      -0.5988379930899319,
+      -0.44188024027622613
+     ]
+    },
+    "decide: graph_question - correlational": {
+     "mean": -0.5193427026135506,
+     "ci95": [
+      -0.5988379930899319,
+      -0.44188024027622613
+     ]
+    },
+    "decide: graph_question_skeleton - correlational": {
+     "mean": -0.5193427026135506,
+     "ci95": [
+      -0.5988379930899319,
+      -0.44188024027622613
+     ]
+    },
+    "decide: predict_midpoint - correlational": {
+     "mean": -0.5193427026135506,
+     "ci95": [
+      -0.5988379930899319,
+      -0.44188024027622613
+     ]
+    },
+    "decide: predict_obs_mean - correlational": {
+     "mean": -0.5193427026135506,
+     "ci95": [
+      -0.5988379930899319,
+      -0.44188024027622613
+     ]
+    },
+    "decide: predict_conditioning - correlational": {
+     "mean": -0.5193427026135506,
+     "ci95": [
+      -0.5988379930899319,
+      -0.44188024027622613
+     ]
+    },
+    "decide: cf_obs_mean - correlational": {
+     "mean": -0.5193427026135506,
+     "ci95": [
+      -0.5988379930899319,
+      -0.44188024027622613
+     ]
+    },
+    "decide: cf_no_change - correlational": {
+     "mean": -0.5193427026135506,
+     "ci95": [
+      -0.5988379930899319,
+      -0.44188024027622613
+     ]
+    },
+    "decide: cf_conditioning - correlational": {
+     "mean": -0.5193427026135506,
+     "ci95": [
+      -0.5988379930899319,
+      -0.44188024027622613
+     ]
+    },
+    "decide: decide_cheapest - correlational": {
+     "mean": -0.501819387880094,
+     "ci95": [
+      -0.5840231342594017,
+      -0.4179586227064482
+     ]
+    },
+    "decide: decide_max_cost - correlational": {
+     "mean": -0.564033293254076,
+     "ci95": [
+      -0.6457960203869507,
+      -0.4794852353718376
+     ]
+    },
+    "decide: decide_most_vars - correlational": {
+     "mean": -0.6846007289693726,
+     "ci95": [
+      -0.7667779889752778,
+      -0.6005703962424762
+     ]
+    },
+    "decide: decide_corr_sign - correlational": {
+     "mean": 0.0955656136398296,
+     "ci95": [
+      0.025275044928360184,
+      0.16854821868297273
+     ]
+    },
+    "decide: best - correlational": {
+     "mean": 0.0955656136398296,
+     "ci95": [
+      0.025275044928360184,
+      0.16854821868297273
+     ]
+    },
+    "composite: random - correlational": {
+     "mean": -0.6795758001396667,
+     "ci95": [
+      -0.7178147712976796,
+      -0.641191716960683
+     ]
+    },
+    "composite: exploit - correlational": {
+     "mean": -0.7811666844069508,
+     "ci95": [
+      -0.810195543118777,
+      -0.7521116356211716
+     ]
+    },
+    "composite: graph_complete - correlational": {
+     "mean": -0.3700323182924338,
+     "ci95": [
+      -0.3982510676776963,
+      -0.3417052173602905
+     ]
+    },
+    "composite: graph_sort_variance - correlational": {
+     "mean": -0.33089952447864673,
+     "ci95": [
+      -0.3648143125501686,
+      -0.296734644778781
+     ]
+    },
+    "composite: graph_sort_variance_desc - correlational": {
+     "mean": -0.323105957267503,
+     "ci95": [
+      -0.3577626065289333,
+      -0.28942882351480115
+     ]
+    },
+    "composite: graph_sort_r2 - correlational": {
+     "mean": -0.4545034308514278,
+     "ci95": [
+      -0.48691666864324934,
+      -0.4219413446813297
+     ]
+    },
+    "composite: graph_sort_r2_desc - correlational": {
+     "mean": -0.19223842652505307,
+     "ci95": [
+      -0.22420534581852772,
+      -0.16017672125080432
+     ]
+    },
+    "composite: graph_sort_name - correlational": {
+     "mean": -0.3289522153232468,
+     "ci95": [
+      -0.3566033825760098,
+      -0.3009981240718735
+     ]
+    },
+    "composite: graph_question - correlational": {
+     "mean": -0.3639459335775961,
+     "ci95": [
+      -0.3976339766484782,
+      -0.3318368636833769
+     ]
+    },
+    "composite: graph_question_skeleton - correlational": {
+     "mean": -0.32307585578632614,
+     "ci95": [
+      -0.3565452483450896,
+      -0.2906142031680487
+     ]
+    },
+    "composite: predict_midpoint - correlational": {
+     "mean": -0.4815416222714348,
+     "ci95": [
+      -0.5132037363260766,
+      -0.449576359278517
+     ]
+    },
+    "composite: predict_obs_mean - correlational": {
+     "mean": -0.4569019640205407,
+     "ci95": [
+      -0.4882914958739633,
+      -0.42524576366689204
+     ]
+    },
+    "composite: predict_conditioning - correlational": {
+     "mean": -0.4543736665861056,
+     "ci95": [
+      -0.48654276730979973,
+      -0.42285941252285564
+     ]
+    },
+    "composite: cf_obs_mean - correlational": {
+     "mean": -0.47702861909515865,
+     "ci95": [
+      -0.5086869546677075,
+      -0.44537883011214074
+     ]
+    },
+    "composite: cf_no_change - correlational": {
+     "mean": -0.4054147502955013,
+     "ci95": [
+      -0.4371898880911219,
+      -0.37398538756025373
+     ]
+    },
+    "composite: cf_conditioning - correlational": {
+     "mean": -0.42713899564341684,
+     "ci95": [
+      -0.4586476954670802,
+      -0.3958182262124294
+     ]
+    },
+    "composite: decide_cheapest - correlational": {
+     "mean": -0.4771607935880706,
+     "ci95": [
+      -0.5084234849564826,
+      -0.4444732510963703
+     ]
+    },
+    "composite: decide_max_cost - correlational": {
+     "mean": -0.49271426993156603,
+     "ci95": [
+      -0.5249023679213969,
+      -0.4606767639756095
+     ]
+    },
+    "composite: decide_most_vars - correlational": {
+     "mean": -0.5228561288603903,
+     "ci95": [
+      -0.5548768326594278,
+      -0.4908595630223324
+     ]
+    },
+    "composite: decide_corr_sign - correlational": {
+     "mean": -0.3278145432080897,
+     "ci95": [
+      -0.3590539979504165,
+      -0.2966537820483409
+     ]
+    },
+    "composite: best - correlational": {
+     "mean": -0.12864827220090388,
+     "ci95": [
+      -0.1641360211918294,
+      -0.09391702280589304
+     ]
+    },
+    "reward: random - correlational": {
+     "mean": -0.3397879000698334,
+     "ci95": [
+      -0.3589073856488398,
+      -0.3205958584803415
+     ]
+    },
+    "reward: exploit - correlational": {
+     "mean": -0.3905833422034754,
+     "ci95": [
+      -0.4050977715593885,
+      -0.37605581781058584
+     ]
+    },
+    "reward: graph_complete - correlational": {
+     "mean": -0.1850161591462169,
+     "ci95": [
+      -0.19912553383884812,
+      -0.17085260868014526
+     ]
+    },
+    "reward: graph_sort_variance - correlational": {
+     "mean": -0.1654497622393234,
+     "ci95": [
+      -0.1824071562750843,
+      -0.1483673223893905
+     ]
+    },
+    "reward: graph_sort_variance_desc - correlational": {
+     "mean": -0.1615529786337515,
+     "ci95": [
+      -0.17888130326446666,
+      -0.14471441175740057
+     ]
+    },
+    "reward: graph_sort_r2 - correlational": {
+     "mean": -0.2272517154257139,
+     "ci95": [
+      -0.24345833432162467,
+      -0.21097067234066486
+     ]
+    },
+    "reward: graph_sort_r2_desc - correlational": {
+     "mean": -0.09611921326252655,
+     "ci95": [
+      -0.11210267290926386,
+      -0.08008836062540216
+     ]
+    },
+    "reward: graph_sort_name - correlational": {
+     "mean": -0.1644761076616234,
+     "ci95": [
+      -0.1783016912880049,
+      -0.15049906203593674
+     ]
+    },
+    "reward: graph_question - correlational": {
+     "mean": -0.18197296678879804,
+     "ci95": [
+      -0.19881698832423908,
+      -0.16591843184168845
+     ]
+    },
+    "reward: graph_question_skeleton - correlational": {
+     "mean": -0.16153792789316307,
+     "ci95": [
+      -0.1782726241725448,
+      -0.14530710158402435
+     ]
+    },
+    "reward: predict_midpoint - correlational": {
+     "mean": -0.2407708111357174,
+     "ci95": [
+      -0.2566018681630383,
+      -0.2247881796392585
+     ]
+    },
+    "reward: predict_obs_mean - correlational": {
+     "mean": -0.22845098201027034,
+     "ci95": [
+      -0.24414574793698166,
+      -0.21262288183344602
+     ]
+    },
+    "reward: predict_conditioning - correlational": {
+     "mean": -0.2271868332930528,
+     "ci95": [
+      -0.24327138365489986,
+      -0.21142970626142782
+     ]
+    },
+    "reward: cf_obs_mean - correlational": {
+     "mean": -0.23851430954757938,
+     "ci95": [
+      -0.25434347733385376,
+      -0.22268941505607037
+     ]
+    },
+    "reward: cf_no_change - correlational": {
+     "mean": -0.20270737514775067,
+     "ci95": [
+      -0.21859494404556096,
+      -0.18699269378012687
+     ]
+    },
+    "reward: cf_conditioning - correlational": {
+     "mean": -0.21356949782170842,
+     "ci95": [
+      -0.22932384773354014,
+      -0.19790911310621473
+     ]
+    },
+    "reward: decide_cheapest - correlational": {
+     "mean": -0.23858039679403525,
+     "ci95": [
+      -0.2542117424782413,
+      -0.22223662554818516
+     ]
+    },
+    "reward: decide_max_cost - correlational": {
+     "mean": -0.24635713496578301,
+     "ci95": [
+      -0.26245118396069844,
+      -0.23033838198780476
+     ]
+    },
+    "reward: decide_most_vars - correlational": {
+     "mean": -0.2614280644301952,
+     "ci95": [
+      -0.2774384163297139,
+      -0.2454297815111662
+     ]
+    },
+    "reward: decide_corr_sign - correlational": {
+     "mean": -0.1639072716040449,
+     "ci95": [
+      -0.17952699897520824,
+      -0.14832689102417046
+     ]
+    },
+    "reward: best - correlational": {
+     "mean": -0.06432413610045194,
+     "ci95": [
+      -0.0820680105959147,
+      -0.04695851140294651
+     ]
+    }
+   }
+  },
+  "mediator": {
+   "n_worlds": 220,
+   "means": {
+    "graph": {
+     "correlational": 0.218611094323988,
+     "random": -0.025694940550384723,
+     "exploit": -0.40060722079747224,
+     "graph_complete": 0.17128136510593367,
+     "graph_sort_variance": 0.2287960058134747,
+     "graph_sort_variance_desc": 0.24541170039614674,
+     "graph_sort_r2": -0.012653814847299417,
+     "graph_sort_r2_desc": 0.5178925666151943,
+     "graph_sort_name": 0.20652013450004061,
+     "graph_question": 0.25522886939738326,
+     "graph_question_skeleton": 0.29978250290877845,
+     "predict_midpoint": -0.40060722079747224,
+     "predict_obs_mean": -0.40060722079747224,
+     "predict_conditioning": -0.40060722079747224,
+     "cf_obs_mean": -0.40060722079747224,
+     "cf_no_change": -0.40060722079747224,
+     "cf_conditioning": -0.40060722079747224,
+     "decide_cheapest": -0.40060722079747224,
+     "decide_max_cost": -0.40060722079747224,
+     "decide_most_vars": -0.40060722079747224,
+     "decide_corr_sign": -0.40060722079747224,
+     "best": 0.25522886939738326
+    },
+    "predict": {
+     "correlational": 0.6390575658774581,
+     "random": 0.024648537332279168,
+     "exploit": 0.5610539189162929,
+     "graph_complete": 0.5610539189162929,
+     "graph_sort_variance": 0.5610539189162929,
+     "graph_sort_variance_desc": 0.5610539189162929,
+     "graph_sort_r2": 0.5610539189162929,
+     "graph_sort_r2_desc": 0.5610539189162929,
+     "graph_sort_name": 0.5610539189162929,
+     "graph_question": 0.5610539189162929,
+     "graph_question_skeleton": 0.5610539189162929,
+     "predict_midpoint": 0.5610539189162929,
+     "predict_obs_mean": 0.6553832807368408,
+     "predict_conditioning": 0.6691099825001342,
+     "cf_obs_mean": 0.5610539189162929,
+     "cf_no_change": 0.5610539189162929,
+     "cf_conditioning": 0.5610539189162929,
+     "decide_cheapest": 0.5610539189162929,
+     "decide_max_cost": 0.5610539189162929,
+     "decide_most_vars": 0.5610539189162929,
+     "decide_corr_sign": 0.5610539189162929,
+     "best": 0.6691099825001342
+    },
+    "counterfactual": {
+     "correlational": 0.7259054004259631,
+     "random": -0.003927163133736991,
+     "exploit": 0.4543054054374735,
+     "graph_complete": 0.4543054054374735,
+     "graph_sort_variance": 0.4543054054374735,
+     "graph_sort_variance_desc": 0.4543054054374735,
+     "graph_sort_r2": 0.4543054054374735,
+     "graph_sort_r2_desc": 0.4543054054374735,
+     "graph_sort_name": 0.4543054054374735,
+     "graph_question": 0.4543054054374735,
+     "graph_question_skeleton": 0.4543054054374735,
+     "predict_midpoint": 0.4543054054374735,
+     "predict_obs_mean": 0.4543054054374735,
+     "predict_conditioning": 0.4543054054374735,
+     "cf_obs_mean": 0.4780687943022302,
+     "cf_no_change": 0.7070308267754254,
+     "cf_conditioning": 0.7278888232287238,
+     "decide_cheapest": 0.4543054054374735,
+     "decide_max_cost": 0.4543054054374735,
+     "decide_most_vars": 0.4543054054374735,
+     "decide_corr_sign": 0.4543054054374735,
+     "best": 0.7278888232287238
+    },
+    "decide": {
+     "correlational": 0.41609540247501725,
+     "random": 0.028050983631747996,
+     "exploit": -1.0,
+     "graph_complete": 0.0672387449407326,
+     "graph_sort_variance": 0.0672387449407326,
+     "graph_sort_variance_desc": 0.0672387449407326,
+     "graph_sort_r2": 0.0672387449407326,
+     "graph_sort_r2_desc": 0.0672387449407326,
+     "graph_sort_name": 0.0672387449407326,
+     "graph_question": 0.0672387449407326,
+     "graph_question_skeleton": 0.0672387449407326,
+     "predict_midpoint": 0.0672387449407326,
+     "predict_obs_mean": 0.0672387449407326,
+     "predict_conditioning": 0.0672387449407326,
+     "cf_obs_mean": 0.0672387449407326,
+     "cf_no_change": 0.0672387449407326,
+     "cf_conditioning": 0.0672387449407326,
+     "decide_cheapest": 0.03896556509233449,
+     "decide_max_cost": 0.11883714567833115,
+     "decide_most_vars": -0.05900131159463613,
+     "decide_corr_sign": 0.8059462226908712,
+     "best": 0.8059462226908712
+    },
+    "composite": {
+     "correlational": 0.49991736577560664,
+     "random": 0.00576935431997637,
+     "exploit": -0.0963119741109265,
+     "graph_complete": 0.3134698586001082,
+     "graph_sort_variance": 0.32784851877699334,
+     "graph_sort_variance_desc": 0.3320024424226614,
+     "graph_sort_r2": 0.2674860636117999,
+     "graph_sort_r2_desc": 0.40012265897742333,
+     "graph_sort_name": 0.32227955094863486,
+     "graph_question": 0.33445673467297055,
+     "graph_question_skeleton": 0.34559514305081934,
+     "predict_midpoint": 0.17049771212425666,
+     "predict_obs_mean": 0.19408005257939367,
+     "predict_conditioning": 0.197511728020217,
+     "cf_obs_mean": 0.17643855934044583,
+     "cf_no_change": 0.23367906745874464,
+     "cf_conditioning": 0.23889356657206934,
+     "decide_cheapest": 0.16342941716215711,
+     "decide_max_cost": 0.1833973123086563,
+     "decide_most_vars": 0.13893769799041444,
+     "decide_corr_sign": 0.35517458156179127,
+     "best": 0.6145434744542781
+    },
+    "reward": {
+     "correlational": 0.7499586828878033,
+     "random": 0.5028846771599882,
+     "exploit": 0.4518440129445367,
+     "graph_complete": 0.6567349293000542,
+     "graph_sort_variance": 0.6639242593884968,
+     "graph_sort_variance_desc": 0.6660012212113308,
+     "graph_sort_r2": 0.6337430318058999,
+     "graph_sort_r2_desc": 0.7000613294887118,
+     "graph_sort_name": 0.6611397754743173,
+     "graph_question": 0.6672283673364852,
+     "graph_question_skeleton": 0.6727975715254099,
+     "predict_midpoint": 0.5852488560621283,
+     "predict_obs_mean": 0.5970400262896968,
+     "predict_conditioning": 0.5987558640101086,
+     "cf_obs_mean": 0.5882192796702229,
+     "cf_no_change": 0.6168395337293723,
+     "cf_conditioning": 0.6194467832860346,
+     "decide_cheapest": 0.5817147085810787,
+     "decide_max_cost": 0.5916986561543282,
+     "decide_most_vars": 0.5694688489952072,
+     "decide_corr_sign": 0.6775872907808956,
+     "best": 0.8072717372271391
+    }
+   },
+   "pairs": {
+    "graph: random - correlational": {
+     "mean": -0.24430603487437275,
+     "ci95": [
+      -0.31650893059477614,
+      -0.1705841420465279
+     ]
+    },
+    "graph: exploit - correlational": {
+     "mean": -0.6192183151214602,
+     "ci95": [
+      -0.6727904930131297,
+      -0.5647874053761393
+     ]
+    },
+    "graph: graph_complete - correlational": {
+     "mean": -0.047329729218054346,
+     "ci95": [
+      -0.10808768512513975,
+      0.015571184048791346
+     ]
+    },
+    "graph: graph_sort_variance - correlational": {
+     "mean": 0.010184911489486708,
+     "ci95": [
+      -0.06459851700132407,
+      0.08621721960030206
+     ]
+    },
+    "graph: graph_sort_variance_desc - correlational": {
+     "mean": 0.026800606072158742,
+     "ci95": [
+      -0.04722785215510215,
+      0.10027515852752375
+     ]
+    },
+    "graph: graph_sort_r2 - correlational": {
+     "mean": -0.23126490917128742,
+     "ci95": [
+      -0.29084470975682786,
+      -0.16934517147394432
+     ]
+    },
+    "graph: graph_sort_r2_desc - correlational": {
+     "mean": 0.29928147229120633,
+     "ci95": [
+      0.214183928520602,
+      0.38458391553136145
+     ]
+    },
+    "graph: graph_sort_name - correlational": {
+     "mean": -0.01209095982394738,
+     "ci95": [
+      -0.07510408205755174,
+      0.05302165330836532
+     ]
+    },
+    "graph: graph_question - correlational": {
+     "mean": 0.036617775073395274,
+     "ci95": [
+      -0.03581771922142245,
+      0.11161202056513203
+     ]
+    },
+    "graph: graph_question_skeleton - correlational": {
+     "mean": 0.0811714085847905,
+     "ci95": [
+      0.010601634004266924,
+      0.15435519100330308
+     ]
+    },
+    "graph: predict_midpoint - correlational": {
+     "mean": -0.6192183151214602,
+     "ci95": [
+      -0.6727904930131297,
+      -0.5647874053761393
+     ]
+    },
+    "graph: predict_obs_mean - correlational": {
+     "mean": -0.6192183151214602,
+     "ci95": [
+      -0.6727904930131297,
+      -0.5647874053761393
+     ]
+    },
+    "graph: predict_conditioning - correlational": {
+     "mean": -0.6192183151214602,
+     "ci95": [
+      -0.6727904930131297,
+      -0.5647874053761393
+     ]
+    },
+    "graph: cf_obs_mean - correlational": {
+     "mean": -0.6192183151214602,
+     "ci95": [
+      -0.6727904930131297,
+      -0.5647874053761393
+     ]
+    },
+    "graph: cf_no_change - correlational": {
+     "mean": -0.6192183151214602,
+     "ci95": [
+      -0.6727904930131297,
+      -0.5647874053761393
+     ]
+    },
+    "graph: cf_conditioning - correlational": {
+     "mean": -0.6192183151214602,
+     "ci95": [
+      -0.6727904930131297,
+      -0.5647874053761393
+     ]
+    },
+    "graph: decide_cheapest - correlational": {
+     "mean": -0.6192183151214602,
+     "ci95": [
+      -0.6727904930131297,
+      -0.5647874053761393
+     ]
+    },
+    "graph: decide_max_cost - correlational": {
+     "mean": -0.6192183151214602,
+     "ci95": [
+      -0.6727904930131297,
+      -0.5647874053761393
+     ]
+    },
+    "graph: decide_most_vars - correlational": {
+     "mean": -0.6192183151214602,
+     "ci95": [
+      -0.6727904930131297,
+      -0.5647874053761393
+     ]
+    },
+    "graph: decide_corr_sign - correlational": {
+     "mean": -0.6192183151214602,
+     "ci95": [
+      -0.6727904930131297,
+      -0.5647874053761393
+     ]
+    },
+    "graph: best - correlational": {
+     "mean": 0.036617775073395274,
+     "ci95": [
+      -0.03581771922142245,
+      0.11161202056513203
+     ]
+    },
+    "predict: random - correlational": {
+     "mean": -0.6144090285451791,
+     "ci95": [
+      -0.6677175917715406,
+      -0.5607532862720609
+     ]
+    },
+    "predict: exploit - correlational": {
+     "mean": -0.07800364696116534,
+     "ci95": [
+      -0.10871213749506102,
+      -0.04638216614513247
+     ]
+    },
+    "predict: graph_complete - correlational": {
+     "mean": -0.07800364696116534,
+     "ci95": [
+      -0.10871213749506102,
+      -0.04638216614513247
+     ]
+    },
+    "predict: graph_sort_variance - correlational": {
+     "mean": -0.07800364696116534,
+     "ci95": [
+      -0.10871213749506102,
+      -0.04638216614513247
+     ]
+    },
+    "predict: graph_sort_variance_desc - correlational": {
+     "mean": -0.07800364696116534,
+     "ci95": [
+      -0.10871213749506102,
+      -0.04638216614513247
+     ]
+    },
+    "predict: graph_sort_r2 - correlational": {
+     "mean": -0.07800364696116534,
+     "ci95": [
+      -0.10871213749506102,
+      -0.04638216614513247
+     ]
+    },
+    "predict: graph_sort_r2_desc - correlational": {
+     "mean": -0.07800364696116534,
+     "ci95": [
+      -0.10871213749506102,
+      -0.04638216614513247
+     ]
+    },
+    "predict: graph_sort_name - correlational": {
+     "mean": -0.07800364696116534,
+     "ci95": [
+      -0.10871213749506102,
+      -0.04638216614513247
+     ]
+    },
+    "predict: graph_question - correlational": {
+     "mean": -0.07800364696116534,
+     "ci95": [
+      -0.10871213749506102,
+      -0.04638216614513247
+     ]
+    },
+    "predict: graph_question_skeleton - correlational": {
+     "mean": -0.07800364696116534,
+     "ci95": [
+      -0.10871213749506102,
+      -0.04638216614513247
+     ]
+    },
+    "predict: predict_midpoint - correlational": {
+     "mean": -0.07800364696116534,
+     "ci95": [
+      -0.10871213749506102,
+      -0.04638216614513247
+     ]
+    },
+    "predict: predict_obs_mean - correlational": {
+     "mean": 0.01632571485938274,
+     "ci95": [
+      -0.01641239020729985,
+      0.04931790149958846
+     ]
+    },
+    "predict: predict_conditioning - correlational": {
+     "mean": 0.030052416622676062,
+     "ci95": [
+      -0.0036647821723860873,
+      0.06481641900032142
+     ]
+    },
+    "predict: cf_obs_mean - correlational": {
+     "mean": -0.07800364696116534,
+     "ci95": [
+      -0.10871213749506102,
+      -0.04638216614513247
+     ]
+    },
+    "predict: cf_no_change - correlational": {
+     "mean": -0.07800364696116534,
+     "ci95": [
+      -0.10871213749506102,
+      -0.04638216614513247
+     ]
+    },
+    "predict: cf_conditioning - correlational": {
+     "mean": -0.07800364696116534,
+     "ci95": [
+      -0.10871213749506102,
+      -0.04638216614513247
+     ]
+    },
+    "predict: decide_cheapest - correlational": {
+     "mean": -0.07800364696116534,
+     "ci95": [
+      -0.10871213749506102,
+      -0.04638216614513247
+     ]
+    },
+    "predict: decide_max_cost - correlational": {
+     "mean": -0.07800364696116534,
+     "ci95": [
+      -0.10871213749506102,
+      -0.04638216614513247
+     ]
+    },
+    "predict: decide_most_vars - correlational": {
+     "mean": -0.07800364696116534,
+     "ci95": [
+      -0.10871213749506102,
+      -0.04638216614513247
+     ]
+    },
+    "predict: decide_corr_sign - correlational": {
+     "mean": -0.07800364696116534,
+     "ci95": [
+      -0.10871213749506102,
+      -0.04638216614513247
+     ]
+    },
+    "predict: best - correlational": {
+     "mean": 0.030052416622676062,
+     "ci95": [
+      -0.0036647821723860873,
+      0.06481641900032142
+     ]
+    },
+    "counterfactual: random - correlational": {
+     "mean": -0.7298325635597,
+     "ci95": [
+      -0.7874943836698267,
+      -0.6713947775375227
+     ]
+    },
+    "counterfactual: exploit - correlational": {
+     "mean": -0.2715999949884897,
+     "ci95": [
+      -0.30994330369250195,
+      -0.23177937600045345
+     ]
+    },
+    "counterfactual: graph_complete - correlational": {
+     "mean": -0.2715999949884897,
+     "ci95": [
+      -0.30994330369250195,
+      -0.23177937600045345
+     ]
+    },
+    "counterfactual: graph_sort_variance - correlational": {
+     "mean": -0.2715999949884897,
+     "ci95": [
+      -0.30994330369250195,
+      -0.23177937600045345
+     ]
+    },
+    "counterfactual: graph_sort_variance_desc - correlational": {
+     "mean": -0.2715999949884897,
+     "ci95": [
+      -0.30994330369250195,
+      -0.23177937600045345
+     ]
+    },
+    "counterfactual: graph_sort_r2 - correlational": {
+     "mean": -0.2715999949884897,
+     "ci95": [
+      -0.30994330369250195,
+      -0.23177937600045345
+     ]
+    },
+    "counterfactual: graph_sort_r2_desc - correlational": {
+     "mean": -0.2715999949884897,
+     "ci95": [
+      -0.30994330369250195,
+      -0.23177937600045345
+     ]
+    },
+    "counterfactual: graph_sort_name - correlational": {
+     "mean": -0.2715999949884897,
+     "ci95": [
+      -0.30994330369250195,
+      -0.23177937600045345
+     ]
+    },
+    "counterfactual: graph_question - correlational": {
+     "mean": -0.2715999949884897,
+     "ci95": [
+      -0.30994330369250195,
+      -0.23177937600045345
+     ]
+    },
+    "counterfactual: graph_question_skeleton - correlational": {
+     "mean": -0.2715999949884897,
+     "ci95": [
+      -0.30994330369250195,
+      -0.23177937600045345
+     ]
+    },
+    "counterfactual: predict_midpoint - correlational": {
+     "mean": -0.2715999949884897,
+     "ci95": [
+      -0.30994330369250195,
+      -0.23177937600045345
+     ]
+    },
+    "counterfactual: predict_obs_mean - correlational": {
+     "mean": -0.2715999949884897,
+     "ci95": [
+      -0.30994330369250195,
+      -0.23177937600045345
+     ]
+    },
+    "counterfactual: predict_conditioning - correlational": {
+     "mean": -0.2715999949884897,
+     "ci95": [
+      -0.30994330369250195,
+      -0.23177937600045345
+     ]
+    },
+    "counterfactual: cf_obs_mean - correlational": {
+     "mean": -0.24783660612373298,
+     "ci95": [
+      -0.28587030086133264,
+      -0.20909556535944118
+     ]
+    },
+    "counterfactual: cf_no_change - correlational": {
+     "mean": -0.018874573650537754,
+     "ci95": [
+      -0.05095745075805543,
+      0.01248999183529992
+     ]
+    },
+    "counterfactual: cf_conditioning - correlational": {
+     "mean": 0.001983422802760834,
+     "ci95": [
+      -0.03211620271493327,
+      0.03646292148991035
+     ]
+    },
+    "counterfactual: decide_cheapest - correlational": {
+     "mean": -0.2715999949884897,
+     "ci95": [
+      -0.30994330369250195,
+      -0.23177937600045345
+     ]
+    },
+    "counterfactual: decide_max_cost - correlational": {
+     "mean": -0.2715999949884897,
+     "ci95": [
+      -0.30994330369250195,
+      -0.23177937600045345
+     ]
+    },
+    "counterfactual: decide_most_vars - correlational": {
+     "mean": -0.2715999949884897,
+     "ci95": [
+      -0.30994330369250195,
+      -0.23177937600045345
+     ]
+    },
+    "counterfactual: decide_corr_sign - correlational": {
+     "mean": -0.2715999949884897,
+     "ci95": [
+      -0.30994330369250195,
+      -0.23177937600045345
+     ]
+    },
+    "counterfactual: best - correlational": {
+     "mean": 0.001983422802760834,
+     "ci95": [
+      -0.03211620271493327,
+      0.03646292148991035
+     ]
+    },
+    "decide: random - correlational": {
+     "mean": -0.3880444188432693,
+     "ci95": [
+      -0.5026134478016439,
+      -0.27423558519700336
+     ]
+    },
+    "decide: exploit - correlational": {
+     "mean": -1.4160954024750174,
+     "ci95": [
+      -1.4935375206833623,
+      -1.337872693388232
+     ]
+    },
+    "decide: graph_complete - correlational": {
+     "mean": -0.3488566575342847,
+     "ci95": [
+      -0.43104897844729234,
+      -0.266548210718439
+     ]
+    },
+    "decide: graph_sort_variance - correlational": {
+     "mean": -0.3488566575342847,
+     "ci95": [
+      -0.43104897844729234,
+      -0.266548210718439
+     ]
+    },
+    "decide: graph_sort_variance_desc - correlational": {
+     "mean": -0.3488566575342847,
+     "ci95": [
+      -0.43104897844729234,
+      -0.266548210718439
+     ]
+    },
+    "decide: graph_sort_r2 - correlational": {
+     "mean": -0.3488566575342847,
+     "ci95": [
+      -0.43104897844729234,
+      -0.266548210718439
+     ]
+    },
+    "decide: graph_sort_r2_desc - correlational": {
+     "mean": -0.3488566575342847,
+     "ci95": [
+      -0.43104897844729234,
+      -0.266548210718439
+     ]
+    },
+    "decide: graph_sort_name - correlational": {
+     "mean": -0.3488566575342847,
+     "ci95": [
+      -0.43104897844729234,
+      -0.266548210718439
+     ]
+    },
+    "decide: graph_question - correlational": {
+     "mean": -0.3488566575342847,
+     "ci95": [
+      -0.43104897844729234,
+      -0.266548210718439
+     ]
+    },
+    "decide: graph_question_skeleton - correlational": {
+     "mean": -0.3488566575342847,
+     "ci95": [
+      -0.43104897844729234,
+      -0.266548210718439
+     ]
+    },
+    "decide: predict_midpoint - correlational": {
+     "mean": -0.3488566575342847,
+     "ci95": [
+      -0.43104897844729234,
+      -0.266548210718439
+     ]
+    },
+    "decide: predict_obs_mean - correlational": {
+     "mean": -0.3488566575342847,
+     "ci95": [
+      -0.43104897844729234,
+      -0.266548210718439
+     ]
+    },
+    "decide: predict_conditioning - correlational": {
+     "mean": -0.3488566575342847,
+     "ci95": [
+      -0.43104897844729234,
+      -0.266548210718439
+     ]
+    },
+    "decide: cf_obs_mean - correlational": {
+     "mean": -0.3488566575342847,
+     "ci95": [
+      -0.43104897844729234,
+      -0.266548210718439
+     ]
+    },
+    "decide: cf_no_change - correlational": {
+     "mean": -0.3488566575342847,
+     "ci95": [
+      -0.43104897844729234,
+      -0.266548210718439
+     ]
+    },
+    "decide: cf_conditioning - correlational": {
+     "mean": -0.3488566575342847,
+     "ci95": [
+      -0.43104897844729234,
+      -0.266548210718439
+     ]
+    },
+    "decide: decide_cheapest - correlational": {
+     "mean": -0.37712983738268274,
+     "ci95": [
+      -0.467044682055708,
+      -0.28557526082529483
+     ]
+    },
+    "decide: decide_max_cost - correlational": {
+     "mean": -0.29725825679668616,
+     "ci95": [
+      -0.39985769310643804,
+      -0.19383713927832014
+     ]
+    },
+    "decide: decide_most_vars - correlational": {
+     "mean": -0.4750967140696535,
+     "ci95": [
+      -0.5783218755950137,
+      -0.37121266283464394
+     ]
+    },
+    "decide: decide_corr_sign - correlational": {
+     "mean": 0.3898508202158537,
+     "ci95": [
+      0.30518938462919976,
+      0.47555970680958304
+     ]
+    },
+    "decide: best - correlational": {
+     "mean": 0.3898508202158537,
+     "ci95": [
+      0.30518938462919976,
+      0.47555970680958304
+     ]
+    },
+    "composite: random - correlational": {
+     "mean": -0.4941480114556303,
+     "ci95": [
+      -0.5443612827800717,
+      -0.4435262791885027
+     ]
+    },
+    "composite: exploit - correlational": {
+     "mean": -0.5962293398865331,
+     "ci95": [
+      -0.6335776259949316,
+      -0.5591133919054416
+     ]
+    },
+    "composite: graph_complete - correlational": {
+     "mean": -0.18644750717549857,
+     "ci95": [
+      -0.2231502839657104,
+      -0.1489794193613502
+     ]
+    },
+    "composite: graph_sort_variance - correlational": {
+     "mean": -0.17206884699861327,
+     "ci95": [
+      -0.21298108958407874,
+      -0.13097540303088484
+     ]
+    },
+    "composite: graph_sort_variance_desc - correlational": {
+     "mean": -0.16791492335294525,
+     "ci95": [
+      -0.20843465933163968,
+      -0.12772824243518388
+     ]
+    },
+    "composite: graph_sort_r2 - correlational": {
+     "mean": -0.23243130216380684,
+     "ci95": [
+      -0.27120391801381255,
+      -0.19371239019217748
+     ]
+    },
+    "composite: graph_sort_r2_desc - correlational": {
+     "mean": -0.09979470679818334,
+     "ci95": [
+      -0.14190439472743926,
+      -0.05670623110879995
+     ]
+    },
+    "composite: graph_sort_name - correlational": {
+     "mean": -0.1776378148269718,
+     "ci95": [
+      -0.2144157029283152,
+      -0.140215617184751
+     ]
+    },
+    "composite: graph_question - correlational": {
+     "mean": -0.16546063110263612,
+     "ci95": [
+      -0.2051934151082825,
+      -0.12498537326635939
+     ]
+    },
+    "composite: graph_question_skeleton - correlational": {
+     "mean": -0.1543222227247873,
+     "ci95": [
+      -0.19379154971774482,
+      -0.11425063449884158
+     ]
+    },
+    "composite: predict_midpoint - correlational": {
+     "mean": -0.32941965365135,
+     "ci95": [
+      -0.3675171798389677,
+      -0.2914999136424591
+     ]
+    },
+    "composite: predict_obs_mean - correlational": {
+     "mean": -0.30583731319621293,
+     "ci95": [
+      -0.3439694432044742,
+      -0.26774377952966055
+     ]
+    },
+    "composite: predict_conditioning - correlational": {
+     "mean": -0.30240563775538964,
+     "ci95": [
+      -0.34103094942773404,
+      -0.26286817088826353
+     ]
+    },
+    "composite: cf_obs_mean - correlational": {
+     "mean": -0.32347880643516075,
+     "ci95": [
+      -0.36139138100719365,
+      -0.28503758401104856
+     ]
+    },
+    "composite: cf_no_change - correlational": {
+     "mean": -0.266238298316862,
+     "ci95": [
+      -0.30402748399946045,
+      -0.2288426626692175
+     ]
+    },
+    "composite: cf_conditioning - correlational": {
+     "mean": -0.26102379920353735,
+     "ci95": [
+      -0.297666264441361,
+      -0.22419340084053727
+     ]
+    },
+    "composite: decide_cheapest - correlational": {
+     "mean": -0.33648794861344955,
+     "ci95": [
+      -0.375522669910923,
+      -0.2969161004546428
+     ]
+    },
+    "composite: decide_max_cost - correlational": {
+     "mean": -0.3165200534669504,
+     "ci95": [
+      -0.35833455971609574,
+      -0.2746493303912606
+     ]
+    },
+    "composite: decide_most_vars - correlational": {
+     "mean": -0.3609796677851922,
+     "ci95": [
+      -0.4020757253152126,
+      -0.32039232518892546
+     ]
+    },
+    "composite: decide_corr_sign - correlational": {
+     "mean": -0.14474278421381537,
+     "ci95": [
+      -0.1824050567744623,
+      -0.10749864304360666
+     ]
+    },
+    "composite: best - correlational": {
+     "mean": 0.1146261086786715,
+     "ci95": [
+      0.0738085418041419,
+      0.15638811821277376
+     ]
+    },
+    "reward: random - correlational": {
+     "mean": -0.24707400572781515,
+     "ci95": [
+      -0.27218064139003584,
+      -0.22176313959425134
+     ]
+    },
+    "reward: exploit - correlational": {
+     "mean": -0.2981146699432666,
+     "ci95": [
+      -0.3167888129974658,
+      -0.27955669595272076
+     ]
+    },
+    "reward: graph_complete - correlational": {
+     "mean": -0.09322375358774926,
+     "ci95": [
+      -0.11157514198285523,
+      -0.0744897096806751
+     ]
+    },
+    "reward: graph_sort_variance - correlational": {
+     "mean": -0.08603442349930662,
+     "ci95": [
+      -0.10649054479203937,
+      -0.06548770151544242
+     ]
+    },
+    "reward: graph_sort_variance_desc - correlational": {
+     "mean": -0.08395746167647263,
+     "ci95": [
+      -0.10421732966581983,
+      -0.06386412121759195
+     ]
+    },
+    "reward: graph_sort_r2 - correlational": {
+     "mean": -0.11621565108190339,
+     "ci95": [
+      -0.13560195900690628,
+      -0.09685619509608875
+     ]
+    },
+    "reward: graph_sort_r2_desc - correlational": {
+     "mean": -0.04989735339909168,
+     "ci95": [
+      -0.07095219736371963,
+      -0.02835311555439997
+     ]
+    },
+    "reward: graph_sort_name - correlational": {
+     "mean": -0.0888189074134859,
+     "ci95": [
+      -0.1072078514641576,
+      -0.0701078085923755
+     ]
+    },
+    "reward: graph_question - correlational": {
+     "mean": -0.08273031555131806,
+     "ci95": [
+      -0.10259670755414124,
+      -0.062492686633179695
+     ]
+    },
+    "reward: graph_question_skeleton - correlational": {
+     "mean": -0.07716111136239365,
+     "ci95": [
+      -0.09689577485887241,
+      -0.05712531724942079
+     ]
+    },
+    "reward: predict_midpoint - correlational": {
+     "mean": -0.164709826825675,
+     "ci95": [
+      -0.18375858991948382,
+      -0.14574995682122954
+     ]
+    },
+    "reward: predict_obs_mean - correlational": {
+     "mean": -0.15291865659810647,
+     "ci95": [
+      -0.1719847216022371,
+      -0.13387188976483028
+     ]
+    },
+    "reward: predict_conditioning - correlational": {
+     "mean": -0.15120281887769482,
+     "ci95": [
+      -0.17051547471386705,
+      -0.13143408544413177
+     ]
+    },
+    "reward: cf_obs_mean - correlational": {
+     "mean": -0.16173940321758037,
+     "ci95": [
+      -0.18069569050359682,
+      -0.14251879200552428
+     ]
+    },
+    "reward: cf_no_change - correlational": {
+     "mean": -0.13311914915843098,
+     "ci95": [
+      -0.15201374199973022,
+      -0.11442133133460874
+     ]
+    },
+    "reward: cf_conditioning - correlational": {
+     "mean": -0.13051189960176868,
+     "ci95": [
+      -0.14883313222068048,
+      -0.1120967004202686
+     ]
+    },
+    "reward: decide_cheapest - correlational": {
+     "mean": -0.16824397430672475,
+     "ci95": [
+      -0.18776133495546146,
+      -0.1484580502273214
+     ]
+    },
+    "reward: decide_max_cost - correlational": {
+     "mean": -0.1582600267334752,
+     "ci95": [
+      -0.17916727985804787,
+      -0.13732466519563027
+     ]
+    },
+    "reward: decide_most_vars - correlational": {
+     "mean": -0.1804898338925961,
+     "ci95": [
+      -0.2010378626576063,
+      -0.16019616259446265
+     ]
+    },
+    "reward: decide_corr_sign - correlational": {
+     "mean": -0.07237139210690768,
+     "ci95": [
+      -0.09120252838723113,
+      -0.05374932152180334
+     ]
+    },
+    "reward: best - correlational": {
+     "mean": 0.05731305433933575,
+     "ci95": [
+      0.036904270902070956,
+      0.07819405910638687
+     ]
+    }
+   }
+  }
+ }
+}
