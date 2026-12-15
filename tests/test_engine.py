@@ -215,3 +215,10 @@ def test_malformed_answer_names_each_accepted_form() -> None:
 def test_env_fixture_starts_in_explore_phase(env) -> None:  # noqa: ANN001
     obs = env.step({"type": "observe", "n": 1})
     assert obs.status.phase == "explore"
+
+def test_world_repr_is_readable() -> None:
+    from causalworld.core.world import generate_world
+    from causalworld.core.seeding import make_rng, Stream
+    rng = make_rng("test", 0, Stream.WORLD)
+    w = generate_world(rng, 3)
+    assert "World(" in repr(w)
