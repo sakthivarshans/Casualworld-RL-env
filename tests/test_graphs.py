@@ -68,3 +68,9 @@ def test_partial_control_orients_incident_edges_and_propagates() -> None:
     states = pair_states(3, [(0, 1), (0, 2)], controllable=[2])
     assert states[(0, 2)] == "forward"
     assert states[(0, 1)] == "unoriented"
+
+def test_is_dag_cycle_detection() -> None:
+    from causalworld.core.graphs import is_dag
+    assert is_dag([], 3)
+    assert is_dag([(0, 1), (1, 2)], 3)
+    assert not is_dag([(0, 1), (1, 2), (2, 0)], 3)
