@@ -55,3 +55,8 @@ def test_golden_fingerprint() -> None:
 
 # Recorded with numpy 2.5.5 on 2026-12-12.
 GOLDEN = np.array([0.39886797456866596, 0.8632270254379771, -0.4182768477896487])
+
+def test_world_version_is_a_string() -> None:
+    from causalworld.core.seeding import WORLD_VERSION
+    assert isinstance(WORLD_VERSION, str)
+    assert len(WORLD_VERSION) > 0
