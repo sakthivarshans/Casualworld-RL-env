@@ -186,7 +186,9 @@ python -m causalworld.bench.pilot --model <model> --approve-usd <ceiling> --out 
 python -m causalworld.bench.pilot_analysis results/pilot
 ```
 
-## Known limitations (to be reported)
+## Known limitations
+
+*Last reviewed 2026-12-17.* (to be reported)
 
 * Decide questions at L1 can be answered by association (Part 7).
 * R²-sortability lets an observational ordering heuristic beat PC on fork and mediator graphs.
