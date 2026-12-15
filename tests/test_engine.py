@@ -211,3 +211,7 @@ def test_malformed_answer_names_each_accepted_form() -> None:
     assert isinstance(obs, ErrorObservation)
     assert obs.error.code == ErrorCode.MALFORMED
     assert "Extra inputs are not permitted" in obs.error.message
+
+def test_env_fixture_starts_in_explore_phase(env) -> None:  # noqa: ANN001
+    obs = env.step({"type": "observe", "n": 1})
+    assert obs.status.phase == "explore"
