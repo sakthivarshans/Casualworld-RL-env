@@ -60,3 +60,6 @@ packages = ["causalworld", "tests"]
 [[tool.mypy.overrides]]
 module = ["networkx", "networkx.*", "anthropic", "anthropic.*"]
 ignore_missing_imports = true
+
+[project.urls]
+Repository = "https://github.com/sakthivarshans/Casualworld-RL-env"
