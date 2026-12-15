@@ -1,4 +1,4 @@
-"""Evaluate agents on many worlds and compare them with paired bootstrap intervals (Part 6, 7).
+"""Evaluate agents on many worlds and report paired bootstrap confidence intervals and compare them with paired bootstrap intervals (Part 6, 7).
 
 Per-world results are written as JSON lines, so every reported number can be recomputed from
 raw logs (brief Part 13).
