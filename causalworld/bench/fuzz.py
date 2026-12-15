@@ -1,3 +1,4 @@
+"""Fuzz module: property-based episode tests via Hypothesis (Part 5, SPEC §4)."""
 """Episode fuzzer (Part 5): random, often hostile action sequences against the engine.
 
 Checks, at every step:
