@@ -1,3 +1,4 @@
+"""Sortnregress and corr_sign shortcut implementations for attack audits."""
 """Order-leak diagnostics for generated worlds (SPEC section 2.7, Part 4).
 
 Each statistic is the fraction of ancestor-descendant pairs (i before j causally) that a
