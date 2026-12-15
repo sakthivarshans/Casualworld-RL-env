@@ -192,3 +192,10 @@ def test_anthropic_adapter_refusal_gives_empty_text() -> None:
     out = AnthropicChatModel(client=FakeClient("refusal")).complete("s", [])
     assert out.text == ""
     assert out.stop_reason == "refusal"
+
+def test_usage_total_tokens_sums_input_and_output() -> None:
+    from causalworld.agents.llm import Usage, Completion
+    u = Usage()
+    u.add(Completion(text="x", content="x", input_tokens=100, output_tokens=50))
+    u.add(Completion(text="y", content="y", input_tokens=200, output_tokens=75))
+    assert u.total_tokens == 425
