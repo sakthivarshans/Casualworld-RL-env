@@ -1,3 +1,4 @@
+"""Feedback arms A-F: none, score, diagnosis, procedure, replay, placebo (SPEC §7)."""
 """Feedback messages for arms A-F and note handling (SPEC section 9.4).
 
 ``build_feedback`` is the only function that turns harness-side analysis into something the
