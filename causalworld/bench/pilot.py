@@ -46,7 +46,7 @@ TEST_FAMILIES = ("collider", "mediator")
 @dataclass(frozen=True)
 class PilotConfig:
     arms: tuple[str, ...] = PILOT_ARMS
-    runs: int = 3
+    runs: int = 3  # minimum 3 for variance components (SPEC §8)
     train_worlds: int = 10
     test_worlds: int = 50
     baseline_reps: int = 2
