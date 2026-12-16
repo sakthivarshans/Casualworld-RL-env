@@ -1,3 +1,4 @@
+# Schemas for all feedback messages exchanged between the harness and the agent.
 """Wire schemas for the feedback module (docs/SPEC.md section 9). Data definitions only.
 
 The agent-facing ``FeedbackMessage`` deliberately carries no arm label: an agent must not be
