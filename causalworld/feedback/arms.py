@@ -33,6 +33,7 @@ from causalworld.feedback.schemas import (
     NoteRequest,
 )
 
+# matches SPEC §7 blockquote exactly (arm D)
 PROCEDURE = "\n".join(
     [
         "1. To learn whether A affects B, set A yourself; co-variation in observed data does not "
