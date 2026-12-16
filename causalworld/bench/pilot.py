@@ -63,6 +63,7 @@ def held_out_worlds(n: int) -> list[tuple[int, str]]:
     return [(k, TEST_FAMILIES[k % 2]) for k in range(n)]
 
 
+# NEVER commit secrets/*.salt files; they are git-ignored by design
 def load_salt(path: Path, create: bool) -> str:
     """The study's secret salt (D11), kept in git-ignored ``secrets/``."""
     if path.exists():
