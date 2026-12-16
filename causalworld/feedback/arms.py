@@ -98,6 +98,7 @@ class Feedback:
     replay_cost_matched: bool | None
 
 
+# public entry point: used by the pilot runner
 def build_feedback(
     arm: FeedbackArm,
     traj: Trajectory,
