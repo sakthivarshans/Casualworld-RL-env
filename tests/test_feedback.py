@@ -405,3 +405,15 @@ def test_feedback_message_roundtrips_json() -> None:
     j = fb.model_dump_json()
     fb2 = Feedback.model_validate_json(j)
     assert fb2.arm == FeedbackArm.A
+
+def test_arm_A_produces_no_mistake_classification() -> None:
+    from causalworld.feedback.arms import build_feedback
+    from causalworld.feedback.schemas import FeedbackArm
+    from causalworld.agents.base import run_episode
+    from causalworld.agents.baselines import RandomAgent
+    from causalworld.episode.engine import CausalWorldEnv
+    env = CausalWorldEnv()
+    card = run_episode(env, RandomAgent(0), 0).scorecard
+    fb = build_feedback(FeedbackArm.A, env.trajectory(), card, "", env.config.costs)
+    assert fb.arm == FeedbackArm.A
+    assert fb.mistake is None
