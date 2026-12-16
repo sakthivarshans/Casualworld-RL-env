@@ -117,3 +117,13 @@ def test_pilot_config_defaults_match_spec() -> None:
     assert cfg.runs == 3
     assert cfg.train_worlds == 10
     assert cfg.test_worlds == 50
+
+def test_cost_estimate_contains_all_models() -> None:
+    import json
+    from pathlib import Path
+    p = Path("results/part10_cost_estimate.json")
+    if not p.exists():
+        import pytest; pytest.skip("cost estimate not generated yet")
+    d = json.loads(p.read_text(encoding="utf-8"))
+    assert "claude-opus-5-5" in d["pilot"]["usd_total_range"]
+    assert "claude-haiku-5-5" in d["pilot"]["usd_total_range"]
