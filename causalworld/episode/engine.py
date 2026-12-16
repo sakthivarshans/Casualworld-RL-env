@@ -107,6 +107,7 @@ class EpisodeNotDoneError(RuntimeError):
     pass
 
 
+# Not thread-safe: create one env per thread/process
 class CausalWorldEnv:
     def __init__(self, config: EpisodeConfig = L1_CONFIG) -> None:
         self.config = config
