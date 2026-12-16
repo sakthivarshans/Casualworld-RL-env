@@ -230,3 +230,5 @@ def composite_skill(card: Scorecard) -> float:
         if part is not None and part.skill is not None
     ]
     return float(np.mean(skills)) if skills else 0.0
+
+# Negative skill means worse than random; clipped at -1 (error = 2 * random_error)
