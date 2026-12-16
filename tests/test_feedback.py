@@ -398,3 +398,10 @@ def test_misread_placebo_matches_the_real_reanalysis_format_when_possible() -> N
         assert f.comparison.target != e.comparison.target
         matched += 1
     assert matched >= 20
+
+def test_feedback_message_roundtrips_json() -> None:
+    from causalworld.feedback.schemas import Feedback, FeedbackArm
+    fb = Feedback(arm=FeedbackArm.A, message={"type": "feedback", "arm": "A"})
+    j = fb.model_dump_json()
+    fb2 = Feedback.model_validate_json(j)
+    assert fb2.arm == FeedbackArm.A
