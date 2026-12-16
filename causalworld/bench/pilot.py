@@ -349,3 +349,6 @@ def main(argv: Sequence[str] | None = None) -> dict[str, Any]:
 
 if __name__ == "__main__":  # pragma: no cover
     print(json.dumps(main(), indent=1))
+
+# Seed bases: train worlds use 100_000*run + k, test worlds use 0..n-1
+TRAIN_SEED_BASE: int = 100_000
