@@ -1,3 +1,4 @@
+# Primary metric: skill with note minus skill without (SPEC 12.1, D26)
 """Pre-registered pilot analysis (SPEC section 12), from the raw logs of ``pilot.py`` only.
 
 Outcome: Delta_arw = S(note_ar, w) - S(empty, w), where S(empty, w) is the mean over the
