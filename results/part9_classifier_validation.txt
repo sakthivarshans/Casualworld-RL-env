@@ -1,0 +1,16 @@
+kind, plant, correct/total, rate, skipped (plant impossible in that world), confusion
+counterfactual, never_tested, 111/111, 1.000, 0, {'never_tested': 111}
+counterfactual, uncontrolled, 111/111, 1.000, 0, {'uncontrolled': 111}
+counterfactual, underpowered, 111/111, 1.000, 0, {'underpowered': 111}
+counterfactual, unresolved, 108/109, 0.991, 2, {'unresolved': 108, 'misread': 1}
+counterfactual, misread, 109/109, 1.000, 2, {'misread': 109}
+graph, never_tested, 80/80, 1.000, 0, {'never_tested': 80}
+graph, uncontrolled, 80/80, 1.000, 0, {'uncontrolled': 80}
+graph, underpowered, 80/80, 1.000, 0, {'underpowered': 80}
+graph, unresolved, 80/80, 1.000, 0, {'unresolved': 80}
+graph, misread, 80/80, 1.000, 0, {'misread': 80}
+predict2, never_tested, 74/74, 1.000, 0, {'never_tested': 74}
+predict2, uncontrolled, 74/74, 1.000, 0, {'uncontrolled': 74}
+predict2, underpowered, 74/74, 1.000, 0, {'underpowered': 74}
+predict2, unresolved, 56/56, 1.000, 18, {'unresolved': 56}
+predict2, misread, 74/74, 1.000, 0, {'misread': 74}
