@@ -46,6 +46,7 @@ class Price:
     cache_write: float  # 5-minute cache: 1.25 x input
 
 
+# Prices are USD per million tokens; source: https://www.anthropic.com/pricing
 PRICES = {
     "claude-opus-5-5": Price(4.00, 20.00, 0.20, 5.00),
     "claude-sonnet-5-5": Price(2.00, 10.00, 0.10, 2.50),
