@@ -1,0 +1,298 @@
+{
+ "pilot": {
+  "size": {
+   "arms": 5,
+   "runs": 3,
+   "train_worlds": 10,
+   "test_worlds": 50,
+   "baseline_reps": 2,
+   "episodes": 1000
+  },
+  "mean_calls_per_episode": {
+   "experimental": 48.375,
+   "random": 17.475
+  },
+  "usd_total_range": {
+   "claude-opus-5-5": {
+    "low": {
+     "measured_calls_visible_only": [
+      207,
+      537
+     ],
+     "measured_calls_thinking_kept": [
+      238,
+      665
+     ],
+     "step_cap_calls_thinking_kept": [
+      1018,
+      1246
+     ]
+    },
+    "mid": {
+     "measured_calls_visible_only": [
+      417,
+      1118
+     ],
+     "measured_calls_thinking_kept": [
+      513,
+      1520
+     ],
+     "step_cap_calls_thinking_kept": [
+      2369,
+      2598
+     ]
+    },
+    "high": {
+     "measured_calls_visible_only": [
+      941,
+      2569
+     ],
+     "measured_calls_thinking_kept": [
+      1200,
+      3656
+     ],
+     "step_cap_calls_thinking_kept": [
+      5749,
+      5978
+     ]
+    }
+   },
+   "claude-sonnet-5-5": {
+    "low": {
+     "measured_calls_visible_only": [
+      104,
+      269
+     ],
+     "measured_calls_thinking_kept": [
+      119,
+      333
+     ],
+     "step_cap_calls_thinking_kept": [
+      509,
+      623
+     ]
+    },
+    "mid": {
+     "measured_calls_visible_only": [
+      209,
+      559
+     ],
+     "measured_calls_thinking_kept": [
+      256,
+      760
+     ],
+     "step_cap_calls_thinking_kept": [
+      1185,
+      1299
+     ]
+    },
+    "high": {
+     "measured_calls_visible_only": [
+      471,
+      1285
+     ],
+     "measured_calls_thinking_kept": [
+      600,
+      1828
+     ],
+     "step_cap_calls_thinking_kept": [
+      2874,
+      2989
+     ]
+    }
+   },
+   "claude-haiku-5-5": {
+    "low": {
+     "measured_calls_visible_only": [
+      6,
+      15
+     ],
+     "measured_calls_thinking_kept": [
+      7,
+      20
+     ],
+     "step_cap_calls_thinking_kept": [
+      32,
+      41
+     ]
+    },
+    "mid": {
+     "measured_calls_visible_only": [
+      11,
+      30
+     ],
+     "measured_calls_thinking_kept": [
+      14,
+      45
+     ],
+     "step_cap_calls_thinking_kept": [
+      73,
+      82
+     ]
+    },
+    "high": {
+     "measured_calls_visible_only": [
+      24,
+      66
+     ],
+     "measured_calls_thinking_kept": [
+      32,
+      106
+     ],
+     "step_cap_calls_thinking_kept": [
+      176,
+      184
+     ]
+    }
+   }
+  }
+ },
+ "calibration": {
+  "size": {
+   "arms": 1,
+   "runs": 1,
+   "train_worlds": 0,
+   "test_worlds": 20,
+   "baseline_reps": 0,
+   "episodes": 20
+  },
+  "mean_calls_per_episode": {
+   "experimental": 48.375,
+   "random": 17.475
+  },
+  "usd_total_range": {
+   "claude-opus-5-5": {
+    "low": {
+     "measured_calls_visible_only": [
+      4,
+      11
+     ],
+     "measured_calls_thinking_kept": [
+      5,
+      13
+     ],
+     "step_cap_calls_thinking_kept": [
+      20,
+      25
+     ]
+    },
+    "mid": {
+     "measured_calls_visible_only": [
+      8,
+      22
+     ],
+     "measured_calls_thinking_kept": [
+      10,
+      30
+     ],
+     "step_cap_calls_thinking_kept": [
+      47,
+      52
+     ]
+    },
+    "high": {
+     "measured_calls_visible_only": [
+      19,
+      51
+     ],
+     "measured_calls_thinking_kept": [
+      24,
+      73
+     ],
+     "step_cap_calls_thinking_kept": [
+      115,
+      120
+     ]
+    }
+   },
+   "claude-sonnet-5-5": {
+    "low": {
+     "measured_calls_visible_only": [
+      2,
+      5
+     ],
+     "measured_calls_thinking_kept": [
+      2,
+      7
+     ],
+     "step_cap_calls_thinking_kept": [
+      10,
+      12
+     ]
+    },
+    "mid": {
+     "measured_calls_visible_only": [
+      4,
+      11
+     ],
+     "measured_calls_thinking_kept": [
+      5,
+      15
+     ],
+     "step_cap_calls_thinking_kept": [
+      24,
+      26
+     ]
+    },
+    "high": {
+     "measured_calls_visible_only": [
+      9,
+      26
+     ],
+     "measured_calls_thinking_kept": [
+      12,
+      37
+     ],
+     "step_cap_calls_thinking_kept": [
+      57,
+      60
+     ]
+    }
+   },
+   "claude-haiku-5-5": {
+    "low": {
+     "measured_calls_visible_only": [
+      0,
+      0
+     ],
+     "measured_calls_thinking_kept": [
+      0,
+      0
+     ],
+     "step_cap_calls_thinking_kept": [
+      1,
+      1
+     ]
+    },
+    "mid": {
+     "measured_calls_visible_only": [
+      0,
+      1
+     ],
+     "measured_calls_thinking_kept": [
+      0,
+      1
+     ],
+     "step_cap_calls_thinking_kept": [
+      1,
+      2
+     ]
+    },
+    "high": {
+     "measured_calls_visible_only": [
+      0,
+      1
+     ],
+     "measured_calls_thinking_kept": [
+      1,
+      2
+     ],
+     "step_cap_calls_thinking_kept": [
+      4,
+      4
+     ]
+    }
+   }
+  }
+ }
+}
