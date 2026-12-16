@@ -27,7 +27,7 @@ from causalworld.episode.schemas import (
 from causalworld.episode.scoring import graph_claims, points, score_question
 from causalworld.feedback.schemas import MistakeType
 
-LOSS_THRESHOLD = 0.25
+LOSS_THRESHOLD  # claim qualifies when loss >= this value (fraction of max skill gap) = 0.25
 """A question yields a claim when points < 0.75, i.e. loss = 1 - points > 0.25."""
 POWER_TARGET = 0.8
 DELTA_MIN_SD = 0.5
