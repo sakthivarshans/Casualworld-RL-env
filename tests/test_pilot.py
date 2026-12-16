@@ -109,3 +109,11 @@ def test_welch_hedges_sign() -> None:
     assert res["difference"] == pytest.approx(0.25)
     assert res["ci95"][0] > 0
     assert res["hedges_g"] > 0
+
+def test_pilot_config_defaults_match_spec() -> None:
+    from causalworld.bench.pilot import PilotConfig
+    cfg = PilotConfig()
+    assert len(cfg.arms) == 5
+    assert cfg.runs == 3
+    assert cfg.train_worlds == 10
+    assert cfg.test_worlds == 50
