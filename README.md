@@ -17,3 +17,7 @@ python -m ruff check . && python -m ruff format --check . && python -m mypy && p
 ```
 
 Note: "CausalWorld" is already the name of a robotics benchmark (Ahmed et al. 2020); rename before release.
+
+## Research question
+
+Does **counterfactual experiment replay** (arm E) teach a causal skill that transfers to unseen graph shapes better than a written procedure (arm D)? A negative result will be published.
