@@ -128,3 +128,10 @@ def test_validate_variable_names_raises_on_duplicate() -> None:
     with pytest.raises(ValueError, match="Duplicate"):
         validate_variable_names(["X1", "X1", "X2"])
     validate_variable_names(["X1", "X2", "X3"])
+
+def test_world_n_variables_matches_scm() -> None:
+    from causalworld.core.world import generate_world
+    from causalworld.core.seeding import make_rng, Stream
+    rng = make_rng("test", 42, Stream.WORLD)
+    w = generate_world(rng, 4)
+    assert w.n_variables == w.scm.d
