@@ -1,3 +1,4 @@
+"""Agent protocol and episode runner (SPEC §4, provider-agnostic)."""
 """The agent interface (brief Part 8): an agent is anything with ``act(observation) -> action``.
 
 Observations and actions are plain JSON-compatible dicts (docs/SPEC.md sections 5 and 6), so an
