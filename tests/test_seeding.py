@@ -60,3 +60,11 @@ def test_world_version_is_a_string() -> None:
     from causalworld.core.seeding import WORLD_VERSION
     assert isinstance(WORLD_VERSION, str)
     assert len(WORLD_VERSION) > 0
+
+def test_different_streams_give_different_values() -> None:
+    from causalworld.core.seeding import make_rng, Stream
+    r1 = make_rng("test", 0, Stream.WORLD)
+    r2 = make_rng("test", 0, Stream.UNITS)
+    v1 = int(r1.integers(0, 1_000_000))
+    v2 = int(r2.integers(0, 1_000_000))
+    assert v1 != v2, "streams must produce independent random sequences"
