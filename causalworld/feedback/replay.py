@@ -1,3 +1,5 @@
+# Noise reuse: counterfactuals and replays use the same noise (SPEC §3).
+"""Replay module: settling design, rerun, placebo and reanalysis (SPEC §9.3)."""
 """Replays (arm E) and placebo replays (arm F), SPEC section 9.3.
 
 The settling design is a function of public information only: the claim's variable names and
