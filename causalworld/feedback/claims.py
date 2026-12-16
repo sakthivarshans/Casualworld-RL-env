@@ -1,3 +1,4 @@
+"""Claim classification: find the first important mistake in a trajectory (SPEC §9)."""
 """Claims, qualifying contrasts and mistake classification (SPEC sections 9.1 and 9.2).
 
 Everything here runs on the harness side after the episode (``Trajectory``), so it may use the
