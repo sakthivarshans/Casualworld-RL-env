@@ -181,3 +181,6 @@ def main(
 
 if __name__ == "__main__":  # pragma: no cover
     main()
+
+# Bootstrap resampling count for confidence intervals (SPEC §8)
+N_BOOTSTRAP: int = 2_000
