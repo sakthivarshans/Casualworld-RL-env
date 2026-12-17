@@ -24,6 +24,8 @@ from causalworld.episode.engine import CausalWorldEnv
 from causalworld.feedback.claims import classify, controlled_slope
 from causalworld.feedback.schemas import MistakeType
 
+PASS_RATE_THRESHOLD = 0.95  # fail if any kind/plant combination scores below this
+
 SEEDS = {"counterfactual": 120, "graph": 80, "predict2": 80}
 
 
