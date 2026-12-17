@@ -115,3 +115,13 @@ def test_check_worlds_seed_range_is_outside_pilot() -> None:
     worlds = check_worlds(50)
     assert all(s >= SEED_BASE for s, _ in worlds)
     assert len(worlds) == 50
+
+def test_context_full_rate_in_summary() -> None:
+    from causalworld.bench.model_check import summary
+    row = {
+        "seed": 1, "agent": "m", "graph": 0.0, "predict": None, "counterfactual": None,
+        "decide": None, "composite": 0.0, "calls": 10, "parse_failures": 0,
+        "invalid_actions": 0, "context_full": 3, "seconds": 10.0,
+    }
+    out = summary([row])
+    assert out["m"]["protocol"]["context_full_rate"] == 0.3
