@@ -134,3 +134,16 @@ def test_train_and_held_out_worlds_never_overlap_across_runs() -> None:
     for run in range(5):
         train_seeds = {s for s, _ in train_worlds(run, 50)}
         assert not (train_seeds & test_seeds), f"overlap in run {run}"
+
+def test_part9_validation_all_rows_above_95_percent() -> None:
+    from pathlib import Path
+    p = Path("results/part9_classifier_validation.txt")
+    if not p.exists():
+        import pytest; pytest.skip("validation file not present")
+    for line in p.read_text(encoding="utf-8").splitlines():
+        if not line or line.startswith("kind"): continue
+        parts = line.split(", ")
+        if len(parts) < 3: continue
+        num, den = map(int, parts[2].split("/"))
+        rate = num / den if den else 1.0
+        assert rate >= 0.95, f"Row below 95%: {line}"
