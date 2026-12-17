@@ -33,7 +33,7 @@ class OllamaChatModel:
         max_tokens: int = 4_096,
         think: bool | None = None,
         seed: int = 0,
-        timeout_s: float = 1_800.0,
+        timeout_s: float = 1_800.0,  # 30 min; large models can be slow
     ) -> None:
         self.name = model
         self.host = host.rstrip("/")
