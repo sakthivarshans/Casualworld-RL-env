@@ -63,3 +63,7 @@ ignore_missing_imports = true
 
 [project.urls]
 Repository = "https://github.com/sakthivarshans/Casualworld-RL-env"
+
+[project.scripts]
+"causalworld-pilot" = "causalworld.bench.pilot:main"
+"causalworld-evaluate" = "causalworld.bench.evaluate:main"
