@@ -207,3 +207,7 @@ python -m causalworld.bench.pilot_analysis results/pilot
     share per arm.
 * The decide weakness is likely the correlational baseline's arbitrary DAG choice; that mechanism
   was not measured directly.
+
+## Open model check (2026-12-17)
+
+Validated `qwen2.5:3b` on the development machine (RTX 3050 Laptop, 4 GB VRAM). Results pending completion of `causalworld.bench.model_check`.
