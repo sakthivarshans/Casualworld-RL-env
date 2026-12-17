@@ -417,3 +417,17 @@ def test_arm_A_produces_no_mistake_classification() -> None:
     fb = build_feedback(FeedbackArm.A, env.trajectory(), card, "", env.config.costs)
     assert fb.arm == FeedbackArm.A
     assert fb.mistake is None
+
+def test_arm_F_message_does_not_contain_scm_parameters() -> None:
+    import json
+    from causalworld.feedback.arms import build_feedback
+    from causalworld.feedback.schemas import FeedbackArm
+    from causalworld.agents.base import run_episode
+    from causalworld.agents.baselines import ExperimentalAgent
+    from causalworld.episode.engine import CausalWorldEnv
+    env = CausalWorldEnv()
+    card = run_episode(env, ExperimentalAgent(seed=7), 7).scorecard
+    fb = build_feedback(FeedbackArm.F, env.trajectory(), card, "", env.config.costs)
+    msg_text = json.dumps(fb.message.model_dump(mode="json"))
+    assert "weights" not in msg_text
+    assert "noise_std" not in msg_text
