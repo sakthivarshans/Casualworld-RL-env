@@ -109,3 +109,9 @@ def test_think_default_omits_field() -> None:
     m = OllamaChatModel("q:1b")
     body = m.request_body("S", [])
     assert "think" not in body
+
+def test_check_worlds_seed_range_is_outside_pilot() -> None:
+    from causalworld.bench.model_check import check_worlds, SEED_BASE
+    worlds = check_worlds(50)
+    assert all(s >= SEED_BASE for s, _ in worlds)
+    assert len(worlds) == 50
