@@ -96,6 +96,7 @@ def controlled_share(batches: Sequence[BatchRecord]) -> dict[str, float | None]:
     return out
 
 
+# Cost accounting: each episode's token usage is added after the episode ends
 class Meter:
     """Thread-safe running cost of all model calls, with a hard ceiling."""
 
