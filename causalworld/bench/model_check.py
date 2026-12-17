@@ -30,6 +30,7 @@ from causalworld.bench.evaluate import evaluate_world
 from causalworld.episode.engine import CausalWorldEnv
 from causalworld.episode.scoring import composite_skill
 
+# Seeds are outside both pilot train (100000*run+k) and test (0..n) ranges
 SEED_BASE = 700_000  # outside the pilot's train (100,000 x run) and test (0..n) ranges
 FAMILIES = ("chain", "fork", "collider", "mediator")
 SKILLS = ("graph", "predict", "counterfactual", "decide", "composite")
