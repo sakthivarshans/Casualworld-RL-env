@@ -62,5 +62,16 @@ def main() -> None:
             )
 
 
+def check_results() -> None:
+    """Print a warning for any row below PASS_RATE_THRESHOLD."""
+    from pathlib import Path
+    for line in Path('results/part9_classifier_validation.txt').read_text().splitlines():
+        if not line or line.startswith('kind'): continue
+        parts = line.split(', ')
+        num, den = map(int, parts[2].split('/'))
+        rate = num / den if den else 1.0
+        if rate < PASS_RATE_THRESHOLD:
+            print(f'WARN: {parts[0]}/{parts[1]} rate {rate:.3f} below {PASS_RATE_THRESHOLD}')
+
 if __name__ == "__main__":
     main()
