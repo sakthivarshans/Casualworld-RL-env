@@ -97,3 +97,15 @@ def test_summary_reports_protocol_figures() -> None:
     assert out["m"]["mean_skill"]["predict"] is None
     assert out["m"]["protocol"]["parse_failure_rate"] == 0.1
     assert out["m"]["protocol"]["minutes_per_episode"] == 1.0
+
+def test_think_on_adds_field_to_body() -> None:
+    from causalworld.agents.ollama_model import OllamaChatModel
+    m = OllamaChatModel("q:1b", think=True)
+    body = m.request_body("S", [])
+    assert body.get("think") is True
+
+def test_think_default_omits_field() -> None:
+    from causalworld.agents.ollama_model import OllamaChatModel
+    m = OllamaChatModel("q:1b")
+    body = m.request_body("S", [])
+    assert "think" not in body
