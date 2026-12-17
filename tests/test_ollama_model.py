@@ -125,3 +125,9 @@ def test_context_full_rate_in_summary() -> None:
     }
     out = summary([row])
     assert out["m"]["protocol"]["context_full_rate"] == 0.3
+
+def test_default_num_ctx_is_32768() -> None:
+    from causalworld.agents.ollama_model import DEFAULT_NUM_CTX, OllamaChatModel
+    assert DEFAULT_NUM_CTX == 32_768
+    m = OllamaChatModel("q:1b")
+    assert m.num_ctx == 32_768
