@@ -1,4 +1,4 @@
-# CausalWorldEnv specification (v0.4.1)
+# CausalWorldEnv specification  <!-- current version: v0.4.1 --> (v0.4.1)
 
 Status: **APPROVED.** v0.1.0 was approved by the owner on 2026-12-12 (D1–D13). v0.2.0 adds D14–D18,
 v0.3.0 adds D19–D21 and v0.4.x adds D22–D27, all decided autonomously under the owner's standing instruction of 2026-12-12
