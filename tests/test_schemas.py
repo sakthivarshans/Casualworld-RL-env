@@ -114,3 +114,7 @@ def test_int_accepted_as_float() -> None:
     action = ACTION_ADAPTER.validate_json('{"type": "answer", "question_id": "q1", "value": 4}')
     assert isinstance(action, AnswerAction)
     assert action.value == 4.0
+
+def test_package_version_is_set() -> None:
+    import causalworld
+    assert causalworld.__version__ == "0.1.0"
