@@ -127,3 +127,10 @@ def test_cost_estimate_contains_all_models() -> None:
     d = json.loads(p.read_text(encoding="utf-8"))
     assert "claude-opus-5-5" in d["pilot"]["usd_total_range"]
     assert "claude-haiku-5-5" in d["pilot"]["usd_total_range"]
+
+def test_train_and_held_out_worlds_never_overlap_across_runs() -> None:
+    from causalworld.bench.pilot import train_worlds, held_out_worlds
+    test_seeds = {s for s, _ in held_out_worlds(200)}
+    for run in range(5):
+        train_seeds = {s for s, _ in train_worlds(run, 50)}
+        assert not (train_seeds & test_seeds), f"overlap in run {run}"
