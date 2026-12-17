@@ -1,0 +1,2 @@
+{"seed": 700000, "family": "chain", "composite": -1.0, "calls": 43, "parse_failures": 0, "invalid_actions": 40, "seconds": 347.5}
+{"seed": 700001, "family": "fork", "composite": -1.0, "calls": 41, "parse_failures": 0, "invalid_actions": 25, "seconds": 193.5}
