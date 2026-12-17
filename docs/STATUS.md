@@ -210,4 +210,4 @@ python -m causalworld.bench.pilot_analysis results/pilot
 
 ## Open model check (2026-12-17)
 
-Validated `qwen2.5:3b` on the development machine (RTX 3050 Laptop, 4 GB VRAM). Results pending completion of `causalworld.bench.model_check`.
+Validated `qwen2.5:3b` on the development machine (RTX 3050 Laptop, 4 GB VRAM). RTX 3050 Laptop GPU (4 GB VRAM) + 16 GB RAM. Results pending.
