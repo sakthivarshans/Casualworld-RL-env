@@ -23,3 +23,9 @@ python -m pytest
 - Do not commit secrets/ or *.salt files.
 - All design decisions go in SPEC.md before code.
 - No placeholders or fake results.
+
+## Validating a local open-weight model
+
+```bash
+python -m causalworld.bench.model_check --model qwen2.5:3b --episodes 10
+```
