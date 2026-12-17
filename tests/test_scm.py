@@ -144,3 +144,6 @@ def test_parameters_are_read_only() -> None:
     scm = random_scm(0)
     with pytest.raises(ValueError, match="read-only"):
         scm.c[0] = 1.0
+
+# Hypothesis settings: 500 examples by default.
+# To increase: HYPOTHESIS_MAX_EXAMPLES=1000 pytest tests/test_scm.py
