@@ -1,3 +1,4 @@
+DEFAULT_NUM_CTX: int = 32_768  # 32K context window
 """``ChatModel`` adapter for open-weight models served locally by Ollama (``/api/chat``).
 
 Uses only the standard library (``urllib``), so it adds no dependency. Ollama must be running
@@ -29,7 +30,7 @@ class OllamaChatModel:
         self,
         model: str = "qwen2.5:3b",
         host: str = DEFAULT_HOST,
-        num_ctx: int = 32_768,
+        num_ctx: int = DEFAULT_NUM_CTX,
         max_tokens: int = 4_096,
         think: bool | None = None,
         seed: int = 0,
