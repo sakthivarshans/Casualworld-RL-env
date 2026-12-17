@@ -92,6 +92,7 @@ def summary(rows: Sequence[dict[str, Any]]) -> dict[str, Any]:
                     float(np.mean([r["invalid_actions"] for r in mine])), 2
                 ),
                 "context_full_calls": sum(r["context_full"] for r in mine),
+                "context_full_rate": round(sum(r["context_full"] for r in mine) / max(1, sum(r["calls"] for r in mine)), 4),
                 "minutes_per_episode": round(float(np.mean([r["seconds"] for r in mine])) / 60, 1),
             }
     return out
